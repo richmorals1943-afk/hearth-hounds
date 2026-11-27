@@ -27,9 +27,12 @@ healthNotes: >
   Cancer is reported more often in Goldens than in many other breeds.
   Hips, elbows, eyes, and hearts belong on the list of questions for a breeder or rescue.
   Choose a source that will talk about those topics plainly.
-image: "/images/breeds/golden-retriever.svg"
-imageCredit: "Original illustration for the Hearth Hounds starter site"
-imageLicense: "CC0 1.0 Universal"
+image: "../../assets/breeds/golden-retriever.jpg"
+imageAlt: "Close portrait of a Golden Retriever with a wet golden coat, outdoors."
+imageAuthor: "Marlies Kloet"
+imageLicense: "CC BY-SA 3.0"
+imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:At_Sticker_Lumis_Golden.JPG"
 featured: false
 ---
 

@@ -6,6 +6,7 @@
 // The file name of the Markdown (without .md) becomes the address.
 // beagle.md is served at /breeds/beagle.
 
+import { Image } from "astro:assets";
 import { getCollection, render } from "astro:content";
 import type { CollectionEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
@@ -61,9 +62,11 @@ const data = breed.data;
 
     <div class="detail-top">
       <figure class="plate">
-        <img src={data.image} alt={data.name} width="640" height="480" />
+        <Image src={data.image} alt={data.imageAlt} width={1200} />
         <figcaption>
-          {data.imageCredit}. License: {data.imageLicense}.
+          Photo: {data.imageAuthor},{" "}
+          <a href={data.imageLicenseUrl}>{data.imageLicense}</a>, via{" "}
+          <a href={data.imageSourceUrl}>Wikimedia Commons</a>.
         </figcaption>
       </figure>
 

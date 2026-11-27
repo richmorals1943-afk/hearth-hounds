@@ -27,9 +27,12 @@ healthNotes: >
   Hips, elbows, and eyes are the usual topics to ask a breeder or rescue about.
   Some sporting lines also carry exercise-induced collapse.
   Extra weight and hot-weather overdoing it cause more everyday trouble than rare diseases do.
-image: "/images/breeds/labrador-retriever.svg"
-imageCredit: "Original illustration for the Hearth Hounds starter site"
-imageLicense: "CC0 1.0 Universal"
+image: "../../assets/breeds/labrador-retriever.jpg"
+imageAlt: "A yellow Labrador Retriever standing in profile on a grassy hillside."
+imageAuthor: "IDS.photos from Tiverton, UK"
+imageLicense: "CC BY-SA 2.0"
+imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg"
 featured: true
 ---
 

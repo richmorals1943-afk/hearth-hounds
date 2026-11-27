@@ -27,9 +27,12 @@ healthNotes: >
   Ear infections are the frequent maintenance issue, because those long ears hold moisture.
   Epilepsy, low thyroid, eye disease, and back problems also occur in the breed.
   Measured meals matter. A Beagle will finish its dinner and start a study of how to reach yours.
-image: "/images/breeds/beagle.svg"
-imageCredit: "Original illustration for the Hearth Hounds starter site"
-imageLicense: "CC0 1.0 Universal"
+image: "../../assets/breeds/beagle.jpg"
+imageAlt: "A red and white Beagle standing in profile on grass, tail raised."
+imageAuthor: "Canarian"
+imageLicense: "CC BY-SA 4.0"
+imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Beagle_red_&_white_1.jpg"
 featured: false
 ---
 

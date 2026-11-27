@@ -27,9 +27,12 @@ healthNotes: >
   Ask about hip and elbow scores, and about degenerative myelopathy testing in the parents.
   Keep the dog lean so the joints and the back are not carrying surplus weight.
   A shepherd that is bored will invent a job, and you may not like the one it picks.
-image: "/images/breeds/german-shepherd.svg"
-imageCredit: "Original illustration for the Hearth Hounds starter site"
-imageLicense: "CC0 1.0 Universal"
+image: "../../assets/breeds/german-shepherd.jpg"
+imageAlt: "A sable and black German Shepherd standing in a grassy field, looking toward the camera."
+imageAuthor: "Hans Kemperman"
+imageLicense: "CC0"
+imageLicenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:German-shepherd-4040871920.jpg"
 featured: true
 ---
 

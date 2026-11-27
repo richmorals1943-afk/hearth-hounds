@@ -86,6 +86,7 @@ package.json              Dependencies and the npm scripts
 src/content.config.ts     Breed schema (the required fields)
 src/content/breeds/       One Markdown file per breed
   _template.md            Copy this to add a breed. Leading _ means "not a page".
+src/assets/breeds/        Breed photographs. Astro resizes these at build time.
 src/layouts/BaseLayout.astro
 src/components/           Header, footer, cards, filters, shop placeholder
 src/lib/                  Small helpers: labels, sorting, number formatting
@@ -129,18 +130,47 @@ You do not add a new HTML page. You add a row, and the existing template builds 
    - `group`, `size`, and `shedding` must be one of the lowercase values listed in the template. The pretty labels ("Non-Sporting", "Large") are added by the site. You type the value, not the label.
    - Numbers are numbers. Write `energyLevel: 3`, not `energyLevel: "3"`.
    - `goodWithKids` and `featured` are `true` or `false` with no quotes.
-   - `image` is a site path. A file at `public/images/breeds/poodle.svg` is written as `/images/breeds/poodle.svg`. Leave `public` out of the path.
+   - `image` is a path from the Markdown file to a photograph in `src/assets/breeds/`. For `poodle.md` that path is `../../assets/breeds/poodle.jpg`. The steps in the next section say how to choose and save the file.
    - `featured: true` also puts the breed on the home page.
 
 4. Replace the article under the second `---` line. Write your own words. The three headings in the template (At home, Exercise, Coat) are a pattern, not a requirement.
 
-5. Optional: add a drawing or photo next to the other images in `public/images/breeds/`. If you use a photo, you need the right to publish it. Fill in `imageCredit` and `imageLicense` honestly. The starter drawings are original and marked CC0, so you may reuse or replace them freely.
+5. Add the photograph. The section below is the whole procedure. The drawings already in `public/images/breeds/` are the original placeholders, marked CC0. The pages do not use them.
 
 6. With `npm run dev` running, open `/breeds` and the new page.
 
 If a field is wrong, the terminal names the file and the problem, and the build stops. Fix that field. You do not have to guess which page broke.
 
 To allow a brand-new group or size (not just a new breed), edit the lists in `src/lib/options.ts`. The schema imports those lists. Then use the new value in a Markdown file.
+
+## Add a photo for a new breed
+
+Each breed page and each card on the home page shows the photograph named in that breed's `image` field. Astro checks the file when you build, resizes it, and writes `width` and `height` on the image tag. The line under the photo on the breed page is built from the credit fields.
+
+1. On [Wikimedia Commons](https://commons.wikimedia.org/), open the breed's Wikipedia article or the Commons category for that breed and pick a photograph that clearly shows the dog. Open the file page and read the license box.
+
+   Use the file only when that box says public domain, CC0, CC BY, or CC BY-SA. Any version of those is fine (`CC BY 2.0`, `CC BY-SA 4.0`, and so on). Do not use a file marked NC or ND, and do not use a file when the license is missing or you cannot tell what it is. Copy the short license name exactly as the file page prints it.
+
+2. Download a thumbnail about 1200 pixels wide. Commons does not serve every width. The standard size nearest 1200 is 1280 pixels, and that is the right file to save. The thumbnail address looks like this, with the real file name in the middle:
+
+   `https://commons.wikimedia.org/wiki/Special:FilePath/File_name.jpg?width=1200`
+
+   That link redirects to the thumbnail. Save the image as `src/assets/breeds/<slug>.jpg`, using the same slug as the Markdown file. `poodle.md` uses `src/assets/breeds/poodle.jpg`.
+
+3. Fill in the image fields on the breed file. The path is relative to the Markdown file, not to the site root:
+
+   ```yaml
+   image: "../../assets/breeds/poodle.jpg"
+   imageAlt: "A black standard poodle standing on grass."
+   imageAuthor: "Photographer name from the file page"
+   imageLicense: "CC BY-SA 4.0"
+   imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+   imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Example.jpg"
+   ```
+
+   `imageAlt` is the alt text on the breed page and on the card. `imageAuthor` is the photographer named on the file page. `imageLicense` is the short name from that page. `imageLicenseUrl` is the license link, and `imageSourceUrl` is the Commons file page itself.
+
+The breed page prints a line in this shape: "Photo: Author, CC BY-SA 4.0, via Wikimedia Commons". The license name links to `imageLicenseUrl`. "Wikimedia Commons" links to `imageSourceUrl`. If the file is missing, or a URL is not a URL, `npm run build` stops and names the file.
 
 ## Shop, later
 

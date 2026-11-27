@@ -27,9 +27,12 @@ healthNotes: >
   Flat-faced breathing problems, overheating, spinal issues, and allergies are the practical concerns.
   Noisy breathing at rest is a reason to call a vet, not a cute habit to ignore.
   Ask how the puppy was produced. Many French Bulldogs cannot give birth without surgery.
-image: "/images/breeds/french-bulldog.svg"
-imageCredit: "Original illustration for the Hearth Hounds starter site"
-imageLicense: "CC0 1.0 Universal"
+image: "../../assets/breeds/french-bulldog.jpg"
+imageAlt: "A fawn French Bulldog with a black mask standing on a wooden deck, facing the camera."
+imageAuthor: "Matt Wunderle"
+imageLicense: "CC BY 2.0"
+imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_French_Bulldog.jpg"
 featured: true
 ---
 

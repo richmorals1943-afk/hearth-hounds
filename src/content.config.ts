@@ -19,7 +19,9 @@ const breeds = defineCollection({
     // Skip files whose names start with an underscore, such as _template.md.
     pattern: "**/[^_]*.md",
   }),
-  schema: z.object({
+  // image() is passed in so a frontmatter path becomes a real image import.
+  // A missing file fails the build, the same way a bad column does.
+  schema: ({ image }) => z.object({
     // Display name, for example "Labrador Retriever".
     name: z.string(),
 
@@ -61,11 +63,22 @@ const breeds = defineCollection({
     // A short paragraph shown in the health box, not a substitute for a vet.
     healthNotes: z.string(),
 
-    // Site path to a file in public/. public/images/breeds/beagle.svg
-    // is written here as /images/breeds/beagle.svg.
-    image: z.string(),
-    imageCredit: z.string(),
+    // Path to a file under src/assets, relative to this Markdown file.
+    // src/assets/breeds/beagle.jpg is written here as
+    // ../../assets/breeds/beagle.jpg. image() checks that the file exists
+    // and hands the page an optimized image, not a raw URL.
+    image: image(),
+
+    // What the photograph shows. Used as the alt text on the breed page and the card.
+    imageAlt: z.string(),
+
+    // Credit, copied from the file's Wikimedia Commons page.
+    // imageLicense is the short name printed there, such as "CC BY-SA 4.0" or "CC0".
+    // imageLicenseUrl and imageSourceUrl are the full links from that page.
+    imageAuthor: z.string(),
     imageLicense: z.string(),
+    imageLicenseUrl: z.string().url(),
+    imageSourceUrl: z.string().url(),
 
     // true shows the breed in the featured block on the home page.
     // If you leave the line out, it is treated as false.

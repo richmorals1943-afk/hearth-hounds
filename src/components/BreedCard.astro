@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import type { CollectionEntry } from "astro:content";
 import { GROUP_LABELS, SIZE_LABELS } from "../lib/options";
 
@@ -12,7 +13,7 @@ const { data } = breed;
 
 <li class="breed-card" data-breed-card data-size={data.size} data-group={data.group}>
   <a href={`/breeds/${breed.id}`}>
-    <img src={data.image} alt="" width="640" height="480" />
+    <Image src={data.image} alt={data.imageAlt} width={640} densities={[1, 2]} />
     <div class="card-body">
       <p class="card-kicker">{GROUP_LABELS[data.group]} · {SIZE_LABELS[data.size]}</p>
       <h3>{data.name}</h3>

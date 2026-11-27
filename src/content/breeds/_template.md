@@ -7,7 +7,8 @@
 #   2. Name the copy with lowercase words and hyphens, and no leading _.
 #      poodle.md becomes the address /breeds/poodle
 #   3. Replace every value below, then replace the article under the second --- line.
-#   4. Put an image in public/images/breeds/ and point `image` at it.
+#   4. Save a photo as src/assets/breeds/<slug>.jpg and fill in the image fields.
+#      The path in `image` is relative to this file. See the README.
 #
 # Quotes around text are optional but they keep colons and commas safe.
 # Do not put quotes around numbers, true, or false.
@@ -36,9 +37,12 @@ shedding: "moderate" # low, moderate, or heavy
 healthNotes: >
   Two or three sentences on what a buyer or adopter should ask about.
   This is general education, not a diagnosis.
-image: "/images/breeds/labrador-retriever.svg"
-imageCredit: "Original illustration for the Hearth Hounds starter site"
-imageLicense: "CC0 1.0 Universal"
+image: "../../assets/breeds/sample-breed.jpg"
+imageAlt: "What the photograph shows, in one short sentence."
+imageAuthor: "Photographer name from the file page"
+imageLicense: "CC BY-SA 4.0" # the short name on the Commons page: CC0, CC BY 4.0, CC BY-SA 4.0, or Public domain
+imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Example.jpg"
 featured: false # true also lists the breed on the home page
 ---
 
