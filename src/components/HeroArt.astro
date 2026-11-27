@@ -1,29 +1,18 @@
 ---
-// Decorative picture for the home page. The heading next to it already
-// says what the site is, so this SVG is hidden from screen readers.
+// The picture beside the home-page heading. It is a labeled map, so the
+// alt text names what is actually drawn rather than hiding it.
+import { Image } from "astro:assets";
+import heroPhoto from "../assets/hero/dogs-image-world.jpg";
 ---
 
 <div class="hero-art">
-  <svg viewBox="0 0 560 480" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect width="560" height="480" rx="28" fill="#1e3a32"></rect>
-    <circle cx="300" cy="250" r="168" fill="#27493e"></circle>
-    <ellipse cx="292" cy="400" rx="150" ry="18" fill="#000" opacity="0.18"></ellipse>
-    <path
-      d="M390 250c70-10 92-78 48-112"
-      fill="none"
-      stroke="#e2be72"
-      stroke-width="26"
-      stroke-linecap="round"></path>
-    <ellipse cx="250" cy="250" rx="36" ry="52" fill="#c99a45" transform="rotate(18 250 250)"></ellipse>
-    <ellipse cx="300" cy="286" rx="118" ry="76" fill="#e2be72"></ellipse>
-    <ellipse cx="372" cy="332" rx="30" ry="46" fill="#d7ae58"></ellipse>
-    <rect x="214" y="300" width="34" height="78" rx="16" fill="#e8c57a"></rect>
-    <rect x="252" y="308" width="30" height="70" rx="15" fill="#e2be72"></rect>
-    <circle cx="196" cy="196" r="70" fill="#e8c57a"></circle>
-    <ellipse cx="132" cy="214" rx="48" ry="30" fill="#f0d7a4"></ellipse>
-    <ellipse cx="96" cy="208" rx="14" ry="11" fill="#241c16"></ellipse>
-    <circle cx="178" cy="182" r="7" fill="#241c16"></circle>
-    <circle cx="180" cy="180" r="2.4" fill="#fffaf3"></circle>
-    <path d="M118 226c16 12 36 10 48-2" fill="none" stroke="#a87440" stroke-width="3" stroke-linecap="round"></path>
-  </svg>
+  <Image
+    src={heroPhoto}
+    alt="Illustrated world map labeling fourteen dog breeds beside the countries they are associated with: Newfoundland in Canada, Labrador Retriever in the USA, Chihuahua in Mexico, Brazilian Fila in Brazil, English Bulldog in the UK, French Bulldog in France, German Shepherd in Germany, Cane Corso in Italy, Siberian Husky in Russia, Chow Chow in China, Shiba Inu in Japan, Caravan Hound in India, Rhodesian Ridgeback in South Africa, and Australian Cattle Dog in Australia."
+    layout="full-width"
+    fit="cover"
+    widths={[640, 960, 1280, 1792]}
+    sizes="(min-width: 980px) 42vw, calc(100vw - 2rem)"
+    priority
+  />
 </div>

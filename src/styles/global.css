@@ -338,9 +338,18 @@ select:focus-visible {
   margin-top: 1.2rem;
 }
 
-.hero-art svg {
+.hero-art {
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--paper-deep);
+}
+
+.hero-art img {
   width: 100%;
   height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
   display: block;
   border-radius: 28px;
 }
