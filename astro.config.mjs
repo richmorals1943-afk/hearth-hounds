@@ -4,8 +4,8 @@ import sitemap from "@astrojs/sitemap";
 
 // The full public address of the site, with https:// and no slash at the end.
 // The sitemap and the canonical link on each page are built from this value.
-// After Cloudflare Pages gives you a real URL, replace the placeholder and redeploy.
-const site = "https://hearth-hounds.pages.dev";
+// This is the live Cloudflare Workers address. Include https:// and no slash at the end.
+const site = "https://hearth-hounds.richmorals1943.workers.dev";
 
 // https://docs.astro.build/en/reference/configuration-reference/
 export default defineConfig({

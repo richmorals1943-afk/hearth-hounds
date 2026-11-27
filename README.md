@@ -177,9 +177,9 @@ You need a [Cloudflare](https://dash.cloudflare.com/sign-up) account, and the pr
    Astro 7 refuses to build on older Node. This repository also contains a `.node-version` file with that number. Setting the variable in the dashboard is the reliable switch.
 
 7. Save and deploy. The first build installs dependencies, runs `npm run build`, and uploads `dist/`. A failed build leaves the log in the dashboard. The usual causes are a Node version that is too old, or a breed Markdown file that does not match the schema.
-8. When the deploy succeeds, Cloudflare shows an address like `https://your-project.pages.dev`. Open it.
+8. When the deploy succeeds, Cloudflare shows an address like `https://hearth-hounds.richmorals1943.workers.dev`. Open it.
 9. Copy that address. In `astro.config.mjs`, replace the `site` value with it. Include `https://` and do not add a slash at the end. Commit and push. Pages will deploy again. The sitemap and the canonical links then use the real address.
-10. Visit `https://your-project.pages.dev/sitemap-index.xml` and confirm it lists the home page, the about page, the breeds index, and each breed.
+10. Visit `https://hearth-hounds.richmorals1943.workers.dev/sitemap-index.xml` and confirm it lists the home page, the about page, the breeds index, and each breed.
 
 Later pushes to the production branch build and deploy on their own. Other branches get preview addresses, which is a safe place to check a change before it is the public site.
 
