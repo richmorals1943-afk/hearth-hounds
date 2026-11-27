@@ -1,6 +1,6 @@
-# Hearth Hounds
+# Dogbreed Facts
 
-A small static website about dog breeds, built with [Astro](https://astro.build/). It is a starter you can read, run on your own computer, and later extend with a shop.
+Dogbreed Facts is a small static website about dog breeds, built with [Astro](https://astro.build/). It is a starter you can read, run on your own computer, and later extend with a shop.
 
 The sample articles are original. They are not copied from a kennel club or an encyclopedia, and they are not veterinary advice.
 
@@ -210,6 +210,8 @@ You need a [Cloudflare](https://dash.cloudflare.com/sign-up) account, and the pr
 8. When the deploy succeeds, Cloudflare shows an address like `https://hearth-hounds.richmorals1943.workers.dev`. Open it.
 9. Copy that address. In `astro.config.mjs`, replace the `site` value with it. Include `https://` and do not add a slash at the end. Commit and push. Pages will deploy again. The sitemap and the canonical links then use the real address.
 10. Visit `https://hearth-hounds.richmorals1943.workers.dev/sitemap-index.xml` and confirm it lists the home page, the about page, the breeds index, and each breed.
+
+Once dogbreed-facts.com is connected, update `site` in `astro.config.mjs` to `https://dogbreed-facts.com` (include `https://` and no slash at the end) so the sitemap and canonical links use that domain. Until then, leave `site` as the Workers address above.
 
 Later pushes to the production branch build and deploy on their own. Other branches get preview addresses, which is a safe place to check a change before it is the public site.
 
