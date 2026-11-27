@@ -1,0 +1,48 @@
+---
+// The same header is printed on every page by BaseLayout.astro.
+// Add a new link by adding one object to `links`.
+
+const links = [
+  { href: "/", label: "Home" },
+  { href: "/breeds", label: "Breeds" },
+  { href: "/about", label: "About" },
+  // Sends the visitor to the placeholder section on the home page.
+  { href: "/#shop", label: "Shop", soon: true },
+];
+
+const path = Astro.url.pathname;
+
+function isCurrent(href: string): boolean {
+  if (href === "/") return path === "/";
+  if (href.startsWith("/#")) return false;
+  return path === href || path.startsWith(`${href}/`);
+}
+---
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="/">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="36" height="36">
+          <rect width="48" height="48" rx="12" fill="#f3ead8"></rect>
+          <ellipse cx="24" cy="29" rx="10" ry="8" fill="#1e3a32"></ellipse>
+          <ellipse cx="13" cy="21" rx="4.5" ry="6" fill="#1e3a32"></ellipse>
+          <ellipse cx="35" cy="21" rx="4.5" ry="6" fill="#1e3a32"></ellipse>
+          <circle cx="18" cy="16" r="3.6" fill="#1e3a32"></circle>
+          <circle cx="30" cy="16" r="3.6" fill="#1e3a32"></circle>
+        </svg>
+      </span>
+      <span>Hearth Hounds</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      {
+        links.map((link) => (
+          <a href={link.href} aria-current={isCurrent(link.href) ? "page" : undefined}>
+            {link.label}
+            {link.soon && <span class="nav-soon">Soon</span>}
+          </a>
+        ))
+      }
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img">
+  <title>Golden Retriever</title>
+  <rect width="640" height="480" fill="#e9e1d1"/>
+  <rect x="28" y="28" width="584" height="424" rx="22" fill="#f7f3ea"/>
+  <circle cx="320" cy="270" r="156" fill="#f6e3bf"/>
+  <ellipse cx="320" cy="414" rx="110" ry="16" fill="#1c1915" opacity="0.08"/>
+  <ellipse cx="186" cy="300" rx="48" ry="104" fill="#c9923a" transform="rotate(-14 186 300)"/>
+  <ellipse cx="454" cy="300" rx="48" ry="104" fill="#c9923a" transform="rotate(14 454 300)"/>
+  <path d="M160 310c-18 36-8 78 16 96" fill="none" stroke="#e8c56a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M480 310c18 36 8 78-16 96" fill="none" stroke="#e8c56a" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="320" cy="246" rx="116" ry="122" fill="#e0b056"/>
+  <ellipse cx="320" cy="392" rx="90" ry="44" fill="#e0b056"/>
+  <path d="M250 392c20 28 120 28 140 0" fill="none" stroke="#f0d29a" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="320" cy="322" rx="56" ry="50" fill="#f0d29a"/>
+  <path d="M246 190c16-18 40-16 54 0" fill="none" stroke="#c48a30" stroke-width="5" stroke-linecap="round"/>
+  <path d="M340 190c14-16 38-18 54 0" fill="none" stroke="#c48a30" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="272" cy="222" rx="16" ry="18" fill="#3a2a1c"/>
+  <ellipse cx="368" cy="222" rx="16" ry="18" fill="#3a2a1c"/>
+  <circle cx="277" cy="216" r="4.5" fill="#f7f3ea"/>
+  <circle cx="373" cy="216" r="4.5" fill="#f7f3ea"/>
+  <ellipse cx="320" cy="300" rx="22" ry="16" fill="#3a2a1c"/>
+  <path d="M296 338c10 14 38 14 48 0" fill="none" stroke="#a87440" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img">
+  <title>Beagle</title>
+  <rect width="640" height="480" fill="#e9e1d1"/>
+  <rect x="28" y="28" width="584" height="424" rx="22" fill="#f7f3ea"/>
+  <circle cx="320" cy="250" r="150" fill="#f3eadb"/>
+  <ellipse cx="320" cy="414" rx="100" ry="16" fill="#1c1915" opacity="0.08"/>
+  <ellipse cx="196" cy="310" rx="40" ry="118" fill="#6e3b28"/>
+  <ellipse cx="444" cy="310" rx="40" ry="118" fill="#6e3b28"/>
+  <ellipse cx="320" cy="236" rx="110" ry="116" fill="#f7f4ee"/>
+  <path d="M214 168c28-70 184-78 214 8-40-28-78-36-108-20-28-10-70-6-106 12z" fill="#1c1c1c"/>
+  <ellipse cx="320" cy="156" rx="18" ry="46" fill="#f7f4ee"/>
+  <ellipse cx="250" cy="236" rx="34" ry="38" fill="#c4844a"/>
+  <ellipse cx="390" cy="236" rx="34" ry="38" fill="#c4844a"/>
+  <ellipse cx="320" cy="300" rx="48" ry="40" fill="#f7f4ee"/>
+  <ellipse cx="320" cy="392" rx="78" ry="40" fill="#f7f4ee"/>
+  <ellipse cx="286" cy="400" rx="22" ry="16" fill="#1c1c1c"/>
+  <ellipse cx="268" cy="214" rx="13" ry="15" fill="#5a341c"/>
+  <ellipse cx="372" cy="214" rx="13" ry="15" fill="#5a341c"/>
+  <circle cx="272" cy="209" r="3.5" fill="#f7f3ea"/>
+  <circle cx="376" cy="209" r="3.5" fill="#f7f3ea"/>
+  <ellipse cx="320" cy="286" rx="18" ry="13" fill="#1c1c1c"/>
+  <path d="M302 312c6 8 30 8 36 0" fill="none" stroke="#8a6248" stroke-width="3" stroke-linecap="round"/>
+</svg>

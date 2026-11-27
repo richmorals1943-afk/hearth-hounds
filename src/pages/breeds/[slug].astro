@@ -1,0 +1,128 @@
+---
+// One template for every breed.
+//
+// getStaticPaths() is the list of pages to create. It runs at build time.
+// Think of it as a mail merge: one HTML file per row in the breeds table.
+// The file name of the Markdown (without .md) becomes the address.
+// beagle.md is served at /breeds/beagle.
+
+import { getCollection, render } from "astro:content";
+import type { CollectionEntry } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ScaleMeter from "../../components/ScaleMeter.astro";
+import { sortByName } from "../../lib/breeds";
+import { formatRange, kidsLabel } from "../../lib/format";
+import {
+  ENERGY_HINTS,
+  GROOMING_HINTS,
+  GROUP_LABELS,
+  SHEDDING_LABELS,
+  SIZE_LABELS,
+} from "../../lib/options";
+
+export async function getStaticPaths() {
+  const breeds = sortByName(
+    await getCollection("breeds", ({ id }) => !id.startsWith("_")),
+  );
+
+  return breeds.map((breed) => ({
+    params: { slug: breed.id },
+    props: { breed },
+  }));
+}
+
+interface Props {
+  breed: CollectionEntry<"breeds">;
+}
+
+const { breed } = Astro.props;
+const { Content } = await render(breed);
+const data = breed.data;
+---
+
+<BaseLayout title={data.name} description={data.summary}>
+  <article class="breed-detail">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="/breeds">Breeds</a>
+      <span aria-hidden="true">/</span>
+      <span>{data.name}</span>
+    </nav>
+
+    <header class="detail-heading">
+      <p class="eyebrow">{GROUP_LABELS[data.group]}</p>
+      <h1>{data.name}</h1>
+      <p class="lede">{data.summary}</p>
+      <ul class="chips">
+        {data.temperament.map((trait) => <li>{trait}</li>)}
+      </ul>
+    </header>
+
+    <div class="detail-top">
+      <figure class="plate">
+        <img src={data.image} alt={data.name} width="640" height="480" />
+        <figcaption>
+          {data.imageCredit}. License: {data.imageLicense}.
+        </figcaption>
+      </figure>
+
+      <dl class="facts">
+        <div>
+          <dt>Size</dt>
+          <dd>{SIZE_LABELS[data.size]}</dd>
+        </div>
+        <div>
+          <dt>Weight</dt>
+          <dd>{formatRange(data.weightLbs.min, data.weightLbs.max, "lb")}</dd>
+        </div>
+        <div>
+          <dt>Height</dt>
+          <dd>{formatRange(data.heightInches.min, data.heightInches.max, "in")}</dd>
+        </div>
+        <div>
+          <dt>Lifespan</dt>
+          <dd>{formatRange(data.lifespanYears.min, data.lifespanYears.max, "years")}</dd>
+        </div>
+        <div>
+          <dt>Origin</dt>
+          <dd>{data.origin}</dd>
+        </div>
+        <div>
+          <dt>Shedding</dt>
+          <dd>{SHEDDING_LABELS[data.shedding]}</dd>
+        </div>
+        <div>
+          <dt>Kids</dt>
+          <dd>{kidsLabel(data.goodWithKids)}</dd>
+        </div>
+        <div>
+          <dt>Group</dt>
+          <dd>{GROUP_LABELS[data.group]}</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="meter-row">
+      <ScaleMeter label="Energy" value={data.energyLevel} hint={ENERGY_HINTS[data.energyLevel]} />
+      <ScaleMeter
+        label="Grooming"
+        value={data.groomingNeeds}
+        hint={GROOMING_HINTS[data.groomingNeeds]}
+      />
+    </div>
+
+    <section class="health">
+      <h2>Health notes</h2>
+      <p>{data.healthNotes}</p>
+    </section>
+
+    <div class="overview">
+      <Content />
+    </div>
+
+    <p class="back-link">
+      <a class="text-link" href="/breeds">Back to all breeds</a>
+    </p>
+  </article>
+</BaseLayout>

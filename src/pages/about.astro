@@ -1,0 +1,55 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="About"
+  description="What Hearth Hounds is for: a small original breed guide, a learning project, and a reserved spot for a future shop."
+>
+  <article class="prose-page">
+    <p class="eyebrow">The project</p>
+    <h1>About this guide</h1>
+    <p class="lede">
+      Hearth Hounds is a starter website about dog breeds. It is meant to be
+      read, then taken apart and extended by someone who already knows how to
+      code, and is new to building for the web.
+    </p>
+
+    <h2>What the pages are</h2>
+    <p>
+      Five familiar breeds each get the same facts and a short original article:
+      Labrador Retriever, German Shepherd, Golden Retriever, French Bulldog, and
+      Beagle. The words were written for this project. They are not copied from
+      a kennel club or an encyclopedia, and they are not a standard you should
+      quote as official.
+    </p>
+    <p>
+      The drawings are original placeholders, released under CC0, which means
+      you can reuse or replace them freely. When you swap in a photograph, use
+      one you have the right to publish, and fill in the image credit and
+      license fields on that breed's Markdown file.
+    </p>
+
+    <h2>What the pages are not</h2>
+    <p>
+      Nothing here is veterinary advice, a training plan, or a promise about a
+      particular dog. Health notes are prompts for questions to ask a breeder,
+      a rescue, or a vet. Real dogs miss the averages.
+    </p>
+    <p>
+      The shop is not open. The dashed panel on the home page is a reserved
+      spot so a future Snipcart setup or Shopify Buy Button has an obvious
+      place to land. No product can be added to a cart on this site today.
+    </p>
+
+    <h2>How a new breed gets onto the site</h2>
+    <p>
+      Each breed is a Markdown file in <code>src/content/breeds</code>. Copy
+      <code>_template.md</code>, rename the copy, and fill in the fields. The
+      shape of those fields is checked by the schema in
+      <code>src/content.config.ts</code>. Step-by-step instructions, including
+      how to run the site on your own computer and how to publish it on
+      Cloudflare Pages, are in the README at the root of this project.
+    </p>
+  </article>
+</BaseLayout>

@@ -1,0 +1,32 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { GROUP_LABELS, SIZE_LABELS } from "../lib/options";
+
+interface Props {
+  breed: CollectionEntry<"breeds">;
+}
+
+const { breed } = Astro.props;
+const { data } = breed;
+---
+
+<li class="breed-card" data-breed-card data-size={data.size} data-group={data.group}>
+  <a href={`/breeds/${breed.id}`}>
+    <img src={data.image} alt="" width="640" height="480" />
+    <div class="card-body">
+      <p class="card-kicker">{GROUP_LABELS[data.group]} · {SIZE_LABELS[data.size]}</p>
+      <h3>{data.name}</h3>
+      <p class="card-summary">{data.summary}</p>
+      <p class="card-energy">
+        <span class="meter-dots compact" aria-hidden="true">
+          {
+            [1, 2, 3, 4, 5].map((step) => (
+              <span class:list={["dot", { filled: step <= data.energyLevel }]} />
+            ))
+          }
+        </span>
+        Energy {data.energyLevel} / 5
+      </p>
+    </div>
+  </a>
+</li>

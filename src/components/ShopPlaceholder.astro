@@ -1,0 +1,34 @@
+---
+// FUTURE SHOP — nothing in this file can take a payment.
+//
+// When you are ready to sell something, replace the markup below with one of these:
+//
+//   Snipcart
+//     1. Create a Snipcart account and copy the script tag they give you.
+//     2. Paste that script into src/layouts/BaseLayout.astro, inside <head>.
+//     3. Replace this section with product buttons that use Snipcart's attributes.
+//
+//   Shopify Buy Button
+//     1. In Shopify, create a Buy Button sales channel and copy the embed snippet.
+//     2. Paste the snippet here, in place of the placeholder section.
+//
+// Do not commit secret API keys into this repository. If a provider gives you
+// a key, store it as an environment variable in the Cloudflare Pages dashboard.
+//
+// The home page links here with the address /#shop. Keep id="shop" on the
+// outer element, or update the link in Header.astro to match.
+---
+
+<section class="shop-placeholder" id="shop" aria-labelledby="shop-heading">
+  <p class="badge">Placeholder · not a store</p>
+  <h2 id="shop-heading">Shop</h2>
+  <p>
+    A shop can live here later — leads, bowls, books, or whatever you decide to sell.
+    Nothing on this site can be purchased today. There is no cart and no card form.
+  </p>
+  <p class="dev-note">
+    The reserved spot is the component
+    <code>src/components/ShopPlaceholder.astro</code>. The comment at the top of that
+    file says where a Snipcart setup or a Shopify Buy Button would go.
+  </p>
+</section>

@@ -1,0 +1,97 @@
+---
+// The full breed list, plus Size and Group filters that run in the browser.
+//
+// The HTML for every card is already in the page when it loads. The script
+// at the bottom only shows and hides cards. It does not call a server.
+// With JavaScript turned off, every breed stays visible.
+
+import type { CollectionEntry } from "astro:content";
+import BreedCard from "./BreedCard.astro";
+import { GROUPS, GROUP_LABELS, SIZES, SIZE_LABELS } from "../lib/options";
+
+interface Props {
+  breeds: CollectionEntry<"breeds">[];
+}
+
+const { breeds } = Astro.props;
+
+// Only offer a size or group that at least one breed actually uses.
+// Add a Toy breed later and "Toy" shows up here on its own.
+const sizesPresent = SIZES.filter((size) => breeds.some((breed) => breed.data.size === size));
+const groupsPresent = GROUPS.filter((group) => breeds.some((breed) => breed.data.group === group));
+const countLabel = breeds.length === 1 ? "Showing 1 breed" : `Showing ${breeds.length} breeds`;
+---
+
+<div class="filter-bar">
+  <div class="filter-field">
+    <label for="size-filter">Size</label>
+    <select id="size-filter">
+      <option value="all">All sizes</option>
+      {sizesPresent.map((size) => <option value={size}>{SIZE_LABELS[size]}</option>)}
+    </select>
+  </div>
+  <div class="filter-field">
+    <label for="group-filter">Group</label>
+    <select id="group-filter">
+      <option value="all">All groups</option>
+      {groupsPresent.map((group) => <option value={group}>{GROUP_LABELS[group]}</option>)}
+    </select>
+  </div>
+  <button type="button" id="reset-filters" class="text-button">Clear filters</button>
+</div>
+
+<p id="breed-count" class="result-count" aria-live="polite">{countLabel}</p>
+<p id="filter-empty" class="filter-empty" hidden>
+  No breeds match that size and group. Clear the filters to see the full list.
+</p>
+
+<ul class="breed-grid">
+  {breeds.map((breed) => <BreedCard breed={breed} />)}
+</ul>
+
+<noscript>
+  <p class="noscript-note">Filters use JavaScript. Without it, every breed stays on the page.</p>
+</noscript>
+
+<script>
+  // This block runs in the browser, after the HTML exists.
+  // It cannot see the `breeds` variable from the frontmatter above.
+  // Each card already has data-size and data-group printed into the HTML.
+
+  const sizeSelect = document.querySelector<HTMLSelectElement>("#size-filter");
+  const groupSelect = document.querySelector<HTMLSelectElement>("#group-filter");
+  const resetButton = document.querySelector<HTMLButtonElement>("#reset-filters");
+  const count = document.querySelector<HTMLElement>("#breed-count");
+  const empty = document.querySelector<HTMLElement>("#filter-empty");
+  const cards = document.querySelectorAll<HTMLElement>("[data-breed-card]");
+
+  function applyFilters(): void {
+    if (!sizeSelect || !groupSelect || !count || !empty) return;
+
+    const size = sizeSelect.value;
+    const group = groupSelect.value;
+    let shown = 0;
+
+    cards.forEach((card) => {
+      const sizeMatches = size === "all" || card.dataset.size === size;
+      const groupMatches = group === "all" || card.dataset.group === group;
+      const visible = sizeMatches && groupMatches;
+      card.hidden = !visible;
+      if (visible) shown += 1;
+    });
+
+    count.textContent = shown === 1 ? "Showing 1 breed" : `Showing ${shown} breeds`;
+    empty.hidden = shown !== 0;
+  }
+
+  sizeSelect?.addEventListener("change", applyFilters);
+  groupSelect?.addEventListener("change", applyFilters);
+  resetButton?.addEventListener("click", () => {
+    if (!sizeSelect || !groupSelect) return;
+    sizeSelect.value = "all";
+    groupSelect.value = "all";
+    applyFilters();
+  });
+
+  applyFilters();
+</script>

@@ -1,0 +1,26 @@
+---
+// Draws a 1-to-5 score as five dots, plus a plain-language hint.
+interface Props {
+  label: string;
+  value: number;
+  hint: string;
+}
+
+const { label, value, hint } = Astro.props;
+const score = Math.min(5, Math.max(1, Math.round(value)));
+---
+
+<div class="meter">
+  <div class="meter-top">
+    <span class="meter-label">{label}</span>
+    <span class="meter-score">{score} / 5</span>
+  </div>
+  <div class="meter-dots" role="img" aria-label={`${label}, ${score} out of 5`}>
+    {
+      [1, 2, 3, 4, 5].map((step) => (
+        <span class:list={["dot", { filled: step <= score }]} />
+      ))
+    }
+  </div>
+  <p class="meter-hint">{hint}</p>
+</div>

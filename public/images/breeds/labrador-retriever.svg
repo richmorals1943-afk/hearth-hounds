@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img">
+  <title>Labrador Retriever</title>
+  <rect width="640" height="480" fill="#e9e1d1"/>
+  <rect x="28" y="28" width="584" height="424" rx="22" fill="#f7f3ea"/>
+  <circle cx="320" cy="268" r="158" fill="#f3e2c0"/>
+  <ellipse cx="320" cy="412" rx="108" ry="16" fill="#1c1915" opacity="0.08"/>
+  <ellipse cx="198" cy="286" rx="54" ry="90" fill="#c99a45" transform="rotate(-18 198 286)"/>
+  <ellipse cx="442" cy="286" rx="54" ry="90" fill="#c99a45" transform="rotate(18 442 286)"/>
+  <ellipse cx="320" cy="248" rx="118" ry="124" fill="#e4c176"/>
+  <ellipse cx="320" cy="392" rx="86" ry="42" fill="#e4c176"/>
+  <ellipse cx="320" cy="404" rx="48" ry="24" fill="#f7f1e4"/>
+  <ellipse cx="320" cy="318" rx="62" ry="48" fill="#f0d7a4"/>
+  <path d="M248 196c14-16 36-18 52-6" fill="none" stroke="#b8883c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M340 190c16-12 38-10 52 6" fill="none" stroke="#b8883c" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="270" cy="220" rx="15" ry="17" fill="#2b241c"/>
+  <ellipse cx="370" cy="220" rx="15" ry="17" fill="#2b241c"/>
+  <circle cx="275" cy="214" r="4" fill="#f7f3ea"/>
+  <circle cx="375" cy="214" r="4" fill="#f7f3ea"/>
+  <ellipse cx="320" cy="292" rx="24" ry="17" fill="#241c16"/>
+  <ellipse cx="312" cy="288" rx="4" ry="2.5" fill="#6b5c50"/>
+  <ellipse cx="328" cy="288" rx="4" ry="2.5" fill="#6b5c50"/>
+  <path d="M298 332c8 12 36 12 44 0" fill="none" stroke="#8a6238" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,79 @@
+---
+// Home page.
+// getCollection("breeds") is the whole table. Filtering to featured rows
+// is like WHERE featured = true. If nobody is featured, show the first
+// three names so the section is never empty.
+
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import BreedCard from "../components/BreedCard.astro";
+import HeroArt from "../components/HeroArt.astro";
+import ShopPlaceholder from "../components/ShopPlaceholder.astro";
+import { sortByName } from "../lib/breeds";
+
+const breeds = sortByName(await getCollection("breeds"));
+const featured = breeds.filter((breed) => breed.data.featured);
+const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
+---
+
+<BaseLayout
+  title="Hearth Hounds"
+  description="A plain-language field guide to dog breeds, with the same facts on every page. Five familiar breeds to start, and a shop spot that is not open yet."
+>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">A small field guide</p>
+      <h1>Dog breeds, explained without the sales pitch.</h1>
+      <p class="lede">
+        Hearth Hounds is a short, original guide to a handful of familiar breeds.
+        Every page lists the same facts — size, coat, energy, and the health
+        questions worth asking — so you can compare dogs without wading through
+        a different format each time.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="/breeds">Browse the breeds</a>
+        <a class="button secondary" href="/about">About this guide</a>
+      </div>
+    </div>
+    <HeroArt />
+  </section>
+
+  <section class="band">
+    <div class="section-head">
+      <h2>Featured breeds</h2>
+      <a class="text-link" href="/breeds">All {breeds.length} breeds</a>
+    </div>
+    <ul class="breed-grid">
+      {spotlight.map((breed) => <BreedCard breed={breed} />)}
+    </ul>
+  </section>
+
+  <section class="band">
+    <h2>What you can compare</h2>
+    <ul class="note-grid">
+      <li>
+        <h3>One set of facts</h3>
+        <p>
+          Size, weight, height, lifespan, energy, grooming, shedding, and a
+          health note sit in the same places on every breed page.
+        </p>
+      </li>
+      <li>
+        <h3>Written for this site</h3>
+        <p>
+          The articles are original starter text. They are not club standards,
+          and they are not a substitute for a veterinarian or a trainer.
+        </p>
+      </li>
+      <li>
+        <h3>Room to grow</h3>
+        <p>
+          The list is five breeds on purpose. The shop section at the bottom
+          of this page is reserved and not connected to a payment provider.
+        </p>
+      </li>
+    </ul>
+  </section>
+
+  <ShopPlaceholder />
+</BaseLayout>

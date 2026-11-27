@@ -1,0 +1,57 @@
+---
+# TEMPLATE — this file is not a page.
+# Any breed file whose name starts with _ is ignored.
+#
+# To add a breed:
+#   1. Copy this file.
+#   2. Name the copy with lowercase words and hyphens, and no leading _.
+#      poodle.md becomes the address /breeds/poodle
+#   3. Replace every value below, then replace the article under the second --- line.
+#   4. Put an image in public/images/breeds/ and point `image` at it.
+#
+# Quotes around text are optional but they keep colons and commas safe.
+# Do not put quotes around numbers, true, or false.
+
+name: "Sample Breed"
+summary: "One or two sentences. This text is the card blurb and the search-result description."
+group: "sporting" # sporting, herding, hound, working, terrier, toy, non-sporting
+size: "medium" # small, medium, or large — this site's buckets, see the breeds page
+weightLbs:
+  min: 30
+  max: 45
+heightInches:
+  min: 16
+  max: 20
+lifespanYears:
+  min: 10
+  max: 14
+origin: "Where the breed took shape"
+temperament:
+  - "Friendly"
+  - "Curious"
+energyLevel: 3 # whole number, 1 to 5
+groomingNeeds: 2 # whole number, 1 to 5
+goodWithKids: true # true or false, no quotes
+shedding: "moderate" # low, moderate, or heavy
+healthNotes: >
+  Two or three sentences on what a buyer or adopter should ask about.
+  This is general education, not a diagnosis.
+image: "/images/breeds/labrador-retriever.svg"
+imageCredit: "Original illustration for the Hearth Hounds starter site"
+imageLicense: "CC0 1.0 Universal"
+featured: false # true also lists the breed on the home page
+---
+
+Replace this article. The three headings below are a pattern, not a rule. Write in your own words.
+
+## At home
+
+What is this dog like to live with? Say who it suits and what surprise new owners hit.
+
+## Exercise
+
+What does an ordinary day of activity look like, in plain language?
+
+## Coat
+
+What does grooming actually involve, and how much hair should someone expect?

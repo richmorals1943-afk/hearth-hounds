@@ -1,0 +1,28 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import BreedBrowser from "../../components/BreedBrowser.astro";
+import { sortByName } from "../../lib/breeds";
+
+const breeds = sortByName(
+  await getCollection("breeds", ({ id }) => !id.startsWith("_")),
+);
+---
+
+<BaseLayout
+  title="All breeds"
+  description="Browse the Hearth Hounds field guide. Filter the sample breeds by size or by kennel group."
+>
+  <header class="page-intro">
+    <p class="eyebrow">The list</p>
+    <h1>All breeds</h1>
+    <p class="lede">
+      Every breed uses the same set of facts, so the cards can be compared
+      side by side. Size here is this site's sorting bucket — small, medium,
+      or large — not a kennel-club rule. The weight range on each page is the
+      more precise number. Medium is allowed in the data even though none of
+      the starter breeds use it yet.
+    </p>
+  </header>
+  <BreedBrowser breeds={breeds} />
+</BaseLayout>
