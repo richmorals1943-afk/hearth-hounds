@@ -2,12 +2,10 @@
 // The same header is printed on every page by BaseLayout.astro.
 // Add a new link by adding one object to `links`.
 
-const links = [
+const links: { href: string; label: string; soon?: boolean }[] = [
   { href: "/", label: "Home" },
   { href: "/breeds", label: "Breeds" },
   { href: "/about", label: "About" },
-  // Sends the visitor to the placeholder section on the home page.
-  { href: "/#shop", label: "Shop", soon: true },
 ];
 
 const path = Astro.url.pathname;

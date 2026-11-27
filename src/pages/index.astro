@@ -8,7 +8,6 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import BreedCard from "../components/BreedCard.astro";
 import HeroArt from "../components/HeroArt.astro";
-import ShopPlaceholder from "../components/ShopPlaceholder.astro";
 import { sortByName } from "../lib/breeds";
 
 const breeds = sortByName(await getCollection("breeds"));
@@ -66,12 +65,9 @@ const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
       <li>
         <h3>Room to grow</h3>
         <p>
-          The list is five breeds on purpose. The shop section at the bottom
-          of this page is reserved and not connected to a payment provider.
+          The list is five breeds on purpose.
         </p>
       </li>
     </ul>
   </section>
-
-  <ShopPlaceholder />
 </BaseLayout>
