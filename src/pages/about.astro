@@ -4,52 +4,46 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout
   title="About"
-  description="What Dogbreed Facts is for: a small original breed guide, a learning project, and a reserved spot for a future shop."
+  description="Why we made Dogbreed Facts, what you'll find on the breed pages, and where the numbers come from."
 >
   <article class="prose-page">
-    <p class="eyebrow">The project</p>
+    <p class="eyebrow">About</p>
     <h1>About this guide</h1>
     <p class="lede">
-      Dogbreed Facts is a starter website about dog breeds. It is meant to be
-      read, then taken apart and extended by someone who already knows how to
-      code, and is new to building for the web.
+      We wanted one easy place to learn about dog breeds, and an honest one.
+      The same facts sit on every page, so you can see what might actually fit
+      your home.
     </p>
 
-    <h2>What the pages are</h2>
+    <h2>What you'll find</h2>
     <p>
-      Each breed gets the same facts and a short original article. The words
-      were written for this project. They are not copied from a kennel club or
-      an encyclopedia, and they are not a standard you should quote as official.
+      Sixteen breeds so far, from around the world. The map on the home page
+      shows the countries many of them are tied to. On the breed list you can
+      filter by size or by group, which helps when you already know you want a
+      small dog, or only a hound.
     </p>
     <p>
-      The photographs come from Wikimedia Commons. The line under each photo
-      names the photographer, the license, and the file it came from. The
-      drawings in <code>public/images/breeds</code> are the original
-      placeholders, released under CC0, so you can still reuse them. A new
-      breed needs a photo you have the right to publish, with the image fields
-      filled in on that breed's Markdown file.
+      Each page has a photo of a real dog. The line under it names the
+      Wikimedia Commons photographer and the license.
     </p>
 
-    <h2>What the pages are not</h2>
+    <h2>Where the numbers come from</h2>
     <p>
-      Nothing here is veterinary advice, a training plan, or a promise about a
-      particular dog. Health notes are prompts for questions to ask a breeder,
-      a rescue, or a vet. Real dogs miss the averages.
+      Heights, weights, and the other measurements come from breed standards.
+      Most of those are the AKC. A few are the FCI, when that's the club that
+      actually publishes the figure. If a number is only a minimum, or if no
+      club publishes a lifespan, we label it on the page. We'd rather mark an
+      estimate than quietly invent one.
     </p>
     <p>
-      The shop is not open. The dashed panel on the home page is a reserved
-      spot so a future Snipcart setup or Shopify Buy Button has an obvious
-      place to land. No product can be added to a cart on this site today.
+      The short articles are ours. They're not a kennel-club standard, and the
+      health notes aren't a vet visit. Real dogs miss the averages.
     </p>
 
-    <h2>How a new breed gets onto the site</h2>
+    <h2>Come back later</h2>
     <p>
-      Each breed is a Markdown file in <code>src/content/breeds</code>. Copy
-      <code>_template.md</code>, rename the copy, and fill in the fields. The
-      shape of those fields is checked by the schema in
-      <code>src/content.config.ts</code>. Step-by-step instructions, including
-      how to run the site on your own computer and how to publish it on
-      Cloudflare Pages, are in the README at the root of this project.
+      We're adding more breeds. If the one you're curious about isn't here
+      yet, check again in a while. The list should be a bit longer next time.
     </p>
   </article>
 </BaseLayout>
