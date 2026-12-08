@@ -2,9 +2,10 @@
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 
-// The full public address of the site, with https:// and no slash at the end.
+// Public site URL, with https:// and no trailing slash.
 // The sitemap and the canonical link on each page are built from this value.
-// This is the live Cloudflare Workers address. Include https:// and no slash at the end.
+// https://dogbreed-facts.com is the planned domain and is not connected yet,
+// so this stays the live Cloudflare Workers address.
 const site = "https://hearth-hounds.richmorals1943.workers.dev";
 
 // https://docs.astro.build/en/reference/configuration-reference/

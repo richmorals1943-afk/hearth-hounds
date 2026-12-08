@@ -25,7 +25,7 @@ goodWithKids: false
 shedding: "low"
 healthNotes: >
   India's published description of the breed gives size and use. It does not give a lifespan or a disease list, so this page does not invent either.
-  The 10 to 14 years on the card are a wide placeholder so the page can sit beside the others. They are not a count of how long these dogs live.
+  No club publishes a lifespan for this breed. The 10 to 14 years on the card are a wide span so this page can sit beside the others. They are not a count of how long these dogs live.
   Ask how long the parents lived, and ask a vet about hips, eyes, and whether the dog is lean or simply underfed.
 image: "../../assets/breeds/mudhol-hound.jpg"
 imageAlt: "A fawn Mudhol Hound standing in profile in a dry field, on a collar and a long line."
