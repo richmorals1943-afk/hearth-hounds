@@ -1,0 +1,302 @@
+---
+import { getImage } from "astro:assets";
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { sortByName } from "../lib/breeds";
+import type { QuizBreed } from "../lib/breed-finder";
+import { GROUP_LABELS, SHEDDING_LABELS, SIZE_LABELS } from "../lib/options";
+
+const breeds = sortByName(await getCollection("breeds"));
+const quizBreeds: QuizBreed[] = await Promise.all(
+  breeds.map(async (breed) => {
+    const image = await getImage({
+      src: breed.data.image,
+      width: 800,
+      height: 600,
+      fit: "cover",
+    });
+    return {
+      id: breed.id,
+      name: breed.data.name,
+      href: `/breeds/${breed.id}`,
+      image: image.src,
+      imageAlt: breed.data.imageAlt,
+      size: breed.data.size,
+      sizeLabel: SIZE_LABELS[breed.data.size],
+      energy: breed.data.energyLevel,
+      shedding: breed.data.shedding,
+      sheddingLabel: SHEDDING_LABELS[breed.data.shedding],
+      grooming: breed.data.groomingNeeds,
+      goodWithKids: breed.data.goodWithKids,
+      group: breed.data.group,
+      groupLabel: GROUP_LABELS[breed.data.group],
+    };
+  }),
+);
+
+const quizJson = JSON.stringify(quizBreeds).replace(/</g, "\\u003c");
+---
+
+<BaseLayout
+  title="Breed Finder"
+  description="Answer five short questions and see the five Dogbreed Facts breeds that fit your home, exercise, size, shedding, and experience."
+>
+  <header class="page-intro">
+    <p class="eyebrow">Quiz</p>
+    <h1>Breed Finder</h1>
+    <p class="lede">
+      Five questions, then the five closest dogs in this guide. The answers stay
+      in your browser. Nothing is sent to us. You can change a choice without
+      reloading the page.
+    </p>
+  </header>
+
+  <div class="finder-wrap">
+    <div id="finder-quiz"></div>
+    <div id="finder-results" hidden></div>
+  </div>
+
+  <noscript>
+    <p class="finder-wrap noscript-note">
+      The Breed Finder uses JavaScript. You can still
+      <a href="/breeds">browse every breed</a> and filter by size or group.
+    </p>
+  </noscript>
+
+  <script id="breed-finder-data" type="application/json" set:html={quizJson} />
+  <script>
+    import { rankBreeds } from "../lib/breed-finder";
+    import type { Answers, QuizBreed } from "../lib/breed-finder";
+
+    const dataEl = document.getElementById("breed-finder-data");
+    const quizEl = document.getElementById("finder-quiz");
+    const resultsEl = document.getElementById("finder-results");
+    if (!dataEl || !quizEl || !resultsEl || !dataEl.textContent) {
+      throw new Error("Breed Finder is missing its breed list.");
+    }
+
+    const breeds = JSON.parse(dataEl.textContent) as QuizBreed[];
+
+    const questions: {
+      key: keyof Answers;
+      prompt: string;
+      options: { value: string; label: string }[];
+    }[] = [
+      {
+        key: "space",
+        prompt: "Where will the dog live?",
+        options: [
+          { value: "apartment", label: "Apartment or condo" },
+          { value: "small-yard", label: "House with a small yard" },
+          { value: "large-yard", label: "House with a large yard" },
+          { value: "any", label: "No preference" },
+        ],
+      },
+      {
+        key: "energy",
+        prompt: "How much exercise can you give most days?",
+        options: [
+          { value: "low", label: "Low. Chill walks." },
+          { value: "moderate", label: "Moderate. Daily play." },
+          { value: "high", label: "High. Active adventures." },
+          { value: "any", label: "No preference" },
+        ],
+      },
+      {
+        key: "size",
+        prompt: "What size do you want?",
+        options: [
+          { value: "small", label: "Small" },
+          { value: "medium", label: "Medium" },
+          { value: "large", label: "Large or giant" },
+          { value: "any", label: "No preference" },
+        ],
+      },
+      {
+        key: "shedding",
+        prompt: "How do you feel about shedding and grooming?",
+        options: [
+          { value: "low", label: "Low-shedding preferred" },
+          { value: "moderate", label: "Moderate is fine" },
+          { value: "heavy", label: "Heavy shedding doesn't bother me" },
+          { value: "any", label: "No preference" },
+        ],
+      },
+      {
+        key: "experience",
+        prompt: "Who is this dog for?",
+        options: [
+          { value: "first", label: "First-time owner, or a family that wants an easygoing dog" },
+          { value: "experienced", label: "Experienced owner, fine with working or guarding breeds" },
+          { value: "any", label: "No preference" },
+        ],
+      },
+    ];
+
+    const answers: Partial<Answers> = {};
+    let step = 0;
+    let mode: "ask" | "edit" | "results" = "ask";
+
+    function el<K extends keyof HTMLElementTagNameMap>(
+      tag: K,
+      className?: string,
+      text?: string,
+    ): HTMLElementTagNameMap[K] {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+
+    function showResults(): void {
+      const ranked = rankBreeds(breeds, answers as Answers);
+      resultsEl.replaceChildren();
+      resultsEl.hidden = false;
+      quizEl.hidden = true;
+      mode = "results";
+
+      resultsEl.append(
+        el("h2", undefined, "Your top matches"),
+        el(
+          "p",
+          "lede",
+          "These are the closest dogs in this guide, not a promise about a particular puppy.",
+        ),
+      );
+
+      const list = el("ul", "breed-grid");
+      ranked.forEach((match, index) => {
+        const item = el("li", "breed-card");
+        const link = el("a");
+        link.href = match.breed.href;
+
+        const img = el("img");
+        img.src = match.breed.image;
+        img.alt = match.breed.imageAlt;
+        img.width = 800;
+        img.height = 600;
+
+        const body = el("div", "card-body");
+        body.append(
+          el(
+            "p",
+            "card-kicker",
+            `${index + 1}. ${match.breed.sizeLabel} · Shedding: ${match.breed.sheddingLabel}`,
+          ),
+          el("h3", undefined, match.breed.name),
+          el("p", "card-summary", match.why),
+        );
+
+        const energy = el("p", "card-energy", `Energy ${match.breed.energy} / 5`);
+        const dots = el("span", "meter-dots compact");
+        dots.setAttribute("aria-hidden", "true");
+        for (let i = 1; i <= 5; i += 1) {
+          dots.append(el("span", i <= match.breed.energy ? "dot filled" : "dot"));
+        }
+        energy.prepend(dots);
+        body.append(energy);
+
+        if (match.caveat) body.append(el("p", "match-caveat", match.caveat));
+        link.append(img, body);
+        item.append(link);
+        list.append(item);
+      });
+      resultsEl.append(list);
+
+      const actions = el("div", "finder-actions");
+      const adjust = el("button", "button secondary", "Adjust answers");
+      adjust.type = "button";
+      adjust.addEventListener("click", () => renderEdit());
+      const restart = el("button", "button", "Start over");
+      restart.type = "button";
+      restart.addEventListener("click", () => reset());
+      actions.append(adjust, restart);
+      resultsEl.append(actions);
+      resultsEl.scrollIntoView({ block: "start" });
+    }
+
+    function renderQuestion(index: number): void {
+      quizEl.hidden = false;
+      resultsEl.hidden = true;
+      quizEl.replaceChildren();
+      mode = "ask";
+      step = index;
+      const question = questions[index];
+      if (!question) return;
+
+      quizEl.append(el("p", "finder-progress", `Question ${index + 1} of ${questions.length}`));
+      quizEl.append(el("h2", undefined, question.prompt));
+      const options = el("div", "finder-options");
+      question.options.forEach((option) => {
+        const button = el("button", "finder-option", option.label);
+        button.type = "button";
+        const selected = answers[question.key] === option.value;
+        button.setAttribute("aria-pressed", selected ? "true" : "false");
+        button.addEventListener("click", () => {
+          (answers as Record<string, string>)[question.key] = option.value;
+          if (index + 1 >= questions.length) showResults();
+          else renderQuestion(index + 1);
+        });
+        options.append(button);
+      });
+      quizEl.append(options);
+
+      if (index > 0) {
+        const back = el("button", "text-button", "Previous question");
+        back.type = "button";
+        back.addEventListener("click", () => renderQuestion(index - 1));
+        quizEl.append(back);
+      }
+    }
+
+    function renderEdit(): void {
+      quizEl.hidden = false;
+      resultsEl.hidden = true;
+      quizEl.replaceChildren();
+      mode = "edit";
+      quizEl.append(el("h2", undefined, "Adjust your answers"));
+      quizEl.append(el("p", undefined, "Change any line, then update the matches."));
+
+      questions.forEach((question) => {
+        const field = el("fieldset", "finder-field");
+        field.append(el("legend", undefined, question.prompt));
+        const options = el("div", "finder-options");
+        question.options.forEach((option) => {
+          const button = el("button", "finder-option", option.label);
+          button.type = "button";
+          const selected = answers[question.key] === option.value;
+          button.setAttribute("aria-pressed", selected ? "true" : "false");
+          button.addEventListener("click", () => {
+            (answers as Record<string, string>)[question.key] = option.value;
+            renderEdit();
+          });
+          options.append(button);
+        });
+        field.append(options);
+        quizEl.append(field);
+      });
+
+      const actions = el("div", "finder-actions");
+      const update = el("button", "button", "Update matches");
+      update.type = "button";
+      update.addEventListener("click", () => showResults());
+      const restart = el("button", "button secondary", "Start over");
+      restart.type = "button";
+      restart.addEventListener("click", () => reset());
+      actions.append(update, restart);
+      quizEl.append(actions);
+      quizEl.scrollIntoView({ block: "start" });
+    }
+
+    function reset(): void {
+      (Object.keys(answers) as (keyof Answers)[]).forEach((key) => {
+        delete answers[key];
+      });
+      renderQuestion(0);
+      quizEl.scrollIntoView({ block: "start" });
+    }
+
+    renderQuestion(0);
+    void mode;
+  </script>
+</BaseLayout>

@@ -684,6 +684,73 @@ select {
   color: var(--ink-soft);
 }
 
+/* Breed Finder ----------------------------------------------------------- */
+
+.finder-wrap {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 1.2rem auto 0;
+}
+
+#finder-quiz {
+  width: min(40rem, 100%);
+}
+
+.finder-progress {
+  font-weight: 700;
+  color: var(--ink-soft);
+  margin-bottom: 0.35rem;
+}
+
+.finder-options {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.finder-option {
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  cursor: pointer;
+}
+
+.finder-option:hover,
+.finder-option[aria-pressed="true"] {
+  border-color: var(--pine);
+  background: #f8f1e2;
+}
+
+.finder-field {
+  border: 0;
+  margin: 1.3rem 0 0;
+  padding: 0;
+}
+
+.finder-field legend {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  margin-bottom: 0.65rem;
+}
+
+.finder-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 1.3rem 0 2rem;
+}
+
+.match-caveat {
+  margin: 0.35rem 0 0;
+  color: var(--ink-soft);
+}
+
+.finder-cta p {
+  max-width: 62ch;
+}
+
 /* Wider screens ----------------------------------------------------------- */
 
 @media (min-width: 700px) {
