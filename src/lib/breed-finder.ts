@@ -84,9 +84,14 @@ function joinAnd(items: string[]): string {
   return `${items.slice(0, -1).join(", ")}, and ${items[items.length - 1]}`;
 }
 
-// Guarding breeds, plus the Chow, which the first-time guide groups with them.
+// Guarding breeds, the Chow, and the Belgian Malinois. The Malinois is
+// herding on paper and a protection dog in practice, so a first home is a poor fit.
 function isPoorFirstDog(breed: QuizBreed): boolean {
-  return (breed.group === "working" && !breed.goodWithKids) || breed.id === "chow-chow";
+  return (
+    (breed.group === "working" && !breed.goodWithKids) ||
+    breed.id === "chow-chow" ||
+    breed.id === "belgian-malinois"
+  );
 }
 
 function explain(breed: QuizBreed, answers: Answers): { why: string; caveat: string } {
