@@ -35,7 +35,7 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_jum
 featured: false
 ---
 
-An Australian Shepherd is a herding dog that took its modern shape in the western United States, not in Australia. The name stuck anyway. The coat is a medium double coat, often merle, black, or red, with white markings. Males are about 20 to 23 inches and 50 to 65 pounds. Females are about 18 to 21 inches and 40 to 55. The useful description is a dog that wants a job every day.
+An Australian Shepherd is a herding dog that took its modern shape in the western United States, not in Australia. The name stuck anyway. The coat is a medium double coat, often merle, black, or red, with white markings. Males are about 20 to 23 inches and 50 to 65 pounds. Females are about 18 to 21 inches and 40 to 55 pounds. The useful description is a dog that wants a job every day.
 
 ## At home
 

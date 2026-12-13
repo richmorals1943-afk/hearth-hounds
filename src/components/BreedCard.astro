@@ -5,10 +5,12 @@ import { GROUP_LABELS, SIZE_LABELS } from "../lib/options";
 
 interface Props {
   breed: CollectionEntry<"breeds">;
+  heading?: "h2" | "h3";
 }
 
-const { breed } = Astro.props;
+const { breed, heading = "h3" } = Astro.props;
 const { data } = breed;
+const Title = heading;
 ---
 
 <li class="breed-card" data-breed-card data-size={data.size} data-group={data.group}>
@@ -16,7 +18,7 @@ const { data } = breed;
     <Image src={data.image} alt={data.imageAlt} width={640} densities={[1, 2]} />
     <div class="card-body">
       <p class="card-kicker">{GROUP_LABELS[data.group]} · {SIZE_LABELS[data.size]}</p>
-      <h3>{data.name}</h3>
+      <Title>{data.name}</Title>
       <p class="card-summary">{data.summary}</p>
       <p class="card-energy">
         <span class="meter-dots compact" aria-hidden="true">

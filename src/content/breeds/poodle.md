@@ -27,7 +27,7 @@ healthNotes: >
   The AKC standard sets height, not weight. The weights here are the ones the AKC breed page publishes for Standards: about 40 to 50 pounds for females and 60 to 70 for males.
   Low shedding is not a promise that nobody in the house will react to the dog. This is general background, not a diagnosis.
 image: "../../assets/breeds/poodle.jpg"
-imageAlt: "A brown standard Poodle with a curly coat lying on a doormat by a front door."
+imageAlt: "A brown Standard Poodle with a curly coat lying on a doormat by a front door."
 imageAuthor: "Dorian Wallender from Lake Havasu City, Arizona, USA"
 imageLicense: "CC BY-SA 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"

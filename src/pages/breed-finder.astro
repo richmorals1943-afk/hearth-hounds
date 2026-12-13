@@ -169,10 +169,12 @@ const quizJson = JSON.stringify(quizBreeds).replace(/</g, "\\u003c");
             : sizeWord
               ? `Your ${count} ${sizeWord} matches`
               : `Your top ${count} matches`;
+      const sizeCount = sizeWord ? breeds.filter((breed) => breed.size === picked.size).length : breeds.length;
+      const showingEveryDogOfThatSize = Boolean(sizeWord) && count === sizeCount;
       const lede =
         count === 0
           ? "No breeds in this guide are that size."
-          : sizeWord && count < 5
+          : showingEveryDogOfThatSize && count < 5
             ? count === 1
               ? "Only one breed in this guide is that size, so this is the match. It is not a promise about a particular puppy."
               : `Only ${count} ${sizeWord} breeds are in this guide, so these are all of them. They're ordered by the rest of your answers, not padded with other sizes.`

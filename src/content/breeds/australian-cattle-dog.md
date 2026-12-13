@@ -36,7 +36,7 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Blueheelernew.JPG"
 featured: false
 ---
 
-An Australian Cattle Dog is a compact herder built to move cattle over distance by nipping at heels. The coat is a speckled blue, with or without tan points, or a red speckle. People call the colors blue heeler and red heeler. Males are about 18 to 20 inches, females about 17 to 19, and the AKC breed page puts weight at about 35 to 50 pounds. The standard itself states the height and not the pounds.
+An Australian Cattle Dog is a compact herder built to move cattle over distance by nipping at heels. The coat is a speckled blue, with or without tan points, or a red speckle. People call the colors blue heeler and red heeler. Males are about 18 to 20 inches, females about 17 to 19 inches, and the AKC breed page puts weight at about 35 to 50 pounds. The standard itself states the height and not the pounds.
 
 The useful description is a medium dog with a working mind and more stamina than the size suggests.
 

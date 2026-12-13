@@ -36,7 +36,7 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Esme_the_Newfoundland.J
 featured: false
 ---
 
-A Newfoundland is a heavy working dog with a calm face and a lot of coat. Black is the usual color. The black-and-white pattern in the photograph is the Landseer. The breed standard gives average heights rather than a wide window: about 26 inches for females and 28 for males, with females roughly 100 to 120 pounds and males roughly 130 to 150. The useful description is a giant that wants to be near its people.
+A Newfoundland is a heavy working dog with a calm face and a lot of coat. Black is the usual color. The black-and-white pattern in the photograph is the Landseer. The breed standard gives average heights rather than a wide window: about 26 inches for females and 28 for males, with females roughly 100 to 120 pounds and males roughly 130 to 150 pounds. The useful description is a giant that wants to be near its people.
 
 ## At home
 

@@ -38,7 +38,7 @@ featured: false
 
 A Siberian Husky is a medium working dog built to pull a light load a long way. Erect ears, a brush tail, and a coat that can be gray, black, red, or white are the outline. Brown eyes, blue eyes, or one of each are all correct. The people of northeastern Siberia developed the dog. Friendliness is real. Obedience, in the retriever sense, is not part of the deal.
 
-Males stand 21 to 23.5 inches and weigh 45 to 60 pounds. Females stand 20 to 22 inches and weigh 35 to 50. The standard treats those as the outer limits, not a target at the top end.
+Males stand 21 to 23.5 inches and weigh 45 to 60 pounds. Females stand 20 to 22 inches and weigh 35 to 50 pounds. The standard treats those as the outer limits, not a target at the top end.
 
 ## At home
 

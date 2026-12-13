@@ -36,7 +36,7 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:English_Bulldog_red_&_w
 featured: false
 ---
 
-An English Bulldog is the stocky, wrinkled dog the American Kennel Club registers simply as the Bulldog. The scowl is the advertisement. Under it is a medium-size companion, about 14 to 15 inches tall, with males near 50 pounds and females near 40. The useful description is a calm, people-oriented dog whose face and body were pushed into a shape that needs a vet on speed dial.
+An English Bulldog is the stocky, wrinkled dog the American Kennel Club registers simply as the Bulldog. The scowl is the advertisement. Under it is a medium-size companion, about 14 to 15 inches tall, with males near 50 pounds and females near 40 pounds. The useful description is a calm, people-oriented dog whose face and body were pushed into a shape that needs a vet on speed dial.
 
 ## At home
 

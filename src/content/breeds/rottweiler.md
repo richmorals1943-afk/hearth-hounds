@@ -35,7 +35,7 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Rotweiller_dog_male_1.j
 featured: false
 ---
 
-A Rottweiler is a heavy working dog from Germany, used to drive cattle and guard. The outline is black with tan marks on the face, chest, and legs. Males are about 24 to 27 inches and 95 to 135 pounds. Females are about 22 to 25 inches and 80 to 100. The useful description is a confident guardian that watches first and needs a person who will train and socialize on purpose.
+A Rottweiler is a heavy working dog from Germany, used to drive cattle and guard. The outline is black with tan marks on the face, chest, and legs. Males are about 24 to 27 inches and 95 to 135 pounds. Females are about 22 to 25 inches and 80 to 100 pounds. The useful description is a confident guardian that watches first and needs a person who will train and socialize on purpose.
 
 ## At home
 

@@ -28,7 +28,7 @@ healthNotes: >
   No club publishes a lifespan for this breed. The 10 to 14 years on the card are a wide span so this page can sit beside the others. They are not a count of how long these dogs live.
   Ask how long the parents lived, and ask a vet about hips, eyes, and whether the dog is lean or simply underfed.
 image: "../../assets/breeds/mudhol-hound.jpg"
-imageAlt: "A fawn Mudhol Hound standing in profile in a dry field, on a collar and a long line."
+imageAlt: "A fawn Mudhol Hound standing in profile in a dry field, wearing a collar and a long line."
 imageAuthor: "Dananjaii"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"

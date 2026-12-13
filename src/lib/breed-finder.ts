@@ -84,29 +84,28 @@ function joinAnd(items: string[]): string {
   return `${items.slice(0, -1).join(", ")}, and ${items[items.length - 1]}`;
 }
 
+// Guarding breeds, plus the Chow, which the first-time guide groups with them.
+function isPoorFirstDog(breed: QuizBreed): boolean {
+  return (breed.group === "working" && !breed.goodWithKids) || breed.id === "chow-chow";
+}
+
 function explain(breed: QuizBreed, answers: Answers): { why: string; caveat: string } {
   const fits: string[] = [];
-  const misses: string[] = [];
 
   if (answers.size !== "any") fits.push("the size you picked");
 
   const energy = energyScore(breed.energy, answers.energy);
   if (energy === 3) fits.push("the exercise you can offer");
-  else if (energy === 0) misses.push("a different energy level than you picked");
 
   const shed = shedScore(breed.shedding, answers.shedding);
-  if (shed === 3) fits.push("shedding you said you can live with");
-  else if (shed === 0) misses.push("more shedding than you wanted");
+  if (shed === 3) fits.push("a shedding level you can live with");
 
   const space = spaceScore(breed, answers.space);
   if (space === 3) fits.push("the space you described");
-  else if (space === 0) misses.push("the space you described");
 
   const experience = experienceScore(breed, answers.experience);
   if (answers.experience === "first" && experience !== null && experience >= 2) {
-    fits.push("a first or easygoing home");
-  } else if (answers.experience === "first" && experience === 0) {
-    misses.push("a first or easygoing home");
+    fits.push("a first home or an easygoing one");
   } else if (answers.experience === "experienced" && experience === 3) {
     fits.push("an owner who's fine with a more demanding dog");
   }
@@ -115,28 +114,66 @@ function explain(breed: QuizBreed, answers: Answers): { why: string; caveat: str
     ? `Lines up on ${joinAnd(fits)}.`
     : "Closer than the rest of the list, even where a preference doesn't match.";
 
-  let caveat = "";
-  if (answers.shedding === "low" && breed.shedding === "low" && breed.grooming >= 4) {
-    caveat = "Sheds less than most, and the coat still needs regular grooming.";
-  } else if (answers.space === "apartment" && (breed.size === "large" || breed.energy >= 5)) {
-    caveat = "A large or high-drive dog is a tight fit in an apartment.";
+  const notes: string[] = [];
+  if (answers.experience === "first" && isPoorFirstDog(breed)) {
+    notes.push("A better fit after you have already lived with a dog.");
+  }
+  if (
+    (answers.shedding === "low" && breed.shedding !== "low") ||
+    (answers.shedding === "moderate" && breed.shedding === "heavy")
+  ) {
+    notes.push(`Shedding is ${breed.sheddingLabel.toLowerCase()}, not ${answers.shedding}.`);
+  }
+  if (answers.space === "apartment" && (breed.size === "large" || breed.energy >= 5)) {
+    notes.push("A large or high-drive dog is a tight fit in an apartment.");
   } else if (answers.energy === "low" && breed.energy >= 4) {
-    caveat = "Wants a longer outing than a short daily walk.";
-  } else if (answers.experience === "first" && !breed.goodWithKids) {
-    caveat = "Often better with older kids, and with someone who has already had a dog.";
-  } else if (answers.shedding === "low" && breed.shedding !== "low") {
-    caveat = `Shedding is ${breed.sheddingLabel.toLowerCase()}, not low.`;
-  } else if (!breed.goodWithKids && answers.experience !== "experienced") {
-    caveat = "Better with older kids than with toddlers.";
+    notes.push("Wants a longer outing than a short daily walk.");
+  }
+  if (answers.experience === "first" && !breed.goodWithKids && !isPoorFirstDog(breed)) {
+    notes.push("Often better with older kids, and with someone who has already had a dog.");
+  } else if (!breed.goodWithKids && answers.experience === "any") {
+    notes.push("Better with older kids than with toddlers.");
+  }
+  if (answers.shedding === "low" && breed.shedding === "low" && breed.grooming >= 4) {
+    notes.push("Sheds less than most, and the coat still needs regular grooming.");
   }
 
-  return { why, caveat };
+  return { why, caveat: notes.slice(0, 2).join(" ") };
+}
+
+function narrow(pool: QuizBreed[], keep: (breed: QuizBreed) => boolean): QuizBreed[] {
+  const next = pool.filter(keep);
+  return next.length > 0 ? next : pool;
 }
 
 export function rankBreeds(breeds: QuizBreed[], answers: Answers): Match[] {
-  // A chosen size is a hard filter. "No preference" is the only answer that keeps every size.
-  const pool =
-    answers.size === "any" ? breeds : breeds.filter((breed) => breed.size === answers.size);
+  // Size is a hard filter. The other answers drop clear contradictions when a
+  // better match is still in the pool, and fall back only when nothing else is left.
+  let pool = answers.size === "any" ? breeds : breeds.filter((breed) => breed.size === answers.size);
+
+  if (answers.energy === "low") pool = narrow(pool, (breed) => breed.energy <= 3);
+  else if (answers.energy === "high") pool = narrow(pool, (breed) => breed.energy >= 4);
+
+  if (answers.space === "apartment") {
+    pool = narrow(pool, (breed) => breed.size !== "large" && breed.energy < 5);
+  } else if (answers.space === "small-yard") {
+    pool = narrow(pool, (breed) => !(breed.size === "large" && breed.energy >= 5));
+  }
+
+  // Drop guarding breeds for a first home before shedding, so a coat preference
+  // cannot become the reason a Fila or Cane Corso is the only dog left.
+  if (answers.experience === "first") {
+    pool = narrow(pool, (breed) => !isPoorFirstDog(breed));
+  }
+
+  if (answers.shedding === "low") {
+    const lows = pool.filter((breed) => breed.shedding === "low");
+    const moderate = pool.filter((breed) => breed.shedding === "moderate");
+    if (lows.length >= 5) pool = lows;
+    else if (lows.length + moderate.length > 0) pool = [...lows, ...moderate];
+  } else if (answers.shedding === "moderate") {
+    pool = narrow(pool, (breed) => breed.shedding !== "heavy");
+  }
 
   return pool
     .map((breed) => {
