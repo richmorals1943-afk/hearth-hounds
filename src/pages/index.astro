@@ -17,7 +17,7 @@ const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
 
 <BaseLayout
   title="Dogbreed Facts"
-  description="A plain-language guide to dog breeds, with the same facts on every page."
+  description="A plain-language guide to dog breeds, with the same facts on every page and short roundups for choosing one."
 >
   <section class="hero">
     <div class="hero-copy">
@@ -46,6 +46,31 @@ const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
   </section>
 
   <section class="band">
+    <div class="section-head">
+      <h2>Roundup guides</h2>
+      <a class="text-link" href="/guides">All guides</a>
+    </div>
+    <ul class="note-grid">
+      <li>
+        <h3><a href="/guides/best-family-dogs">Best family dogs</a></h3>
+        <p>Who often lives well with children, and the catch that comes with each one.</p>
+      </li>
+      <li>
+        <h3><a href="/guides/best-apartment-dogs">Best apartment dogs</a></h3>
+        <p>Who fits a smaller home, and who will be miserable without a job and a yard.</p>
+      </li>
+      <li>
+        <h3><a href="/guides/low-shedding-dog-breeds">Low-shedding dog breeds</a></h3>
+        <p>Poodles and Yorkies shed less. No dog here is a promise against allergies.</p>
+      </li>
+      <li>
+        <h3><a href="/guides/best-dogs-for-first-time-owners">Best dogs for first-time owners</a></h3>
+        <p>Dogs you can learn on, and breeds that are a lot to take on first.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="band">
     <h2>What you can compare</h2>
     <ul class="note-grid">
       <li>
@@ -63,9 +88,10 @@ const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
         </p>
       </li>
       <li>
-        <h3>Sixteen breeds</h3>
+        <h3>{breeds.length} breeds</h3>
         <p>
-          The guide includes every dog on the home-page map, plus a Beagle and a Golden Retriever.
+          The full list is every breed in the guide, including the dogs on the
+          map. The guides compare them for a few common homes.
         </p>
       </li>
     </ul>
