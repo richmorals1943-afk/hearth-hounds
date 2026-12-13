@@ -2,6 +2,7 @@
 import { getImage } from "astro:assets";
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumb from "../components/Breadcrumb.astro";
 import { sortByName } from "../lib/breeds";
 import { formatRange } from "../lib/format";
 import {
@@ -53,13 +54,20 @@ const popular = [
   { a: "border-collie", b: "australian-shepherd", label: "Border Collie vs. Australian Shepherd" },
   { a: "bernese-mountain-dog", b: "great-dane", label: "Bernese Mountain Dog vs. Great Dane" },
 ];
+
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Compare", href: "/compare/" },
+];
 ---
 
 <BaseLayout
   title="Compare breeds"
   description="Compare any two Dogbreed Facts breeds side by side: size, coat, energy, grooming, and the health note."
+  crumbs={crumbs}
 >
   <header class="page-intro">
+    <Breadcrumb items={crumbs} />
     <p class="eyebrow">Compare</p>
     <h1>Compare breeds</h1>
     <p class="lede">

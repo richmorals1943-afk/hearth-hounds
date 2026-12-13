@@ -1,0 +1,32 @@
+---
+// Visible trail. The last item is the current page, so it is not a link.
+// JSON-LD for the same trail is emitted by BaseLayout from the crumbs prop.
+
+interface Crumb {
+  name: string;
+  href: string;
+}
+
+interface Props {
+  items: Crumb[];
+}
+
+const { items } = Astro.props;
+---
+
+<nav class="crumb" aria-label="Breadcrumb">
+  {
+    items.flatMap((item, index) => {
+      const parts = [];
+      if (index > 0) parts.push(<span aria-hidden="true">/</span>);
+      parts.push(
+        index === items.length - 1 ? (
+          <span aria-current="page">{item.name}</span>
+        ) : (
+          <a href={item.href}>{item.name}</a>
+        ),
+      );
+      return parts;
+    })
+  }
+</nav>

@@ -6,8 +6,9 @@
 // The file name of the Markdown (without .md) becomes the address.
 // beagle.md is served at /breeds/beagle.
 
-import { Image } from "astro:assets";
+import { getImage } from "astro:assets";
 import { getCollection, render } from "astro:content";
+import Breadcrumb from "../../components/Breadcrumb.astro";
 import type { CollectionEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ScaleMeter from "../../components/ScaleMeter.astro";
@@ -39,17 +40,23 @@ interface Props {
 const { breed } = Astro.props;
 const { Content } = await render(breed);
 const data = breed.data;
+const hero = await getImage({ src: data.image, width: 1200 });
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Breeds", href: "/breeds/" },
+  { name: data.name, href: Astro.url.pathname },
+];
 ---
 
-<BaseLayout title={data.name} description={data.summary}>
+<BaseLayout
+  title={data.name}
+  description={data.summary}
+  crumbs={crumbs}
+  article
+  image={hero.src}
+>
   <article class="breed-detail">
-    <nav class="crumb" aria-label="Breadcrumb">
-      <a href="/">Home</a>
-      <span aria-hidden="true">/</span>
-      <a href="/breeds">Breeds</a>
-      <span aria-hidden="true">/</span>
-      <span>{data.name}</span>
-    </nav>
+    <Breadcrumb items={crumbs} />
 
     <header class="detail-heading">
       <p class="eyebrow">{GROUP_LABELS[data.group]}</p>
@@ -62,7 +69,14 @@ const data = breed.data;
 
     <div class="detail-top">
       <figure class="plate">
-        <Image src={data.image} alt={data.imageAlt} width={1200} />
+        <img
+          src={hero.src}
+          alt={data.imageAlt}
+          width={hero.attributes.width}
+          height={hero.attributes.height}
+          srcset={hero.srcSet.attribute}
+          decoding="async"
+        />
         <figcaption>
           Photo: {data.imageAuthor},{" "}
           <a href={data.imageLicenseUrl}>{data.imageLicense}</a>, via{" "}

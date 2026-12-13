@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumb from "./Breadcrumb.astro";
 
 interface Props {
   title: string;
@@ -7,17 +8,16 @@ interface Props {
 }
 
 const { title, description } = Astro.props;
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Guides", href: "/guides/" },
+  { name: title, href: Astro.url.pathname },
+];
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} crumbs={crumbs} article>
   <article class="prose-page">
-    <nav class="crumb" aria-label="Breadcrumb">
-      <a href="/">Home</a>
-      <span aria-hidden="true">/</span>
-      <a href="/guides">Guides</a>
-      <span aria-hidden="true">/</span>
-      <span>{title}</span>
-    </nav>
+    <Breadcrumb items={crumbs} />
     <p class="eyebrow">Guides</p>
     <h1>{title}</h1>
     <slot />

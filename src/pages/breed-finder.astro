@@ -2,6 +2,7 @@
 import { getImage } from "astro:assets";
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumb from "../components/Breadcrumb.astro";
 import { sortByName } from "../lib/breeds";
 import type { QuizBreed } from "../lib/breed-finder";
 import { GROUP_LABELS, SHEDDING_LABELS, SIZE_LABELS } from "../lib/options";
@@ -35,13 +36,19 @@ const quizBreeds: QuizBreed[] = await Promise.all(
 );
 
 const quizJson = JSON.stringify(quizBreeds).replace(/</g, "\\u003c");
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Breed Finder", href: "/breed-finder/" },
+];
 ---
 
 <BaseLayout
   title="Breed Finder"
   description="Answer five short questions and see the five Dogbreed Facts breeds that fit your home, exercise, size, shedding, and experience."
+  crumbs={crumbs}
 >
   <header class="page-intro">
+    <Breadcrumb items={crumbs} />
     <p class="eyebrow">Quiz</p>
     <h1>Breed Finder</h1>
     <p class="lede">

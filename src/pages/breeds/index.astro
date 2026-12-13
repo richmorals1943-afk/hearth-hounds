@@ -2,7 +2,13 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import BreedBrowser from "../../components/BreedBrowser.astro";
+import Breadcrumb from "../../components/Breadcrumb.astro";
 import { sortByName } from "../../lib/breeds";
+
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Breeds", href: "/breeds/" },
+];
 
 const breeds = sortByName(
   await getCollection("breeds", ({ id }) => !id.startsWith("_")),
@@ -12,8 +18,10 @@ const breeds = sortByName(
 <BaseLayout
   title="All breeds"
   description="Browse the Dogbreed Facts field guide. Filter the breeds by size or by kennel group."
+  crumbs={crumbs}
 >
   <header class="page-intro">
+    <Breadcrumb items={crumbs} />
     <p class="eyebrow">The list</p>
     <h1>All breeds</h1>
     <p class="lede">

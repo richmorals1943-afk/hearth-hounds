@@ -1,41 +1,27 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import { guides } from "../../lib/guides";
 
-const guides = [
-  {
-    href: "/guides/best-family-dogs",
-    title: "Best family dogs",
-    text: "Breeds in this guide that often live well with children, and the size, noise, or health catch that comes with each one.",
-  },
-  {
-    href: "/guides/best-apartment-dogs",
-    title: "Best apartment dogs",
-    text: "Who can live in a smaller home, who will be miserable there, and why barking still counts.",
-  },
-  {
-    href: "/guides/low-shedding-dog-breeds",
-    title: "Low-shedding dog breeds",
-    text: "Poodles, Portuguese Water Dogs, and a few toy breeds shed less. Nobody in this catalog is a promise against allergies.",
-  },
-  {
-    href: "/guides/best-dogs-for-first-time-owners",
-    title: "Best dogs for first-time owners",
-    text: "Dogs that forgive a learning curve, and the breeds that are a lot to take on before you have lived with one.",
-  },
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Guides", href: "/guides/" },
 ];
 ---
 
 <BaseLayout
   title="Roundup guides"
-  description="Short roundups of the Dogbreed Facts breeds: family dogs, apartment dogs, low shedding, and first-time owners."
+  description={`Short roundups of the Dogbreed Facts breeds. ${guides.length} guides, each one a comparison of dogs that already have a full page here.`}
+  crumbs={crumbs}
 >
   <header class="page-intro">
+    <Breadcrumb items={crumbs} />
     <p class="eyebrow">Guides</p>
     <h1>Roundup guides</h1>
     <p class="lede">
-      These pages compare breeds that already have a full write-up here. They
-      are not a ranking of every dog in the world, and they are not a promise
-      about the puppy in front of you.
+      These {guides.length} pages compare breeds that already have a full
+      write-up here. They are not a ranking of every dog in the world, and
+      they are not a promise about the puppy in front of you.
     </p>
   </header>
   <ul class="note-grid">

@@ -12,17 +12,79 @@ import "@fontsource-variable/source-sans-3/wght.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 
+interface Crumb {
+  name: string;
+  href: string;
+}
+
 interface Props {
   title: string;
   description: string;
+  crumbs?: Crumb[];
+  article?: boolean;
+  image?: string;
+  website?: boolean;
 }
 
-const { title, description } = Astro.props;
+const { title, description, crumbs = [], article = false, image, website = false } = Astro.props;
 const siteName = "Dogbreed Facts";
 const fullTitle = title === siteName ? title : `${title} · ${siteName}`;
 
 // Astro.site comes from the `site` setting in astro.config.mjs.
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astro.url;
+const siteOrigin = Astro.site ? new URL("/", Astro.site).href : canonical.origin + "/";
+
+function absolute(href: string): string {
+  if (href.startsWith("http://") || href.startsWith("https://")) return href;
+  return new URL(href, siteOrigin).href;
+}
+
+const organization = {
+  "@type": "Organization",
+  name: siteName,
+  url: siteOrigin,
+};
+
+const schemas: Record<string, unknown>[] = [];
+
+if (website) {
+  schemas.push({
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: siteName,
+    url: siteOrigin,
+    description,
+  });
+}
+
+if (crumbs.length > 0) {
+  schemas.push({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((crumb, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crumb.name,
+      item: absolute(crumb.href),
+    })),
+  });
+}
+
+if (article) {
+  const articleSchema: Record<string, unknown> = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: title,
+    description,
+    url: canonical.href,
+    author: organization,
+    publisher: organization,
+  };
+  if (image) articleSchema.image = absolute(image);
+  schemas.push(articleSchema);
+}
+
+const jsonLd = schemas.map((schema) => JSON.stringify(schema).replace(/</g, "\\u003c"));
 ---
 
 <html lang="en">
@@ -40,6 +102,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astro.u
     <meta name="theme-color" content="#1e3a32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
+    {jsonLd.map((block) => <script type="application/ld+json" set:html={block} />)}
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
