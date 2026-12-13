@@ -758,12 +758,107 @@ select {
   max-width: 62ch;
 }
 
+/* Compare ----------------------------------------------------------------- */
+
+.compare-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem 1rem;
+  align-items: end;
+  margin-bottom: 1.2rem;
+}
+
+.compare-picks .button {
+  margin-bottom: 0.15rem;
+}
+
+.compare-grid {
+  display: grid;
+  gap: 1.15rem;
+  margin-bottom: 2rem;
+}
+
+.compare-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.compare-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #e9e1d1;
+}
+
+.compare-card .card-body {
+  padding: 1rem 1.1rem 1.2rem;
+}
+
+.compare-card h2 {
+  font-size: clamp(1.45rem, 2vw, 1.8rem);
+  margin: 0 0 0.45rem;
+}
+
+.compare-card .facts {
+  margin: 0.8rem 0 0.2rem;
+}
+
+.compare-card .meter {
+  background: transparent;
+  border: 0;
+  padding: 0.35rem 0 0;
+}
+
+.compare-card .health {
+  margin-top: 0.8rem;
+}
+
+.compare-card .health h3 {
+  font-size: 1.05rem;
+  margin: 0 0 0.35rem;
+}
+
+.compare-more {
+  margin: 0.9rem 0 0;
+}
+
+.pill-row {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 0;
+  margin: 0 0 2rem;
+}
+
+.pill {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  padding: 0.45rem 0.85rem;
+  font-weight: 650;
+}
+
+.pill:hover,
+.pill[aria-current="true"] {
+  border-color: var(--pine);
+  background: #f8f1e2;
+  color: var(--ink);
+}
+
 /* Wider screens ----------------------------------------------------------- */
 
 @media (min-width: 700px) {
   .breed-grid,
   .note-grid,
-  .meter-row {
+  .meter-row,
+  .compare-grid {
     grid-template-columns: 1fr 1fr;
   }
 

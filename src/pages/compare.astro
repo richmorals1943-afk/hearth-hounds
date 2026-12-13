@@ -1,0 +1,305 @@
+---
+import { getImage } from "astro:assets";
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { sortByName } from "../lib/breeds";
+import { formatRange } from "../lib/format";
+import {
+  ENERGY_HINTS,
+  GROOMING_HINTS,
+  GROUP_LABELS,
+  SHEDDING_LABELS,
+  SIZE_LABELS,
+} from "../lib/options";
+
+const breeds = sortByName(await getCollection("breeds"));
+const compareBreeds = await Promise.all(
+  breeds.map(async (breed) => {
+    const image = await getImage({
+      src: breed.data.image,
+      width: 800,
+      height: 600,
+      fit: "cover",
+    });
+    return {
+      id: breed.id,
+      name: breed.data.name,
+      href: `/breeds/${breed.id}`,
+      image: image.src,
+      imageAlt: breed.data.imageAlt,
+      group: GROUP_LABELS[breed.data.group],
+      size: SIZE_LABELS[breed.data.size],
+      weight: formatRange(breed.data.weightLbs.min, breed.data.weightLbs.max, "lb"),
+      height: formatRange(breed.data.heightInches.min, breed.data.heightInches.max, "in"),
+      lifespan: formatRange(breed.data.lifespanYears.min, breed.data.lifespanYears.max, "years"),
+      energy: breed.data.energyLevel,
+      energyHint: ENERGY_HINTS[breed.data.energyLevel],
+      grooming: breed.data.groomingNeeds,
+      groomingHint: GROOMING_HINTS[breed.data.groomingNeeds],
+      shedding: SHEDDING_LABELS[breed.data.shedding],
+      health: breed.data.healthNotes.replace(/\s+/g, " ").trim(),
+      summary: breed.data.summary,
+    };
+  }),
+);
+
+const compareJson = JSON.stringify(compareBreeds).replace(/</g, "\\u003c");
+
+const popular = [
+  { a: "golden-retriever", b: "labrador-retriever", label: "Golden Retriever vs. Labrador Retriever" },
+  { a: "french-bulldog", b: "pug", label: "French Bulldog vs. Pug" },
+  { a: "german-shepherd", b: "doberman-pinscher", label: "German Shepherd vs. Doberman Pinscher" },
+  { a: "poodle", b: "portuguese-water-dog", label: "Poodle vs. Portuguese Water Dog" },
+  { a: "border-collie", b: "australian-shepherd", label: "Border Collie vs. Australian Shepherd" },
+  { a: "bernese-mountain-dog", b: "great-dane", label: "Bernese Mountain Dog vs. Great Dane" },
+];
+---
+
+<BaseLayout
+  title="Compare breeds"
+  description="Compare any two Dogbreed Facts breeds side by side: size, coat, energy, grooming, and the health note."
+>
+  <header class="page-intro">
+    <p class="eyebrow">Compare</p>
+    <h1>Compare breeds</h1>
+    <p class="lede">
+      Pick two dogs from this guide and see the same facts next to each other.
+      The choice stays in the page address, so you can share it. Nothing is sent to us.
+    </p>
+  </header>
+
+  <div class="finder-wrap">
+    <div class="compare-picks">
+      <label class="filter-field">
+        First breed
+        <select id="compare-a"></select>
+      </label>
+      <button type="button" class="button secondary" id="compare-swap">Swap</button>
+      <label class="filter-field">
+        Second breed
+        <select id="compare-b"></select>
+      </label>
+    </div>
+
+    <div id="compare-results"></div>
+
+    <h2>Popular comparisons</h2>
+    <ul class="pill-row">
+      {
+        popular.map((item) => (
+          <li>
+            <a class="pill" href={`/compare/?a=${item.a}&b=${item.b}`} data-a={item.a} data-b={item.b}>
+              {item.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+
+  <noscript>
+    <p class="finder-wrap noscript-note">
+      Compare uses JavaScript. You can still
+      <a href="/breeds">browse every breed</a> and open two pages side by side in your browser.
+    </p>
+  </noscript>
+
+  <script id="compare-data" type="application/json" set:html={compareJson} />
+  <script>
+    type CompareBreed = {
+      id: string;
+      name: string;
+      href: string;
+      image: string;
+      imageAlt: string;
+      group: string;
+      size: string;
+      weight: string;
+      height: string;
+      lifespan: string;
+      energy: number;
+      energyHint: string;
+      grooming: number;
+      groomingHint: string;
+      shedding: string;
+      health: string;
+      summary: string;
+    };
+
+    const dataEl = document.getElementById("compare-data");
+    const resultsEl = document.getElementById("compare-results");
+    const selectA = document.getElementById("compare-a");
+    const selectB = document.getElementById("compare-b");
+    const swapButton = document.getElementById("compare-swap");
+    if (
+      !dataEl ||
+      !resultsEl ||
+      !selectA ||
+      !selectB ||
+      !swapButton ||
+      !(selectA instanceof HTMLSelectElement) ||
+      !(selectB instanceof HTMLSelectElement) ||
+      !dataEl.textContent
+    ) {
+      throw new Error("Compare is missing its breed list.");
+    }
+
+    const breeds = JSON.parse(dataEl.textContent) as CompareBreed[];
+    const byId = new Map(breeds.map((breed) => [breed.id, breed]));
+    const defaultA = "golden-retriever";
+    const defaultB = "labrador-retriever";
+
+    function el<K extends keyof HTMLElementTagNameMap>(
+      tag: K,
+      className?: string,
+      text?: string,
+    ): HTMLElementTagNameMap[K] {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+
+    for (const breed of breeds) {
+      selectA.append(new Option(breed.name, breed.id));
+      selectB.append(new Option(breed.name, breed.id));
+    }
+
+    function fallbackId(id: string | null, backup: string): string {
+      if (id && byId.has(id)) return id;
+      return byId.has(backup) ? backup : breeds[0].id;
+    }
+
+    function differentFrom(id: string): string {
+      const other = breeds.find((breed) => breed.id !== id);
+      return other ? other.id : id;
+    }
+
+    function readPair(): { a: string; b: string } {
+      const params = new URLSearchParams(window.location.search);
+      let a = fallbackId(params.get("a"), defaultA);
+      let b = fallbackId(params.get("b"), defaultB);
+      if (a === b) b = differentFrom(a);
+      return { a, b };
+    }
+
+    function writeUrl(a: string, b: string): void {
+      const next = `${window.location.pathname}?a=${encodeURIComponent(a)}&b=${encodeURIComponent(b)}`;
+      window.history.replaceState(null, "", next);
+    }
+
+    function meter(label: string, score: number, hint: string): HTMLElement {
+      const wrap = el("div", "meter");
+      const top = el("div", "meter-top");
+      top.append(el("span", "meter-label", label), el("span", "meter-score", `${score} / 5`));
+      const dots = el("div", "meter-dots");
+      dots.setAttribute("role", "img");
+      dots.setAttribute("aria-label", `${label}, ${score} out of 5`);
+      for (let step = 1; step <= 5; step += 1) {
+        dots.append(el("span", step <= score ? "dot filled" : "dot"));
+      }
+      wrap.append(top, dots, el("p", "meter-hint", hint));
+      return wrap;
+    }
+
+    function fact(term: string, value: string): HTMLElement {
+      const row = el("div");
+      row.append(el("dt", undefined, term), el("dd", undefined, value));
+      return row;
+    }
+
+    function column(breed: CompareBreed): HTMLElement {
+      const card = el("article", "compare-card");
+      const img = el("img");
+      img.src = breed.image;
+      img.alt = breed.imageAlt;
+      img.width = 800;
+      img.height = 600;
+      card.append(img);
+
+      const body = el("div", "card-body");
+      body.append(el("h2", undefined, breed.name), el("p", undefined, breed.summary));
+
+      const facts = el("dl", "facts");
+      facts.append(
+        fact("Group", breed.group),
+        fact("Size", breed.size),
+        fact("Weight", breed.weight),
+        fact("Height", breed.height),
+        fact("Lifespan", breed.lifespan),
+        fact("Shedding", breed.shedding),
+      );
+      body.append(facts, meter("Energy", breed.energy, breed.energyHint), meter("Grooming", breed.grooming, breed.groomingHint));
+
+      const health = el("div", "health");
+      health.append(el("h3", undefined, "Health notes"), el("p", undefined, breed.health));
+      body.append(health);
+
+      const link = el("a", "text-link", `Read the ${breed.name} page`);
+      link.href = breed.href;
+      const more = el("p", "compare-more");
+      more.append(link);
+      body.append(more);
+      card.append(body);
+      return card;
+    }
+
+    function markPills(a: string, b: string): void {
+      document.querySelectorAll<HTMLAnchorElement>(".pill").forEach((pill) => {
+        const match =
+          (pill.dataset.a === a && pill.dataset.b === b) ||
+          (pill.dataset.a === b && pill.dataset.b === a);
+        pill.setAttribute("aria-current", match ? "true" : "false");
+      });
+    }
+
+    function render(): void {
+      let a = selectA.value;
+      let b = selectB.value;
+      if (!byId.has(a)) a = fallbackId(null, defaultA);
+      if (!byId.has(b) || b === a) b = differentFrom(a);
+      selectA.value = a;
+      selectB.value = b;
+      const left = byId.get(a);
+      const right = byId.get(b);
+      if (!left || !right) return;
+      const grid = el("div", "compare-grid");
+      grid.append(column(left), column(right));
+      resultsEl.replaceChildren(grid);
+      writeUrl(a, b);
+      markPills(a, b);
+    }
+
+    const initial = readPair();
+    selectA.value = initial.a;
+    selectB.value = initial.b;
+    render();
+
+    selectA.addEventListener("change", () => {
+      if (selectA.value === selectB.value) selectB.value = differentFrom(selectA.value);
+      render();
+    });
+    selectB.addEventListener("change", () => {
+      if (selectB.value === selectA.value) selectA.value = differentFrom(selectB.value);
+      render();
+    });
+    swapButton.addEventListener("click", () => {
+      const nextA = selectB.value;
+      selectB.value = selectA.value;
+      selectA.value = nextA;
+      render();
+    });
+
+    document.querySelectorAll<HTMLAnchorElement>(".pill").forEach((pill) => {
+      pill.addEventListener("click", (event) => {
+        const a = pill.dataset.a;
+        const b = pill.dataset.b;
+        if (!a || !b || !byId.has(a) || !byId.has(b)) return;
+        event.preventDefault();
+        selectA.value = a;
+        selectB.value = b;
+        render();
+      });
+    });
+  </script>
+</BaseLayout>
