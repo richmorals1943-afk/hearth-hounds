@@ -4,9 +4,7 @@ import sitemap from "@astrojs/sitemap";
 
 // Public site URL, with https:// and no trailing slash.
 // The sitemap and the canonical link on each page are built from this value.
-// https://dogbreed-facts.com is the planned domain and is not connected yet,
-// so this stays the live Cloudflare Workers address.
-const site = "https://hearth-hounds.richmorals1943.workers.dev";
+const site = "https://dogbreed-facts.com";
 
 // https://docs.astro.build/en/reference/configuration-reference/
 export default defineConfig({
