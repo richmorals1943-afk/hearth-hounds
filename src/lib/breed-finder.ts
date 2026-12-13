@@ -37,16 +37,6 @@ export type Match = {
   caveat: string;
 };
 
-const SIZE_ORDER = { small: 0, medium: 1, large: 2 } as const;
-
-function sizeScore(size: QuizBreed["size"], pref: SizePref): number | null {
-  if (pref === "any") return null;
-  const gap = Math.abs(SIZE_ORDER[size] - SIZE_ORDER[pref]);
-  if (gap === 0) return 3;
-  if (gap === 1) return 1;
-  return 0;
-}
-
 function energyScore(level: number, pref: EnergyPref): number | null {
   if (pref === "any") return null;
   if (pref === "low") return level <= 2 ? 3 : level === 3 ? 1 : 0;
@@ -98,9 +88,7 @@ function explain(breed: QuizBreed, answers: Answers): { why: string; caveat: str
   const fits: string[] = [];
   const misses: string[] = [];
 
-  const size = sizeScore(breed.size, answers.size);
-  if (size === 3) fits.push("the size you picked");
-  else if (size === 0) misses.push("a different size than you picked");
+  if (answers.size !== "any") fits.push("the size you picked");
 
   const energy = energyScore(breed.energy, answers.energy);
   if (energy === 3) fits.push("the exercise you can offer");
@@ -146,10 +134,13 @@ function explain(breed: QuizBreed, answers: Answers): { why: string; caveat: str
 }
 
 export function rankBreeds(breeds: QuizBreed[], answers: Answers): Match[] {
-  return breeds
+  // A chosen size is a hard filter. "No preference" is the only answer that keeps every size.
+  const pool =
+    answers.size === "any" ? breeds : breeds.filter((breed) => breed.size === answers.size);
+
+  return pool
     .map((breed) => {
       const parts = [
-        sizeScore(breed.size, answers.size),
         energyScore(breed.energy, answers.energy),
         shedScore(breed.shedding, answers.shedding),
         spaceScore(breed, answers.space),

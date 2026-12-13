@@ -45,7 +45,7 @@ const quizJson = JSON.stringify(quizBreeds).replace(/</g, "\\u003c");
     <p class="eyebrow">Quiz</p>
     <h1>Breed Finder</h1>
     <p class="lede">
-      Five questions, then the five closest dogs in this guide. The answers stay
+      Five questions, then up to five of the closest dogs in this guide. The answers stay
       in your browser. Nothing is sent to us. You can change a choice without
       reloading the page.
     </p>
@@ -149,20 +149,36 @@ const quizJson = JSON.stringify(quizBreeds).replace(/</g, "\\u003c");
     }
 
     function showResults(): void {
-      const ranked = rankBreeds(breeds, answers as Answers);
+      const picked = answers as Answers;
+      const ranked = rankBreeds(breeds, picked);
       resultsEl.replaceChildren();
       resultsEl.hidden = false;
       quizEl.hidden = true;
       mode = "results";
 
-      resultsEl.append(
-        el("h2", undefined, "Your top matches"),
-        el(
-          "p",
-          "lede",
-          "These are the closest dogs in this guide, not a promise about a particular puppy.",
-        ),
-      );
+      const count = ranked.length;
+      const sizeWord =
+        picked.size === "small" ? "small" : picked.size === "medium" ? "medium" : picked.size === "large" ? "large" : "";
+      const heading =
+        count === 0
+          ? "No matches"
+          : count === 1
+            ? sizeWord
+              ? `Your ${sizeWord} match`
+              : "Your top match"
+            : sizeWord
+              ? `Your ${count} ${sizeWord} matches`
+              : `Your top ${count} matches`;
+      const lede =
+        count === 0
+          ? "No breeds in this guide are that size."
+          : sizeWord && count < 5
+            ? count === 1
+              ? "Only one breed in this guide is that size, so this is the match. It is not a promise about a particular puppy."
+              : `Only ${count} ${sizeWord} breeds are in this guide, so these are all of them. They're ordered by the rest of your answers, not padded with other sizes.`
+            : "These are the closest dogs in this guide, not a promise about a particular puppy.";
+
+      resultsEl.append(el("h2", undefined, heading), el("p", "lede", lede));
 
       const list = el("ul", "breed-grid");
       ranked.forEach((match, index) => {
