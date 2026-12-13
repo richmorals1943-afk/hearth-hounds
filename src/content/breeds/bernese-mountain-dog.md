@@ -31,7 +31,7 @@ imageAuthor: "FriendlyToaster"
 imageLicense: "CC BY 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg"
-featured: false
+featured: true
 ---
 
 A Bernese Mountain Dog is a large Swiss farm dog, built to draft and to drive cattle, with a long tricolor coat: black, with rust and white. Males are 25 to 27.5 inches and 80 to 115 pounds. Females are 23 to 26 inches and 70 to 95 pounds. The useful description is a good-natured giant that sheds, leans, and too often lives a shorter life than the temperament deserves.

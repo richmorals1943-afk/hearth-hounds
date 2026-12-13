@@ -33,7 +33,7 @@ imageAuthor: "IDS.photos from Tiverton, UK"
 imageLicense: "CC BY-SA 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg"
-featured: true
+featured: false
 ---
 
 A Labrador is built like a friendly athlete: a broad head, a thick tail that can clear a coffee table, and a short coat that still manages to shed. The useful part is the personality. This is a dog that wants a person, a task, and then another task.

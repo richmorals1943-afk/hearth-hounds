@@ -33,7 +33,7 @@ imageAuthor: "Canarian"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Beagle_red_&_white_1.jpg"
-featured: false
+featured: true
 ---
 
 A Beagle is a small hound with a large opinion about smells. The usual picture is a tricolor coat, long velvet ears, and a tail carried up like a flag. They were bred to follow a scent with other hounds and to give voice when they found it. In a house that becomes a friendly, food-loving, surprisingly loud dog.

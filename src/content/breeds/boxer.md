@@ -32,7 +32,7 @@ imageAuthor: "OleNeitzel"
 imageLicense: "CC BY 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Deutscher_Boxer_Elmo_vom_Freudenreich,_liegend.jpg"
-featured: false
+featured: true
 ---
 
 A Boxer is a square, muscular working dog with a short muzzle, a wrinkled forehead, and a sense of humor that lasts well into adulthood. Males are about 23 to 25 inches and 65 to 80 pounds. Females are a little shorter, about 21.5 to 23.5 inches, and the AKC breed page says they weigh about 15 pounds less than males. The card uses 50 to 80 so both of those published figures fit. The dog in the photograph has natural ears. Cropped ears are a style in some countries, not a requirement.

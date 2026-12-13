@@ -33,7 +33,7 @@ imageAuthor: "Hans Kemperman"
 imageLicense: "CC0"
 imageLicenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:German-shepherd-4040871920.jpg"
-featured: true
+featured: false
 ---
 
 The German Shepherd is a working dog that happens to live in houses. Erect ears and a black-and-tan coat are the outline people recognize. What matters more is the mind. These dogs notice everything and would like you to explain, clearly, what you want done about it.

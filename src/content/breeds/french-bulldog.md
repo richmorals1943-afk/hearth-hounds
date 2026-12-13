@@ -33,7 +33,7 @@ imageAuthor: "Matt Wunderle"
 imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_French_Bulldog.jpg"
-featured: true
+featured: false
 ---
 
 A French Bulldog is a small, stocky companion with bat ears and a face built for being at eye level with someone on a couch. They are often funny, attached to their people, and happy to trade a long hike for a short stroll and a long nap. That lower energy is a real advantage in an apartment. It is not the same thing as being low maintenance.
