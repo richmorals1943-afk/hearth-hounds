@@ -13,6 +13,7 @@ import type { CollectionEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ScaleMeter from "../../components/ScaleMeter.astro";
 import { pageHref } from "../../lib/page-href";
+import { breedPageTitle } from "../../lib/titles";
 import { sortByName } from "../../lib/breeds";
 import { formatRange, kidsLabel } from "../../lib/format";
 import {
@@ -50,11 +51,14 @@ const crumbs = [
 ---
 
 <BaseLayout
-  title={data.name}
+  title={breedPageTitle(data.name)}
   description={data.summary}
   crumbs={crumbs}
   article
   image={hero.src}
+  imageAlt={data.imageAlt}
+  imageWidth={Number(hero.attributes.width)}
+  imageHeight={Number(hero.attributes.height)}
 >
   <article class="breed-detail">
     <Breadcrumb items={crumbs} />

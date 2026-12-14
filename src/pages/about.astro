@@ -1,15 +1,23 @@
 ---
 import { getCollection } from "astro:content";
+import Breadcrumb from "../components/Breadcrumb.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const breedCount = (await getCollection("breeds")).length;
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "About", href: "/about/" },
+];
 ---
 
 <BaseLayout
   title="About"
   description="Why we made Dogbreed Facts, what you'll find on the breed pages, and where the numbers come from."
+  crumbs={crumbs}
+  pageType="AboutPage"
 >
   <article class="prose-page">
+    <Breadcrumb items={crumbs} />
     <p class="eyebrow">About</p>
     <h1>About this guide</h1>
     <p class="lede">

@@ -1,9 +1,11 @@
 ---
+import GuideBreed from "../../components/GuideBreed.astro";
 import GuideLayout from "../../components/GuideLayout.astro";
 ---
 
 <GuideLayout
   title="Best small dogs"
+  documentTitle="Best small dogs: size and care"
   description="Small dogs in this guide, and the barking, health, or handling catch that comes with each one."
 >
   <p class="lede">
@@ -15,41 +17,36 @@ import GuideLayout from "../../components/GuideLayout.astro";
 
   <h2>Often a workable companion</h2>
   <ul class="note-grid">
-    <li>
-      <h3><a href="/breeds/cavalier-king-charles-spaniel/">Cavalier King Charles Spaniel</a></h3>
+    <GuideBreed slug="cavalier-king-charles-spaniel">
       <p>
         Affectionate, and usually happy to be in the room with you. The heart
         is the catch. Ask about mitral valve disease before you fall for the face.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/shih-tzu/">Shih Tzu</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="shih-tzu">
       <p>
         A lap-sized day, and a coat that sheds less than a double coat. Brushing
         or a pet clip is not optional, and a child can hurt a dog this size.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/boston-terrier/">Boston Terrier</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="boston-terrier">
       <p>
         Cheerful, short-coated, and often fine in a smaller home. The short face
         overheats, and the eyes are easy to injure.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/french-bulldog/">French Bulldog</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="french-bulldog">
       <p>
         Lower energy than a retriever, which helps indoors. Breathing, the back,
         and the vet bills are the price of the comic face.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/maltese/">Maltese</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="maltese">
       <p>
         White hair that sheds less and tangles more. Too small for a house of
         rough children, and happier when someone is actually home.
       </p>
-    </li>
+    </GuideBreed>
   </ul>
 
   <h2>Small, and still a project</h2>
