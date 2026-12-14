@@ -6,9 +6,11 @@ import { pageHref } from "../lib/page-href";
 interface Props {
   title: string;
   description: string;
+  /** <title> when it should say a little more than the heading on the page. */
+  documentTitle?: string;
 }
 
-const { title, description } = Astro.props;
+const { title, description, documentTitle = title } = Astro.props;
 const crumbs = [
   { name: "Home", href: "/" },
   { name: "Guides", href: "/guides/" },
@@ -16,7 +18,7 @@ const crumbs = [
 ];
 ---
 
-<BaseLayout title={title} description={description} crumbs={crumbs} article>
+<BaseLayout title={documentTitle} description={description} crumbs={crumbs} article>
   <article class="prose-page">
     <Breadcrumb items={crumbs} />
     <p class="eyebrow">Guides</p>

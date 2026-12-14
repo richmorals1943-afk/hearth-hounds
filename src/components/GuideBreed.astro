@@ -1,0 +1,43 @@
+---
+// One breed in a roundup guide: the same optimized photo the breed page
+// uses, with that page's Wikimedia Commons credit under the card.
+
+import { Image } from "astro:assets";
+import { getEntry } from "astro:content";
+import { pageHref } from "../lib/page-href";
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const breed = await getEntry("breeds", slug);
+
+if (!breed) {
+  throw new Error(`Guide references unknown breed "${slug}".`);
+}
+
+const { data } = breed;
+const href = pageHref(`/breeds/${breed.id}`);
+---
+
+<li class="guide-breed">
+  <a class="guide-breed-photo" href={href}>
+    <Image
+      src={data.image}
+      alt={data.imageAlt}
+      width={280}
+      densities={[1, 2]}
+      loading="lazy"
+    />
+  </a>
+  <div class="guide-breed-copy">
+    <h3><a href={href}>{data.name}</a></h3>
+    <slot />
+  </div>
+  <p class="photo-credit">
+    Photo: {data.imageAuthor},{" "}
+    <a href={data.imageLicenseUrl}>{data.imageLicense}</a>, via{" "}
+    <a href={data.imageSourceUrl}>Wikimedia Commons</a>.
+  </p>
+</li>
