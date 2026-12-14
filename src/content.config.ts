@@ -85,7 +85,10 @@ const breeds = defineCollection({
     // tall portrait and the card, Compare, quiz, and share image are wide.
     imagePosition: z.enum(IMAGE_POSITIONS).default("center"),
 
-    // true shows the breed in the featured block on the home page.
+    // true keeps the breed in the home page HTML as a backup.
+    // Search engines and browsers with JavaScript off see those cards.
+    // The daily three are chosen in the browser from every breed, so
+    // this flag does not pin a dog into today's list.
     // If you leave the line out, it is treated as false.
     featured: z.boolean().default(false),
 
