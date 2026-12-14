@@ -17,7 +17,7 @@ const breeds = sortByName(
 
 <BaseLayout
   title="All breeds"
-  description="Browse the Dogbreed Facts field guide. Filter the breeds by size or by kennel group."
+  description="Browse the Dogbreed Facts field guide. Filter by size, by group, or by purebred versus mixed."
   crumbs={crumbs}
 >
   <header class="page-intro">
@@ -29,7 +29,8 @@ const breeds = sortByName(
       side by side. Size here is this site's sorting bucket — small, medium,
       or large — not a kennel-club rule. The weight range on each page is the
       more precise number. Medium sits between the toy dogs and the heavy
-      working breeds.
+      working breeds. Mixed breeds wear a badge. They are not AKC-recognized
+      breeds. The type filter shows only purebreds, or only mixes.
     </p>
   </header>
   <BreedBrowser breeds={breeds} />

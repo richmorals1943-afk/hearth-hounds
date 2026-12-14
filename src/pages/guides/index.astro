@@ -5,19 +5,19 @@ import { guides } from "../../lib/guides";
 
 const crumbs = [
   { name: "Home", href: "/" },
-  { name: "Guides", href: "/guides/" },
+  { name: "Best Breeds For…", href: "/guides/" },
 ];
 ---
 
 <BaseLayout
-  title="Roundup guides to dog breeds"
-  description={`Short roundups of the Dogbreed Facts breeds. ${guides.length} guides, each one a comparison of dogs that already have a full page here.`}
+  title="Best Breeds For…"
+  description={`Best Breeds For… on Dogbreed Facts. ${guides.length} lists, each one a comparison of dogs that already have a full page here.`}
   crumbs={crumbs}
 >
   <header class="page-intro">
     <Breadcrumb items={crumbs} />
-    <p class="eyebrow">Guides</p>
-    <h1>Roundup guides</h1>
+    <p class="eyebrow">Best Breeds For…</p>
+    <h1>Best Breeds For…</h1>
     <p class="lede">
       These {guides.length} pages compare breeds that already have a full
       write-up here. They are not a ranking of every dog in the world, and

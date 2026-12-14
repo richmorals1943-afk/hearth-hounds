@@ -1,0 +1,115 @@
+---
+import GuideBreed from "../../components/GuideBreed.astro";
+import GuideLayout from "../../components/GuideLayout.astro";
+import { pageHref } from "../../lib/page-href";
+---
+
+<GuideLayout
+  title="Doodle breeds compared"
+  documentTitle="Doodle breeds compared: size and coat"
+  description="Goldendoodles, Labradoodles, and the other Poodle mixes here, compared by size and coat. None is an AKC breed, and none is guaranteed hypoallergenic."
+>
+  <p class="lede">
+    A doodle is a Poodle mixed with another breed. The names feel like breeds.
+    They are not. The AKC does not recognize any dog on this page. Coat,
+    size, and temperament vary, including between puppies in one litter. A
+    curly coat can shed less. It is not hypoallergenic, and it is not a
+    promise that the dog will not shed.     How allergies actually work is <a href={pageHref("/guides/best-hypoallergenic-dogs")}>Best hypoallergenic dogs</a>.
+    Which purebreds drop less hair is <a href={pageHref("/guides/low-shedding-dog-breeds")}>low-shedding dog breeds</a>.
+    The links below go to the full pages.
+  </p>
+
+  <h2>What the size words mean</h2>
+  <p>
+    Mini, medium, and standard usually mean which Poodle was used, not a
+    kennel-club class. A Toy or Miniature Poodle parent makes a smaller dog.
+    A Standard Poodle parent makes the big one. Sellers do not agree on the
+    pound lines, so the ranges overlap. Ask what both parents weigh.
+  </p>
+  <p>
+    F1 is a first cross of the two parents. F1b is that dog bred back to one
+    parent, often the Poodle when someone wants more curl. Multigen means
+    both parents were already mixes. None of those words locks in the coat
+    or the temperament.
+  </p>
+
+  <h2>The larger mixes</h2>
+  <ul class="note-grid">
+    <GuideBreed slug="goldendoodle">
+      <p>
+        Golden Retriever and Poodle. The friendly, people-obsessed one. The
+        card is the standard, about 50 to 90 pounds. Minis and mediums are
+        real and much smaller. The coat may be curls or closer to a Golden,
+        and a first cross can still shed.
+      </p>
+    </GuideBreed>
+    <GuideBreed slug="labradoodle">
+      <p>
+        Labrador Retriever and Poodle, the original doodle, from Australia in
+        1989. Busy, outgoing, and usually in need of a longer day than a
+        Goldendoodle. An Australian Labradoodle can include more than those
+        two breeds. Ask which dog you are actually buying.
+      </p>
+    </GuideBreed>
+    <GuideBreed slug="bernedoodle">
+      <p>
+        Bernese Mountain Dog and Poodle. Calmer than the retriever mixes, and
+        still a project coat. Standards are big, about 50 to 100 pounds.
+        Tiny and mini versions exist. Cancer risk from the Bernese side is
+        the reason not to assume a longer life.
+      </p>
+    </GuideBreed>
+    <GuideBreed slug="aussiedoodle">
+      <p>
+        Australian Shepherd and Poodle. The herding brain stays. This is a
+        high-energy dog that may nip heels and will invent a job. The
+        standard on the card is about 45 to 70 pounds. Shedding is often
+        moderate. Merle to merle breeding can produce deaf or blind puppies.
+      </p>
+    </GuideBreed>
+  </ul>
+
+  <h2>The smaller mixes</h2>
+  <ul class="note-grid">
+    <GuideBreed slug="cavapoo">
+      <p>
+        Cavalier King Charles Spaniel and Poodle, also called a Cavoodle.
+        One small dog, about 8 to 25 pounds, not a mini-to-standard lineup.
+        Affectionate, and the Cavalier's heart disease can come along. Ask
+        about heart checks before you fall for the face.
+      </p>
+    </GuideBreed>
+    <GuideBreed slug="cockapoo">
+      <p>
+        Cocker Spaniel and Poodle, bred for decades before the doodle boom.
+        Usually about 12 to 24 pounds when the Poodle is a Toy or a Miniature.
+        A Standard Poodle parent makes a bigger dog. Merry, and the ears need
+        as much care as the haircut.
+      </p>
+    </GuideBreed>
+    <GuideBreed slug="maltipoo">
+      <p>
+        Maltese and Poodle. Often 5 to 20 pounds, and easy to injure. The
+        coat is the actual work: brushing, clips, and tear stains. Older
+        children who can be gentle are a better match than toddlers.
+      </p>
+    </GuideBreed>
+  </ul>
+
+  <h2>Not a doodle</h2>
+  <p>
+    A <a href={pageHref("/breeds/pomsky")}>Pomsky</a> is a Pomeranian and
+    Siberian Husky. People shop for it in the same mood, and it is a different
+    animal: a double coat that sheds, a lot of energy, and parents that are
+    nowhere near the same size. "Hypoallergenic" does not apply.
+  </p>
+
+  <h2>Before you pick one</h2>
+  <p>
+    Meet the adult dog, or the parents, more than once. A puppy photo is not
+    a size, and a generation label is not a coat. Ask which Poodle size was
+    used, what both parents weigh, and what health checks they had. If someone
+    in the house reacts to dogs, spend time in a closed room with the actual
+    animal. The breed name will not settle that.
+  </p>
+</GuideLayout>
