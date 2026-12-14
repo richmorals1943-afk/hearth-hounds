@@ -30,9 +30,9 @@ const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
         how much it sheds, and what health issues to watch for.
       </p>
       <div class="hero-actions">
-        <a class="button" href="/breed-finder">Find a breed</a>
-        <a class="button secondary" href="/breeds">Browse the breeds</a>
-        <a class="button secondary" href="/about">About this guide</a>
+        <a class="button" href="/breed-finder/">Find a breed</a>
+        <a class="button secondary" href="/breeds/">Browse the breeds</a>
+        <a class="button secondary" href="/about/">About this guide</a>
       </div>
     </div>
     <HeroArt />
@@ -45,7 +45,7 @@ const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
       guide against your home, your time, and how much hair you can live with.
     </p>
     <p>
-      <a class="button" href="/breed-finder">Try the Breed Finder</a>
+      <a class="button" href="/breed-finder/">Try the Breed Finder</a>
     </p>
   </section>
 
@@ -56,14 +56,14 @@ const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
       and the health note, on one page you can share.
     </p>
     <p>
-      <a class="button" href="/compare">Compare breeds</a>
+      <a class="button" href="/compare/">Compare breeds</a>
     </p>
   </section>
 
   <section class="band">
     <div class="section-head">
       <h2>Featured breeds</h2>
-      <a class="text-link" href="/breeds">All {breeds.length} breeds</a>
+      <a class="text-link" href="/breeds/">All {breeds.length} breeds</a>
     </div>
     <ul class="breed-grid">
       {spotlight.map((breed) => <BreedCard breed={breed} />)}
@@ -73,7 +73,7 @@ const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
   <section class="band">
     <div class="section-head">
       <h2>Roundup guides</h2>
-      <a class="text-link" href="/guides">All {guides.length} guides</a>
+      <a class="text-link" href="/guides/">All {guides.length} guides</a>
     </div>
     <ul class="note-grid">
       {

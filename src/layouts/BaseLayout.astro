@@ -11,6 +11,7 @@ import "@fontsource-variable/fraunces/wght.css";
 import "@fontsource-variable/source-sans-3/wght.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import { pageHref } from "../lib/page-href";
 
 interface Crumb {
   name: string;
@@ -31,12 +32,13 @@ const siteName = "Dogbreed Facts";
 const fullTitle = title === siteName ? title : `${title} · ${siteName}`;
 
 // Astro.site comes from the `site` setting in astro.config.mjs.
-const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astro.url;
+const canonicalPath = pageHref(Astro.url.pathname);
+const canonical = Astro.site ? new URL(canonicalPath, Astro.site) : new URL(canonicalPath, Astro.url);
 const siteOrigin = Astro.site ? new URL("/", Astro.site).href : canonical.origin + "/";
 
 function absolute(href: string): string {
   if (href.startsWith("http://") || href.startsWith("https://")) return href;
-  return new URL(href, siteOrigin).href;
+  return new URL(pageHref(href), siteOrigin).href;
 }
 
 const organization = {

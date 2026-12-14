@@ -1,6 +1,8 @@
 // One list for the guides index and the home page, so a new guide
 // shows up in both places and the count stays in step with the pages.
 
+import { pageHref } from "./page-href";
+
 export type GuideLink = {
   href: string;
   title: string;
@@ -9,47 +11,47 @@ export type GuideLink = {
 
 export const guides: GuideLink[] = [
   {
-    href: "/guides/best-family-dogs",
+    href: pageHref("/guides/best-family-dogs"),
     title: "Best family dogs",
     text: "Breeds in this guide that often live well with children, and the size, noise, or health catch that comes with each one.",
   },
   {
-    href: "/guides/best-apartment-dogs",
+    href: pageHref("/guides/best-apartment-dogs"),
     title: "Best apartment dogs",
     text: "Who can live in a smaller home, who will be miserable there, and why barking still counts.",
   },
   {
-    href: "/guides/low-shedding-dog-breeds",
+    href: pageHref("/guides/low-shedding-dog-breeds"),
     title: "Low-shedding dog breeds",
     text: "Poodles, Portuguese Water Dogs, and a few toy breeds shed less. Nobody in this catalog is a promise against allergies.",
   },
   {
-    href: "/guides/best-dogs-for-first-time-owners",
+    href: pageHref("/guides/best-dogs-for-first-time-owners"),
     title: "Best dogs for first-time owners",
     text: "Dogs that forgive a learning curve, and the breeds that are a lot to take on before you have lived with one.",
   },
   {
-    href: "/guides/best-small-dogs",
+    href: pageHref("/guides/best-small-dogs"),
     title: "Best small dogs",
     text: "Small dogs in this guide, and the barking, health, or handling catch that comes with each one.",
   },
   {
-    href: "/guides/low-energy-dog-breeds",
+    href: pageHref("/guides/low-energy-dog-breeds"),
     title: "Low-energy dog breeds",
     text: "Dogs that can live on shorter outings, and the heat, breathing, or size trade-off that still applies.",
   },
   {
-    href: "/guides/best-guard-dogs",
+    href: pageHref("/guides/best-guard-dogs"),
     title: "Best guard dogs",
     text: "Alert breeds that need socialization and an experienced handler. Not a shopping list for a scary dog.",
   },
   {
-    href: "/guides/best-dogs-for-active-owners",
+    href: pageHref("/guides/best-dogs-for-active-owners"),
     title: "Best dogs for active owners",
     text: "Dogs that want a real outing most days, from herding breeds to retrievers and water dogs.",
   },
   {
-    href: "/guides/best-large-dog-breeds",
+    href: pageHref("/guides/best-large-dog-breeds"),
     title: "Best large dog breeds",
     text: "Big dogs in this guide, including the grocery bill, the short lives, and the ones that are not a casual choice.",
   },
