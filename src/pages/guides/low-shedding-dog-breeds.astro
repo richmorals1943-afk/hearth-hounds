@@ -1,9 +1,11 @@
 ---
+import GuideBreed from "../../components/GuideBreed.astro";
 import GuideLayout from "../../components/GuideLayout.astro";
 ---
 
 <GuideLayout
   title="Low-shedding dog breeds"
+  documentTitle="Low-shedding dog breeds and coats"
   description="An honest look at shedding in this guide. Poodles, Portuguese Water Dogs, and a few toy breeds shed less, and no dog here is a promise against allergies."
 >
   <p class="lede">
@@ -14,63 +16,55 @@ import GuideLayout from "../../components/GuideLayout.astro";
 
   <h2>Shed less, groom more</h2>
   <ul class="note-grid">
-    <li>
-      <h3><a href="/breeds/poodle/">Poodle</a></h3>
+    <GuideBreed slug="poodle">
       <p>
         The curls hang on instead of blowing out like a retriever. They mat if
         you skip them. Brushing and clips are the cost of the tidy floor. Toy,
         Miniature, and Standard are the same coat in three sizes.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/yorkshire-terrier/">Yorkshire Terrier</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="yorkshire-terrier">
       <p>
         The coat is hair, closer to human hair than to a Husky's undercoat. It
         sheds less and tangles more. A short pet trim still needs a brush.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/portuguese-water-dog/">Portuguese Water Dog</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="portuguese-water-dog">
       <p>
         Curly or wavy, and closer to a Poodle than to a retriever. The hair
         hangs on. It still mats, and a clip is part of owning one.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/shih-tzu/">Shih Tzu</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="shih-tzu">
       <p>
         A long coat that sheds less than a Pug's and mats if you skip it. A
         pet clip does not make the grooming optional.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/maltese/">Maltese</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="maltese">
       <p>
         White hair, not a double coat. It tangles, it shows dirt, and a daily
         brush or a short trim is the cost of the tidy floor.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/bichon-frise/">Bichon Frise</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="bichon-frise">
       <p>
         Curly white hair that hangs on instead of blowing out. It mats if you
         skip it. A clip is part of owning one.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/havanese/">Havanese</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="havanese">
       <p>
         A silky coat, straight or curly, that sheds less than a double coat and
         tangles more. A pet clip still needs a groomer.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/miniature-schnauzer/">Miniature Schnauzer</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="miniature-schnauzer">
       <p>
         A wiry jacket and a beard. The hair stays on the dog more than it falls
         on the floor, and the furnishings still need a clip and a brush.
       </p>
-    </li>
+    </GuideBreed>
   </ul>
 
   <h2>Light, not none</h2>

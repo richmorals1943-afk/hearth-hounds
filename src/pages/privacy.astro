@@ -1,12 +1,21 @@
 ---
+import Breadcrumb from "../components/Breadcrumb.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
+
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Privacy Policy", href: "/privacy/" },
+];
 ---
 
 <BaseLayout
   title="Privacy Policy"
   description="How Dogbreed Facts handles privacy: a static site with no accounts, Cloudflare Web Analytics, and links that leave this site."
+  crumbs={crumbs}
+  pageType="WebPage"
 >
   <article class="prose-page">
+    <Breadcrumb items={crumbs} />
     <p class="eyebrow">Privacy</p>
     <h1>Privacy Policy</h1>
     <p class="lede">
