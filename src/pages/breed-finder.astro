@@ -16,6 +16,7 @@ const quizBreeds: QuizBreed[] = await Promise.all(
       width: 800,
       height: 600,
       fit: "cover",
+      position: breed.data.imagePosition,
     });
     return {
       id: breed.id,
@@ -23,6 +24,7 @@ const quizBreeds: QuizBreed[] = await Promise.all(
       href: pageHref(`/breeds/${breed.id}`),
       image: image.src,
       imageAlt: breed.data.imageAlt,
+      imagePosition: breed.data.imagePosition,
       size: breed.data.size,
       sizeLabel: SIZE_LABELS[breed.data.size],
       energy: breed.data.energyLevel,
@@ -199,6 +201,7 @@ const crumbs = [
         link.href = match.breed.href;
 
         const photo = el("span", "card-photo");
+        photo.style.setProperty("--photo-position", match.breed.imagePosition);
         const img = el("img");
         img.src = match.breed.image;
         img.alt = match.breed.imageAlt;

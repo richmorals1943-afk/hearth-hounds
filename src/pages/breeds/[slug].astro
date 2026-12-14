@@ -51,6 +51,18 @@ const relatedMixes = mixesOf(breed.id, allBreeds);
 const isMix = data.kind === "mix";
 const poodleMix = data.parents.some((parent) => parent.slug === "poodle");
 const hero = await getImage({ src: data.image, width: 1200 });
+// Share images are a wide frame. A tall portrait cropped from the middle
+// loses the head, so a breed that sets imagePosition uses that focus.
+const shareImage =
+  data.imagePosition === "center"
+    ? hero
+    : await getImage({
+        src: data.image,
+        width: 1200,
+        height: 630,
+        fit: "cover",
+        position: data.imagePosition,
+      });
 const crumbs = [
   { name: "Home", href: "/" },
   { name: "Breeds", href: "/breeds/" },
@@ -63,10 +75,10 @@ const crumbs = [
   description={data.summary}
   crumbs={crumbs}
   article
-  image={hero.src}
+  image={shareImage.src}
   imageAlt={data.imageAlt}
-  imageWidth={Number(hero.attributes.width)}
-  imageHeight={Number(hero.attributes.height)}
+  imageWidth={Number(shareImage.attributes.width)}
+  imageHeight={Number(shareImage.attributes.height)}
 >
   <article class="breed-detail">
     <Breadcrumb items={crumbs} />

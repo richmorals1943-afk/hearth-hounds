@@ -32,6 +32,7 @@ imageAuthor: "Stacy"
 imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:004_American_Pit_Bull_Terrier.jpg"
+imagePosition: top
 featured: false
 ---
 

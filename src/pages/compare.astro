@@ -22,6 +22,7 @@ const compareBreeds = await Promise.all(
       width: 800,
       height: 600,
       fit: "cover",
+      position: breed.data.imagePosition,
     });
     return {
       id: breed.id,
@@ -29,6 +30,7 @@ const compareBreeds = await Promise.all(
       href: pageHref(`/breeds/${breed.id}`),
       image: image.src,
       imageAlt: breed.data.imageAlt,
+      imagePosition: breed.data.imagePosition,
       group: GROUP_LABELS[breed.data.group],
       kind: breed.data.kind,
       size: SIZE_LABELS[breed.data.size],
@@ -126,6 +128,7 @@ const crumbs = [
       href: string;
       image: string;
       imageAlt: string;
+      imagePosition: string;
       group: string;
       kind: "purebred" | "mix";
       size: string;
@@ -231,6 +234,7 @@ const crumbs = [
       img.width = 800;
       img.height = 600;
       const photo = el("span", "card-photo");
+      photo.style.setProperty("--photo-position", breed.imagePosition);
       photo.append(img);
       if (breed.kind === "mix") photo.append(el("span", "mix-badge", "Mixed Breed"));
       card.append(photo);
