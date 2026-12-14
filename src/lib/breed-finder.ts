@@ -21,6 +21,7 @@ export type QuizBreed = {
   href: string;
   image: string;
   imageAlt: string;
+  imagePosition: string;
   size: "small" | "medium" | "large";
   sizeLabel: string;
   energy: number;

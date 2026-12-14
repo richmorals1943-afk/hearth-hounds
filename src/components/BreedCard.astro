@@ -22,7 +22,7 @@ const Title = heading;
   data-kind={data.kind}
 >
   <a href={pageHref(`/breeds/${breed.id}`)}>
-    <span class="card-photo">
+    <span class="card-photo" style={`--photo-position: ${data.imagePosition}`}>
       <Image src={data.image} alt={data.imageAlt} width={640} densities={[1, 2]} />
       {data.kind === "mix" && <span class="mix-badge">Mixed Breed</span>}
     </span>
