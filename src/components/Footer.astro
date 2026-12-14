@@ -1,4 +1,6 @@
 ---
+import { pageHref } from "../lib/page-href";
+
 const year = new Date().getFullYear();
 ---
 
@@ -11,16 +13,16 @@ const year = new Date().getFullYear();
       </p>
     </div>
     <nav aria-label="Footer">
-      <a href="/breeds">Breeds</a>
-      <a href="/breed-finder">Breed Finder</a>
-      <a href="/compare">Compare</a>
-      <a href="/guides">Guides</a>
-      <a href="/about">About</a>
+      <a href={pageHref("/breeds")}>Breeds</a>
+      <a href={pageHref("/breed-finder")}>Breed Finder</a>
+      <a href={pageHref("/compare")}>Compare</a>
+      <a href={pageHref("/guides")}>Guides</a>
+      <a href={pageHref("/about")}>About</a>
     </nav>
     <p class="footer-meta">
-      <a href="/privacy">Privacy</a>
+      <a href={pageHref("/privacy")}>Privacy</a>
       ·
-      <a href="/affiliate-disclosure">Affiliate disclosure</a>
+      <a href={pageHref("/affiliate-disclosure")}>Affiliate disclosure</a>
     </p>
     <p class="footer-meta">
       Photos are credited to Wikimedia Commons contributors. © {year} Dogbreed Facts

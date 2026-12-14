@@ -89,13 +89,13 @@ src/content/breeds/       One Markdown file per breed
 src/assets/breeds/        Breed photographs. Astro resizes these at build time.
 src/layouts/BaseLayout.astro
 src/components/           Header, footer, cards, filters, shop placeholder
-src/lib/                  Small helpers: labels, sorting, number formatting
+src/lib/                  Small helpers: labels, sorting, number formatting, page addresses
 src/pages/                The addresses on the site
   index.astro             Home page, /
-  about.astro             /about
+  about.astro             /about/
   404.astro               Unknown addresses
-  breeds/index.astro      /breeds
-  breeds/[slug].astro     /breeds/beagle and the other breed pages
+  breeds/index.astro      /breeds/
+  breeds/[slug].astro     /breeds/beagle/ and the other breed pages
 src/styles/global.css     All the visual styling
 public/                   Files copied straight into the site
   favicon.svg
@@ -123,7 +123,7 @@ You do not add a new HTML page. You add a row, and the existing template builds 
    cp src/content/breeds/_template.md src/content/breeds/poodle.md
    ```
 
-2. The file name is the web address. `poodle.md` becomes `/breeds/poodle`. Use lowercase letters and hyphens. Do not start the name with `_`. Files that start with `_` are skipped on purpose so the template itself is not published.
+2. The file name is the web address. `poodle.md` becomes `/breeds/poodle/`. Keep the trailing slash. The page is a folder, and the address without the slash redirects. Use lowercase letters and hyphens. Do not start the name with `_`. Files that start with `_` are skipped on purpose so the template itself is not published.
 
 3. Open the new file and replace the fields between the first pair of `---` lines. The notes in `_template.md` say what each field expects. A few rules that save time:
 
@@ -137,7 +137,7 @@ You do not add a new HTML page. You add a row, and the existing template builds 
 
 5. Add the photograph. The section below is the whole procedure. The drawings already in `public/images/breeds/` are the original placeholders, marked CC0. The pages do not use them.
 
-6. With `npm run dev` running, open `/breeds` and the new page.
+6. With `npm run dev` running, open `/breeds/` and the new page.
 
 If a field is wrong, the terminal names the file and the problem, and the build stops. Fix that field. You do not have to guess which page broke.
 

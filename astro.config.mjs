@@ -9,6 +9,10 @@ const site = "https://dogbreed-facts.com";
 // https://docs.astro.build/en/reference/configuration-reference/
 export default defineConfig({
   site,
+  // Pages are folders (`/about/index.html`). `always` makes the dev server
+  // use the same trailing slash the build already puts on Astro.url,
+  // canonicals, and the sitemap. The host still serves those folders.
+  trailingSlash: "always",
   // "static" means `npm run build` writes plain HTML files into dist/.
   // Cloudflare Pages can host that folder with no Node server running.
   output: "static",
