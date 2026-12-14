@@ -44,6 +44,12 @@ imageLicense: "CC BY-SA 4.0" # the short name on the Commons page: CC0, CC BY 4.
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Example.jpg"
 featured: false # true also lists the breed on the home page
+# Mixed breeds only. Leave the next lines out for a purebred.
+# kind: mix # purebred is the default. mix is not an AKC-recognized breed.
+# parents: # at least two. slug links to a page that exists. Omit slug to print the name with no link.
+#   - name: "Poodle"
+#     slug: poodle
+#   - name: "Breed with no page yet"
 ---
 
 Replace this article. The three headings below are a pattern, not a rule. Write in your own words.

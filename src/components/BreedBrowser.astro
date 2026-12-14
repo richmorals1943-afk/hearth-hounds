@@ -37,12 +37,20 @@ const countLabel = breeds.length === 1 ? "Showing 1 breed" : `Showing ${breeds.l
       {groupsPresent.map((group) => <option value={group}>{GROUP_LABELS[group]}</option>)}
     </select>
   </div>
+  <div class="filter-field">
+    <label for="kind-filter">Type</label>
+    <select id="kind-filter">
+      <option value="all">All</option>
+      <option value="purebred">Purebred</option>
+      <option value="mix">Mixed</option>
+    </select>
+  </div>
   <button type="button" id="reset-filters" class="text-button">Clear filters</button>
 </div>
 
 <p id="breed-count" class="result-count" aria-live="polite">{countLabel}</p>
 <p id="filter-empty" class="filter-empty" hidden>
-  No breeds match that size and group. Clear the filters to see the full list.
+  No breeds match those filters. Clear the filters to see the full list.
 </p>
 
 <ul class="breed-grid">
@@ -56,26 +64,29 @@ const countLabel = breeds.length === 1 ? "Showing 1 breed" : `Showing ${breeds.l
 <script>
   // This block runs in the browser, after the HTML exists.
   // It cannot see the `breeds` variable from the frontmatter above.
-  // Each card already has data-size and data-group printed into the HTML.
+  // Each card already has data-size, data-group, and data-kind printed into the HTML.
 
   const sizeSelect = document.querySelector<HTMLSelectElement>("#size-filter");
   const groupSelect = document.querySelector<HTMLSelectElement>("#group-filter");
+  const kindSelect = document.querySelector<HTMLSelectElement>("#kind-filter");
   const resetButton = document.querySelector<HTMLButtonElement>("#reset-filters");
   const count = document.querySelector<HTMLElement>("#breed-count");
   const empty = document.querySelector<HTMLElement>("#filter-empty");
   const cards = document.querySelectorAll<HTMLElement>("[data-breed-card]");
 
   function applyFilters(): void {
-    if (!sizeSelect || !groupSelect || !count || !empty) return;
+    if (!sizeSelect || !groupSelect || !kindSelect || !count || !empty) return;
 
     const size = sizeSelect.value;
     const group = groupSelect.value;
+    const kind = kindSelect.value;
     let shown = 0;
 
     cards.forEach((card) => {
       const sizeMatches = size === "all" || card.dataset.size === size;
       const groupMatches = group === "all" || card.dataset.group === group;
-      const visible = sizeMatches && groupMatches;
+      const kindMatches = kind === "all" || card.dataset.kind === kind;
+      const visible = sizeMatches && groupMatches && kindMatches;
       card.hidden = !visible;
       if (visible) shown += 1;
     });
@@ -86,10 +97,12 @@ const countLabel = breeds.length === 1 ? "Showing 1 breed" : `Showing ${breeds.l
 
   sizeSelect?.addEventListener("change", applyFilters);
   groupSelect?.addEventListener("change", applyFilters);
+  kindSelect?.addEventListener("change", applyFilters);
   resetButton?.addEventListener("click", () => {
-    if (!sizeSelect || !groupSelect) return;
+    if (!sizeSelect || !groupSelect || !kindSelect) return;
     sizeSelect.value = "all";
     groupSelect.value = "all";
+    kindSelect.value = "all";
     applyFilters();
   });
 

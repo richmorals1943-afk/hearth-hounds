@@ -14,9 +14,18 @@ const { data } = breed;
 const Title = heading;
 ---
 
-<li class="breed-card" data-breed-card data-size={data.size} data-group={data.group}>
+<li
+  class="breed-card"
+  data-breed-card
+  data-size={data.size}
+  data-group={data.group}
+  data-kind={data.kind}
+>
   <a href={pageHref(`/breeds/${breed.id}`)}>
-    <Image src={data.image} alt={data.imageAlt} width={640} densities={[1, 2]} />
+    <span class="card-photo">
+      <Image src={data.image} alt={data.imageAlt} width={640} densities={[1, 2]} />
+      {data.kind === "mix" && <span class="mix-badge">Mixed Breed</span>}
+    </span>
     <div class="card-body">
       <p class="card-kicker">{GROUP_LABELS[data.group]} · {SIZE_LABELS[data.size]}</p>
       <Title>{data.name}</Title>
