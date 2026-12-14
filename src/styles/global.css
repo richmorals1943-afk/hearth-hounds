@@ -323,6 +323,10 @@ select:focus-visible {
   margin: 0;
 }
 
+.featured-kicker {
+  margin-bottom: 0.35rem;
+}
+
 /* Home -------------------------------------------------------------------- */
 
 .hero {
