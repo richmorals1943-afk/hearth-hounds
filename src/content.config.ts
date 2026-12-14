@@ -11,7 +11,7 @@
 import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
-import { GROUPS, KINDS, SHEDDING, SIZES } from "./lib/options";
+import { GROUPS, IMAGE_POSITIONS, KINDS, SHEDDING, SIZES } from "./lib/options";
 
 const breeds = defineCollection({
   loader: glob({
@@ -79,6 +79,11 @@ const breeds = defineCollection({
     imageLicense: z.string(),
     imageLicenseUrl: z.string().url(),
     imageSourceUrl: z.string().url(),
+
+    // Where the wide crops look. center is the default, so older files
+    // do not need this line. top keeps a dog's head when the photo is a
+    // tall portrait and the card, Compare, quiz, and share image are wide.
+    imagePosition: z.enum(IMAGE_POSITIONS).default("center"),
 
     // true shows the breed in the featured block on the home page.
     // If you leave the line out, it is treated as false.

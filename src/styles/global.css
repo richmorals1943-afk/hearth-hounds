@@ -470,6 +470,7 @@ select:focus-visible {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: var(--photo-position, center);
   background: #e9e1d1;
 }
 
@@ -901,6 +902,7 @@ select {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: var(--photo-position, center);
   background: #e9e1d1;
 }
 

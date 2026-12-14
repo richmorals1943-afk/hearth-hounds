@@ -51,6 +51,12 @@ export const GROUP_LABELS: Record<BreedGroup, string> = {
   mixed: "Mixed Breed",
 };
 
+// Where a wide crop keeps its focus. Cards, Compare, the quiz, and the
+// share image are shorter than a tall portrait. "center" is the middle of
+// the file. "top" keeps the head when the dog is standing or sitting upright.
+export const IMAGE_POSITIONS = ["center", "top", "bottom", "left", "right"] as const;
+export type ImagePosition = (typeof IMAGE_POSITIONS)[number];
+
 export const SHEDDING = ["low", "moderate", "heavy"] as const;
 export type Shedding = (typeof SHEDDING)[number];
 
