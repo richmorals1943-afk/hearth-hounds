@@ -43,7 +43,7 @@ parents:
 
 A Goldendoodle is a Golden Retriever crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. The useful description is a friendly, people-focused dog in a curly or wavy coat, and the size depends on which Poodle was used. The dog in the photograph is one adult. Littermates do not have to match that coat.
 
-Sellers sort them by the Poodle parent, and the labels are not a standard. A petite or mini, usually from a Toy or Miniature Poodle, is often about 15 to 35 pounds and under about 17 inches. A medium is often about 30 to 50 pounds and about 17 to 21 inches. The numbers on this card are the standard size, the one people picture with a Standard Poodle parent: about 50 to 90 pounds and about 20 to 24 inches. Those bands overlap on purpose. Ask how big both parents are, and ask to see them if you can.
+Sellers sort them by the Poodle parent, and the labels are not a standard. A petite or mini, usually from a [Toy](/breeds/toy-poodle/) or [Miniature Poodle](/breeds/miniature-poodle/), is often about 15 to 35 pounds and under about 17 inches. A medium is often about 30 to 50 pounds and about 17 to 21 inches. The numbers on this card are the standard size, the one people picture with a [Standard Poodle](/breeds/poodle/) parent: about 50 to 90 pounds and about 20 to 24 inches. Those bands overlap on purpose. Ask how big both parents are, and ask to see them if you can.
 
 ## At home
 

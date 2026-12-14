@@ -42,7 +42,7 @@ parents:
 
 A Bernedoodle is a Bernese Mountain Dog crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. People picture the tricolor coat, the calm face, and a dog that is supposed to shed less than a Bernese. Some of that is real. The size, the coat, and the lifespan are the parts to read before the photograph wins.
 
-Sellers use three loose sizes, and they are not a standard. A tiny, usually from a small Poodle, is often about 10 to 24 pounds. A mini is often about 25 to 49 pounds. The numbers on this card are the standard, from a Standard Poodle: about 50 to 100 pounds and about 23 to 29 inches. A standard is still a big dog that leans. Ask which Poodle size was used, and ask how big the Bernese parent is. The bands people advertise overlap.
+Sellers use three loose sizes, and they are not a standard. A tiny, usually from a [Toy](/breeds/toy-poodle/) or [Miniature Poodle](/breeds/miniature-poodle/), is often about 10 to 24 pounds. A mini is often about 25 to 49 pounds. The numbers on this card are the standard, from a [Standard Poodle](/breeds/poodle/): about 50 to 100 pounds and about 23 to 29 inches. A standard is still a big dog that leans. Ask which Poodle size was used, and ask how big the Bernese parent is. The bands people advertise overlap.
 
 ## At home
 

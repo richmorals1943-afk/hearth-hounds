@@ -45,7 +45,7 @@ A Labradoodle is a Labrador Retriever crossed with a Poodle. Wally Conron bred t
 
 An Australian Labradoodle is a later breeding program. It can bring in more than those two breeds, often including a spaniel. This page is the Labrador and Poodle cross. The two names get used as if they were the same dog. Ask what is actually in the pedigree.
 
-The size follows the Poodle parent, and the labels are not a standard. A mini is often about 15 to 30 pounds. A medium is often about 30 to 45 pounds. The numbers on this card are the standard: about 50 to 80 pounds and about 21 to 24 inches. Some run heavier. Ask what both parents weigh.
+The size follows the Poodle parent, and the labels are not a standard. A mini, usually from a [Toy](/breeds/toy-poodle/) or [Miniature Poodle](/breeds/miniature-poodle/), is often about 15 to 30 pounds. A medium is often about 30 to 45 pounds. The numbers on this card are the standard, from a [Standard Poodle](/breeds/poodle/): about 50 to 80 pounds and about 21 to 24 inches. Some run heavier. Ask what both parents weigh.
 
 ## At home
 

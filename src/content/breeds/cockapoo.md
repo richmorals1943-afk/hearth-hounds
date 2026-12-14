@@ -44,7 +44,7 @@ A Cockapoo is a Cocker Spaniel crossed with a Poodle. People were breeding them 
 
 The Cocker Spaniel page on this site is the American Cocker. Crosses with an English Cocker Spaniel are also sold as Cockapoos. The outline is a little different. Ask which spaniel is in the pedigree.
 
-Most pet Cockapoos come from a Toy or Miniature Poodle. That is the dog on this card: about 12 to 24 pounds and about 10 to 15 inches. A Standard Poodle parent can produce a larger dog, sometimes closer to 30 pounds and a medium build. Sellers also split toy, mini, and maxi. Those words are not a standard. Ask what both parents weigh.
+Most pet Cockapoos come from a [Toy](/breeds/toy-poodle/) or [Miniature Poodle](/breeds/miniature-poodle/). That is the dog on this card: about 12 to 24 pounds and about 10 to 15 inches. A [Standard Poodle](/breeds/poodle/) parent can produce a larger dog, sometimes closer to 30 pounds and a medium build. Sellers also split toy, mini, and maxi. Those words are not a standard. Ask what both parents weigh.
 
 ## At home
 
