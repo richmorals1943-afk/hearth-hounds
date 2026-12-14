@@ -42,7 +42,7 @@ parents:
 
 An Aussiedoodle is an Australian Shepherd crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. The useful description is a bright herding dog in a softer coat, and the herding part does not wash out because the coat is curly. This is a poor fit for a home that wants a calm couch partner.
 
-The size follows the Poodle, and the words sellers use are not a standard. A toy is often about 10 to 15 pounds. A mini, from a Miniature Poodle, is often about 15 to 35 pounds and roughly 13 to 18 inches. The numbers on this card are the standard, from a Standard Poodle: about 45 to 70 pounds and about 19 to 25 inches. That is a real dog, closer to the Australian Shepherd than to a lap doodle. Ask which Poodle was used.
+The size follows the Poodle, and the words sellers use are not a standard. A toy is often about 10 to 15 pounds. A mini, from a [Miniature Poodle](/breeds/miniature-poodle/), is often about 15 to 35 pounds and roughly 13 to 18 inches. The numbers on this card are the standard, from a [Standard Poodle](/breeds/poodle/): about 45 to 70 pounds and about 19 to 25 inches. That is a real dog, closer to the Australian Shepherd than to a lap doodle. Ask which Poodle was used.
 
 ## At home
 
