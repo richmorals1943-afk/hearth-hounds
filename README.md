@@ -1,8 +1,8 @@
 # Dogbreed Facts
 
-Dogbreed Facts is a small static website about dog breeds, built with [Astro](https://astro.build/). It is a starter you can read, run on your own computer, and later extend with a shop.
+Dogbreed Facts is a static website about dog breeds, built with [Astro](https://astro.build/) and published at [https://dogbreed-facts.com](https://dogbreed-facts.com). It has 60 breed pages, 12 roundup guides, a Breed Finder, and a Compare tool. Pushes to `main` deploy on Cloudflare Workers.
 
-The sample articles are original. They are not copied from a kennel club or an encyclopedia, and they are not veterinary advice.
+The articles are original. They are not copied from a kennel club or an encyclopedia, and they are not veterinary advice.
 
 If you have written VBA, T-SQL, Oracle EPM calc scripts, or PowerShell, you already know the useful habits: name things clearly, keep one source of truth, and fail early when a row is wrong. This project is set up the same way. The new part is HTML, CSS, and how a static site gets published.
 
@@ -67,6 +67,7 @@ A rough map, using the kind of objects you already know:
 | `src/content.config.ts` | The table definition. Zod rejects a bad row. |
 | `getCollection("breeds")` | `SELECT * FROM breeds` |
 | `src/pages/breeds/[slug].astro` | One report template, filled once per row |
+| `src/pages/guides/` | Roundup guides. The list lives in `src/lib/guides.ts` |
 | `src/layouts/BaseLayout.astro` | The letterhead on every page |
 | `public/` | A shared folder of images copied as-is |
 | `dist/` after `npm run build` | The printed reports, ready to hand to the host |
@@ -88,14 +89,17 @@ src/content/breeds/       One Markdown file per breed
   _template.md            Copy this to add a breed. Leading _ means "not a page".
 src/assets/breeds/        Breed photographs. Astro resizes these at build time.
 src/layouts/BaseLayout.astro
-src/components/           Header, footer, cards, filters, shop placeholder
-src/lib/                  Small helpers: labels, sorting, number formatting, page addresses
+src/components/           Header, footer, cards, filters, guide layout
+src/lib/                  Small helpers: labels, sorting, number formatting, page addresses, the guide list
 src/pages/                The addresses on the site
   index.astro             Home page, /
   about.astro             /about/
+  breed-finder.astro      /breed-finder/
+  compare.astro           /compare/
   404.astro               Unknown addresses
   breeds/index.astro      /breeds/
   breeds/[slug].astro     /breeds/beagle/ and the other breed pages
+  guides/                 /guides/ and one file per roundup guide
 src/styles/global.css     All the visual styling
 public/                   Files copied straight into the site
   favicon.svg
@@ -172,46 +176,13 @@ Each breed page and each card on the home page shows the photograph named in tha
 
 The breed page prints a line in this shape: "Photo: Author, CC BY-SA 4.0, via Wikimedia Commons". The license name links to `imageLicenseUrl`. "Wikimedia Commons" links to `imageSourceUrl`. If the file is missing, or a URL is not a URL, `npm run build` stops and names the file.
 
-## Shop, later
+## Publish on Cloudflare Workers
 
-Nothing can be bought on the site today.
+`npm run build` writes ordinary HTML, CSS, and images into `dist/`. There is no Node server for visitors. `wrangler.jsonc` serves that folder as static assets on Cloudflare Workers, and unknown addresses use the site's 404 page.
 
-The dashed **Shop** panel on the home page is `src/components/ShopPlaceholder.astro`. The comment at the top of that file is where a Snipcart script or a Shopify Buy Button would go. The header link "Shop / Soon" points at that panel (`/#shop`).
+Pushes to `main` deploy the production site at [https://dogbreed-facts.com](https://dogbreed-facts.com). Pull requests get a Cloudflare Workers Builds check. The build needs Node.js 22.23.4 or newer. This repository pins that version in `.node-version` and in `package.json`.
 
-When a provider gives you a public script tag, it belongs in `src/layouts/BaseLayout.astro` inside `<head>`. Do not commit secret keys. Store those in Cloudflare's environment variables when you get that far.
-
-## Publish on Cloudflare Pages
-
-The build produces ordinary HTML, CSS, and images in `dist/`. Cloudflare Pages can host that folder. You do not need a Node server running for visitors.
-
-You need a [Cloudflare](https://dash.cloudflare.com/sign-up) account, and the project needs to live in a GitHub or GitLab repository Pages can read. Push the `main` branch first so Pages has something to select.
-
-1. In the Cloudflare dashboard, go to **Workers & Pages**.
-2. Choose **Create**, then the **Pages** tab, then **Connect to Git** (the wording may be **Import an existing Git repository**).
-3. Authorize GitHub or GitLab and select this repository. Continue to setup.
-4. Set the production branch to `main`, unless you deliberately deploy a different branch.
-5. If a framework preset named **Astro** is offered, choose it. Then confirm the build settings yourself. They should be:
-
-   | Setting | Value |
-   | --- | --- |
-   | Build command | `npm run build` |
-   | Build output directory | `dist` |
-   | Root directory | leave empty. This project is the root of the repo, not a subfolder. |
-
-6. Open **Environment variables** and add the same variable for **Production** and **Preview**:
-
-   | Name | Value |
-   | --- | --- |
-   | `NODE_VERSION` | `22.23.4` |
-
-   Astro 7 refuses to build on older Node. This repository also contains a `.node-version` file with that number. Setting the variable in the dashboard is the reliable switch.
-
-7. Save and deploy. The first build installs dependencies, runs `npm run build`, and uploads `dist/`. A failed build leaves the log in the dashboard. The usual causes are a Node version that is too old, or a breed Markdown file that does not match the schema.
-8. When the deploy succeeds, open `https://dogbreed-facts.com`.
-9. `site` in `astro.config.mjs` is `https://dogbreed-facts.com`. Include `https://` and do not add a slash at the end. The sitemap and the canonical links use that address.
-10. Visit `https://dogbreed-facts.com/sitemap-index.xml` and confirm it lists the home page, the about page, the breeds index, and each breed.
-
-Later pushes to the production branch build and deploy on their own. Other branches get preview addresses, which is a safe place to check a change before it is the public site.
+`site` in `astro.config.mjs` is `https://dogbreed-facts.com`. Include `https://` and do not add a slash at the end. The sitemap and the canonical links use that address. After a deploy, `https://dogbreed-facts.com/sitemap-index.xml` lists the home page, the breed pages, the Breed Finder, Compare, and the guides.
 
 There is no separate server to restart. If a page looks stale, wait for that deploy to finish and refresh.
 
@@ -233,4 +204,4 @@ npm run preview
 
 Page titles and descriptions come from `src/layouts/BaseLayout.astro`. Breed pages use the breed name and the `summary` field.
 
-`@astrojs/sitemap` writes `sitemap-index.xml` into `dist/` during `npm run build`. It needs the `site` address in `astro.config.mjs` to be the real public URL, which is why step 9 above matters. The sitemap is not generated by `npm run dev`.
+`@astrojs/sitemap` writes `sitemap-index.xml` into `dist/` during `npm run build`. It needs the `site` address in `astro.config.mjs` to be the real public URL. The sitemap is not generated by `npm run dev`.

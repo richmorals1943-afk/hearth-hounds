@@ -26,6 +26,11 @@ export const guides: GuideLink[] = [
     text: "Poodles, Portuguese Water Dogs, and a few toy breeds shed less. Nobody in this catalog is a promise against allergies.",
   },
   {
+    href: pageHref("/guides/best-hypoallergenic-dogs"),
+    title: "Best hypoallergenic dogs",
+    text: "No dog is truly hypoallergenic. These are breeds people trial for less dander and shedding, and what to do before you trust a breed name.",
+  },
+  {
     href: pageHref("/guides/best-dogs-for-first-time-owners"),
     title: "Best dogs for first-time owners",
     text: "Dogs that forgive a learning curve, and the breeds that are a lot to take on before you have lived with one.",
@@ -41,6 +46,11 @@ export const guides: GuideLink[] = [
     text: "Dogs that can live on shorter outings, and the heat, breathing, or size trade-off that still applies.",
   },
   {
+    href: pageHref("/guides/best-dogs-for-seniors"),
+    title: "Best dogs for seniors",
+    text: "Dogs an older adult can walk and live with, and the heart, heat, or size catch that still applies.",
+  },
+  {
     href: pageHref("/guides/best-guard-dogs"),
     title: "Best guard dogs",
     text: "Alert breeds that need socialization and an experienced handler. Not a shopping list for a scary dog.",
@@ -49,6 +59,11 @@ export const guides: GuideLink[] = [
     href: pageHref("/guides/best-dogs-for-active-owners"),
     title: "Best dogs for active owners",
     text: "Dogs that want a real outing most days, from herding breeds to retrievers and water dogs.",
+  },
+  {
+    href: pageHref("/guides/best-dogs-for-runners-and-hikers"),
+    title: "Best dogs for runners and hikers",
+    text: "Dogs that can cover real miles, and the heat, recall, or coat limit that makes a long trail a bad idea.",
   },
   {
     href: pageHref("/guides/best-large-dog-breeds"),
