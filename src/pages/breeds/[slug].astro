@@ -4,7 +4,7 @@
 // getStaticPaths() is the list of pages to create. It runs at build time.
 // Think of it as a mail merge: one HTML file per row in the breeds table.
 // The file name of the Markdown (without .md) becomes the address.
-// beagle.md is served at /breeds/beagle.
+// beagle.md is served at /breeds/beagle/.
 
 import { getImage } from "astro:assets";
 import { getCollection, render } from "astro:content";
@@ -12,6 +12,7 @@ import Breadcrumb from "../../components/Breadcrumb.astro";
 import type { CollectionEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ScaleMeter from "../../components/ScaleMeter.astro";
+import { pageHref } from "../../lib/page-href";
 import { sortByName } from "../../lib/breeds";
 import { formatRange, kidsLabel } from "../../lib/format";
 import {
@@ -44,7 +45,7 @@ const hero = await getImage({ src: data.image, width: 1200 });
 const crumbs = [
   { name: "Home", href: "/" },
   { name: "Breeds", href: "/breeds/" },
-  { name: data.name, href: Astro.url.pathname },
+  { name: data.name, href: pageHref(Astro.url.pathname) },
 ];
 ---
 
@@ -139,7 +140,7 @@ const crumbs = [
     </div>
 
     <p class="back-link">
-      <a class="text-link" href="/breeds">Back to all breeds</a>
+      <a class="text-link" href={pageHref("/breeds")}>Back to all breeds</a>
     </p>
   </article>
 </BaseLayout>

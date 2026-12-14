@@ -5,6 +5,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Breadcrumb from "../components/Breadcrumb.astro";
 import { sortByName } from "../lib/breeds";
 import type { QuizBreed } from "../lib/breed-finder";
+import { pageHref } from "../lib/page-href";
 import { GROUP_LABELS, SHEDDING_LABELS, SIZE_LABELS } from "../lib/options";
 
 const breeds = sortByName(await getCollection("breeds"));
@@ -19,7 +20,7 @@ const quizBreeds: QuizBreed[] = await Promise.all(
     return {
       id: breed.id,
       name: breed.data.name,
-      href: `/breeds/${breed.id}`,
+      href: pageHref(`/breeds/${breed.id}`),
       image: image.src,
       imageAlt: breed.data.imageAlt,
       size: breed.data.size,
@@ -66,7 +67,7 @@ const crumbs = [
   <noscript>
     <p class="finder-wrap noscript-note">
       The Breed Finder uses JavaScript. You can still
-      <a href="/breeds">browse every breed</a> and filter by size or group.
+      <a href={pageHref("/breeds")}>browse every breed</a> and filter by size or group.
     </p>
   </noscript>
 
