@@ -92,7 +92,7 @@ src/content/breeds/       One Markdown file per breed
 src/assets/breeds/        Breed photographs. Astro resizes these at build time.
 src/layouts/BaseLayout.astro
 src/components/           Header, footer, cards, filters, guide layout
-src/lib/                  Small helpers: labels, sorting, number formatting, page addresses, the guide list
+src/lib/                  Small helpers: labels, sorting, number formatting, page addresses, the guide list, the daily featured pick
 src/pages/                The addresses on the site
   index.astro             Home page, /
   about.astro             /about/
@@ -110,6 +110,18 @@ dist/                     Created by npm run build. Not stored in git.
 ```
 
 There is no database. The Markdown files are the data.
+
+## Featured breeds on the home page
+
+The home page shows three breed cards under **Featured breeds**. The HTML file always contains the same backup trio: the breeds with `featured: true`. Today that is the Beagle, the Bernese Mountain Dog, and the Boxer. Search engines, and anyone with JavaScript turned off, see those three cards with their photos and links.
+
+When JavaScript runs, a short script in that section replaces the three cards. It uses the date on the visitor's own computer, not a clock on a server. People in the same time zone see the same three breeds. The three change at local midnight. A breed shown one day is not shown the next day. The pool is every breed file, including the mixes.
+
+The script does not ask Cloudflare to rebuild the site, and it does not call a server. The page already holds a copy of every card, in a template the browser does not show and does not download photos from. The script copies three of those cards into the visible row. Adding a breed later puts it in that pool the next time the site is built. You do not schedule anything.
+
+`featured: true` only chooses the backup cards in the HTML. Leave it on the Beagle, the Bernese Mountain Dog, and the Boxer unless you want a different backup. The daily three ignore that flag.
+
+The pick itself is `src/lib/daily-featured.js`. The home page copies that file into the HTML so the swap can run as the page loads.
 
 ## Add a new breed
 
@@ -137,7 +149,7 @@ You do not add a new HTML page. You add a row, and the existing template builds 
    - Numbers are numbers. Write `energyLevel: 3`, not `energyLevel: "3"`.
    - `goodWithKids` and `featured` are `true` or `false` with no quotes.
    - `image` is a path from the Markdown file to a photograph in `src/assets/breeds/`. For `poodle.md` that path is `../../assets/breeds/poodle.jpg`. The steps in the next section say how to choose and save the file.
-   - `featured: true` also puts the breed on the home page.
+   - `featured: true` keeps the breed in the backup trio on the home page. It does not pin that breed into the daily picks. See [Featured breeds on the home page](#featured-breeds-on-the-home-page).
 
 4. Replace the article under the second `---` line. Write your own words. The three headings in the template (At home, Exercise, Coat) are a pattern, not a requirement.
 

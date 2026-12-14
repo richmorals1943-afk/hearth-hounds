@@ -1,19 +1,63 @@
 ---
 // Home page.
-// getCollection("breeds") is the whole table. Filtering to featured rows
-// is like WHERE featured = true. If nobody is featured, show the first
-// three names so the section is never empty.
+//
+// The three cards in the HTML are the featured rows (Beagle, Bernese
+// Mountain Dog, and Boxer). Search engines and browsers without
+// JavaScript see those. A short script then swaps in three breeds
+// chosen from the whole list, using the visitor's local date.
+// The pool of cards lives in a <template>, so the extra photos are
+// not downloaded until a card is actually shown.
 
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import BreedCard from "../components/BreedCard.astro";
 import HeroArt from "../components/HeroArt.astro";
+import pickerRaw from "../lib/daily-featured.js?raw";
 import { sortByName } from "../lib/breeds";
 import { guides } from "../lib/guides";
 
 const breeds = sortByName(await getCollection("breeds"));
 const featured = breeds.filter((breed) => breed.data.featured);
 const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
+
+// The page inlines the picker so the swap runs while the HTML is
+// still being read, before the browser paints the backup cards.
+const pickerSource = pickerRaw
+  .replaceAll("export function ", "function ")
+  .replace(/^\/\*\*[\s\S]*?\*\/\s*/, "");
+if (!pickerSource.includes("function pickFeatured") || pickerSource.includes("export ")) {
+  throw new Error("daily-featured.js could not be prepared for the home page.");
+}
+
+const featuredScript = [
+  "(function () {",
+  pickerSource,
+  "  var list = document.getElementById('featured-breeds');",
+  "  var pool = document.getElementById('featured-breed-pool');",
+  "  var kicker = document.getElementById('featured-kicker');",
+  "  if (!list || !pool || !pool.content) return;",
+  "  var bySlug = new Map();",
+  "  pool.content.querySelectorAll('[data-slug]').forEach(function (card) {",
+  "    var slug = card.getAttribute('data-slug');",
+  "    if (slug) bySlug.set(slug, card);",
+  "  });",
+  "  var picked = pickFeatured(Array.from(bySlug.keys()), localDayIndex(new Date()));",
+  "  if (picked.length !== 3 || picked.some(function (slug) { return !bySlug.has(slug); })) return;",
+  "  if (kicker) kicker.hidden = false;",
+  "  var current = Array.from(list.querySelectorAll('[data-slug]')).map(function (card) {",
+  "    return card.getAttribute('data-slug');",
+  "  });",
+  "  var same = current.length === picked.length && current.every(function (slug, index) {",
+  "    return slug === picked[index];",
+  "  });",
+  "  if (same) return;",
+  "  var fragment = document.createDocumentFragment();",
+  "  picked.forEach(function (slug) {",
+  "    fragment.appendChild(bySlug.get(slug).cloneNode(true));",
+  "  });",
+  "  list.replaceChildren(fragment);",
+  "})();",
+].join("\n");
 ---
 
 <BaseLayout
@@ -61,13 +105,18 @@ const spotlight = (featured.length > 0 ? featured : breeds).slice(0, 3);
   </section>
 
   <section class="band">
+    <p class="eyebrow featured-kicker" id="featured-kicker" hidden>Today's featured breeds</p>
     <div class="section-head">
       <h2>Featured breeds</h2>
       <a class="text-link" href="/breeds/">All {breeds.length} breeds</a>
     </div>
-    <ul class="breed-grid">
+    <ul class="breed-grid" id="featured-breeds">
       {spotlight.map((breed) => <BreedCard breed={breed} />)}
     </ul>
+    <template id="featured-breed-pool">
+      {breeds.map((breed) => <BreedCard breed={breed} />)}
+    </template>
+    <script is:inline set:html={featuredScript}></script>
   </section>
 
   <section class="band">
