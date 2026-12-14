@@ -70,4 +70,9 @@ export const guides: GuideLink[] = [
     title: "Best large dog breeds",
     text: "Big dogs in this guide, including the grocery bill, the short lives, and the ones that are not a casual choice.",
   },
+  {
+    href: pageHref("/guides/doodle-breeds-compared"),
+    title: "Doodle breeds compared",
+    text: "The doodle and poo mixes in this guide, side by side: size, coat, and the fact that none of them is an AKC breed or a guarantee against allergies.",
+  },
 ];

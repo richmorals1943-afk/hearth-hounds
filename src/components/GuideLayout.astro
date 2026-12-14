@@ -13,7 +13,7 @@ interface Props {
 const { title, description, documentTitle = title } = Astro.props;
 const crumbs = [
   { name: "Home", href: "/" },
-  { name: "Guides", href: "/guides/" },
+  { name: "Best Breeds For…", href: "/guides/" },
   { name: title, href: pageHref(Astro.url.pathname) },
 ];
 ---
@@ -21,11 +21,11 @@ const crumbs = [
 <BaseLayout title={documentTitle} description={description} crumbs={crumbs} article>
   <article class="prose-page">
     <Breadcrumb items={crumbs} />
-    <p class="eyebrow">Guides</p>
+    <p class="eyebrow">Best Breeds For…</p>
     <h1>{title}</h1>
     <slot />
     <p class="back-link">
-      <a class="text-link" href={pageHref("/guides")}>All guides</a>
+      <a class="text-link" href={pageHref("/guides")}>All Best Breeds For…</a>
     </p>
   </article>
 </BaseLayout>

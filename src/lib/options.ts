@@ -12,6 +12,16 @@
 export const SIZES = ["small", "medium", "large"] as const;
 export type BreedSize = (typeof SIZES)[number];
 
+// purebred is the default in the schema, so older breed files do not set it.
+// mix is a designer cross. It is not an AKC-recognized breed.
+export const KINDS = ["purebred", "mix"] as const;
+export type BreedKind = (typeof KINDS)[number];
+
+export const KIND_LABELS: Record<BreedKind, string> = {
+  purebred: "Purebred",
+  mix: "Mixed Breed",
+};
+
 export const SIZE_LABELS: Record<BreedSize, string> = {
   small: "Small",
   medium: "Medium",
@@ -26,6 +36,7 @@ export const GROUPS = [
   "terrier",
   "toy",
   "non-sporting",
+  "mixed",
 ] as const;
 export type BreedGroup = (typeof GROUPS)[number];
 
@@ -37,6 +48,7 @@ export const GROUP_LABELS: Record<BreedGroup, string> = {
   terrier: "Terrier",
   toy: "Toy",
   "non-sporting": "Non-Sporting",
+  mixed: "Mixed Breed",
 };
 
 export const SHEDDING = ["low", "moderate", "heavy"] as const;

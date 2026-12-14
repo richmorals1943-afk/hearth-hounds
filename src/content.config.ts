@@ -11,7 +11,7 @@
 import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
-import { GROUPS, SHEDDING, SIZES } from "./lib/options";
+import { GROUPS, KINDS, SHEDDING, SIZES } from "./lib/options";
 
 const breeds = defineCollection({
   loader: glob({
@@ -83,7 +83,39 @@ const breeds = defineCollection({
     // true shows the breed in the featured block on the home page.
     // If you leave the line out, it is treated as false.
     featured: z.boolean().default(false),
-  }),
+
+    // purebred is the default, so existing files do not need this line.
+    // mix is a designer cross. The page says it is not AKC recognized.
+    kind: z.enum(KINDS).default("purebred"),
+
+    // Required for a mix, and forbidden for a purebred. At least two parents.
+    // slug is the breed file name when that parent has a page. Leave slug out
+    // to print the name with no link.
+    parents: z
+      .array(
+        z.object({
+          name: z.string().min(1),
+          slug: z.string().min(1).optional(),
+        }),
+      )
+      .default([]),
+  })
+    .superRefine((data, ctx) => {
+      if (data.kind === "mix" && data.parents.length < 2) {
+        ctx.addIssue({
+          code: "custom",
+          message: "A mix needs at least two parent breeds.",
+          path: ["parents"],
+        });
+      }
+      if (data.kind === "purebred" && data.parents.length > 0) {
+        ctx.addIssue({
+          code: "custom",
+          message: "A purebred does not list parent breeds. Set kind to mix, or remove parents.",
+          path: ["parents"],
+        });
+      }
+    }),
 });
 
 export const collections = { breeds };

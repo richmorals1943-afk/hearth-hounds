@@ -29,6 +29,7 @@ export type QuizBreed = {
   grooming: number;
   goodWithKids: boolean;
   group: string;
+  kind: "purebred" | "mix";
 };
 
 export type Match = {
@@ -141,6 +142,13 @@ function explain(breed: QuizBreed, answers: Answers): { why: string; caveat: str
   }
   if (answers.shedding === "low" && breed.shedding === "low" && breed.grooming >= 4) {
     notes.push("Sheds less than most, and the coat still needs regular grooming.");
+  }
+  if (breed.kind === "mix") {
+    notes.unshift(
+      breed.shedding === "low"
+        ? "A mixed breed. Coat and shedding vary, and low shedding is not guaranteed."
+        : "A mixed breed. Coat and temperament vary more than the name suggests.",
+    );
   }
 
   return { why, caveat: notes.slice(0, 2).join(" ") };

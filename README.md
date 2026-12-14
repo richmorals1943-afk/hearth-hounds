@@ -1,6 +1,8 @@
 # Dogbreed Facts
 
-Dogbreed Facts is a static website about dog breeds, built with [Astro](https://astro.build/) and published at [https://dogbreed-facts.com](https://dogbreed-facts.com). It has 60 breed pages, 12 roundup guides, a Breed Finder, and a Compare tool. Pushes to `main` deploy on Cloudflare Workers.
+Dogbreed Facts is a static website about dog breeds, built with [Astro](https://astro.build/) and published at [https://dogbreed-facts.com](https://dogbreed-facts.com). It has 68 breed pages (60 purebreds and 8 mixed breeds), 13 Best Breeds For… pages, a Breed Finder, and a Compare tool. Pushes to `main` deploy on Cloudflare Workers.
+
+Best Breeds For… is the name visitors see. The addresses are still `/guides/` and `/guides/<slug>/`. Those URLs stay put so pages that are already indexed do not move.
 
 The articles are original. They are not copied from a kennel club or an encyclopedia, and they are not veterinary advice.
 
@@ -67,7 +69,7 @@ A rough map, using the kind of objects you already know:
 | `src/content.config.ts` | The table definition. Zod rejects a bad row. |
 | `getCollection("breeds")` | `SELECT * FROM breeds` |
 | `src/pages/breeds/[slug].astro` | One report template, filled once per row |
-| `src/pages/guides/` | Roundup guides. The list lives in `src/lib/guides.ts` |
+| `src/pages/guides/` | Best Breeds For… pages. The folder is still `guides`. The list lives in `src/lib/guides.ts` |
 | `src/layouts/BaseLayout.astro` | The letterhead on every page |
 | `public/` | A shared folder of images copied as-is |
 | `dist/` after `npm run build` | The printed reports, ready to hand to the host |
@@ -77,7 +79,7 @@ An `.astro` file has two parts:
 1. The top, between the two `---` fences, is code that runs when the site is built. It prepares data. It does not run in the visitor's browser.
 2. The rest is HTML. `{someValue}` drops that value into the page, the same idea as concatenating a variable into a string.
 
-A `<script>` tag, like the one at the bottom of `src/components/BreedBrowser.astro`, is the exception. That code is sent to the browser. The size and group filters hide cards on the page. They do not query a server.
+A `<script>` tag, like the one at the bottom of `src/components/BreedBrowser.astro`, is the exception. That code is sent to the browser. The size, group, and type filters hide cards on the page. They do not query a server. Type is All, Purebred, or Mixed.
 
 ## Project structure
 
@@ -99,7 +101,7 @@ src/pages/                The addresses on the site
   404.astro               Unknown addresses
   breeds/index.astro      /breeds/
   breeds/[slug].astro     /breeds/beagle/ and the other breed pages
-  guides/                 /guides/ and one file per roundup guide
+  guides/                 /guides/ and one file per Best Breeds For… page. The URL does not change when the label does.
 src/styles/global.css     All the visual styling
 public/                   Files copied straight into the site
   favicon.svg
@@ -145,7 +147,32 @@ You do not add a new HTML page. You add a row, and the existing template builds 
 
 If a field is wrong, the terminal names the file and the problem, and the build stops. Fix that field. You do not have to guess which page broke.
 
-To allow a brand-new group or size (not just a new breed), edit the lists in `src/lib/options.ts`. The schema imports those lists. Then use the new value in a Markdown file.
+To allow a brand-new group or size (not just a new breed), edit the lists in `src/lib/options.ts`. The schema imports those lists. Then use the new value in a Markdown file. `mixed` is already in the group list. Use it for a designer cross, not for a purebred.
+
+## Add a mixed breed
+
+A mixed breed uses the same Markdown file and the same page template as a purebred. Two extra fields mark it as a mix and name the parents.
+
+```yaml
+kind: mix
+parents:
+  - name: "Golden Retriever"
+    slug: golden-retriever
+  - name: "Poodle"
+    slug: poodle
+```
+
+`kind` is `mix` or `purebred`. If you leave it out, the breed is a purebred, which is what the older files are. A mix needs at least two parents. A purebred should not list parents. The build stops if those rules are broken.
+
+`slug` is the file name of a breed that already has a page. The mix page links to that page, and the parent page lists the mix under Popular mixes. If a parent does not have a page here yet, keep `name` and leave `slug` out. The name still shows. It is not a link, so the site never points at a missing page.
+
+Set `group` to `mixed`. The breed list shows a Mixed Breed badge, and the type filter can show only mixes or only purebreds. Say in the article that the dog is not AKC-recognized. Size and weight are ranges people commonly see, not a kennel-club standard. When the mix is sold as mini, medium, and standard, say which size the card numbers describe. Coat and temperament vary. The page explains F1, F1b, and multigen. Do not write that the dog is hypoallergenic or guaranteed not to shed. A curly coat can shed less. It is not a promise.
+
+The Breed Finder and Compare read the same collection, so a new mix shows up in both once the file builds.
+
+## Best Breeds For…
+
+Visitors see **Best Breeds For…** in the header, the footer, the breadcrumbs, and the heading on `/guides/`. The files stay in `src/pages/guides/`. Do not rename that folder, and do not change the addresses. A new page is still `src/pages/guides/some-topic.astro`, which becomes `/guides/some-topic/`. Add a matching entry to the list in `src/lib/guides.ts` so the home page and `/guides/` both show it.
 
 ## Add a photo for a new breed
 
@@ -182,7 +209,7 @@ The breed page prints a line in this shape: "Photo: Author, CC BY-SA 4.0, via Wi
 
 Pushes to `main` deploy the production site at [https://dogbreed-facts.com](https://dogbreed-facts.com). Pull requests get a Cloudflare Workers Builds check. The build needs Node.js 22.23.4 or newer. This repository pins that version in `.node-version` and in `package.json`.
 
-`site` in `astro.config.mjs` is `https://dogbreed-facts.com`. Include `https://` and do not add a slash at the end. The sitemap and the canonical links use that address. After a deploy, `https://dogbreed-facts.com/sitemap-index.xml` lists the home page, the breed pages, the Breed Finder, Compare, and the guides.
+`site` in `astro.config.mjs` is `https://dogbreed-facts.com`. Include `https://` and do not add a slash at the end. The sitemap and the canonical links use that address. After a deploy, `https://dogbreed-facts.com/sitemap-index.xml` lists the home page, the breed pages (purebred and mixed), the Breed Finder, Compare, and the Best Breeds For… pages. Those last pages are still under `/guides/` in the sitemap.
 
 There is no separate server to restart. If a page looks stale, wait for that deploy to finish and refresh.
 

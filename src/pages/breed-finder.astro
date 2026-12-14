@@ -32,6 +32,7 @@ const quizBreeds: QuizBreed[] = await Promise.all(
       goodWithKids: breed.data.goodWithKids,
       group: breed.data.group,
       groupLabel: GROUP_LABELS[breed.data.group],
+      kind: breed.data.kind,
     };
   }),
 );
@@ -53,9 +54,10 @@ const crumbs = [
     <p class="eyebrow">Quiz</p>
     <h1>Breed Finder</h1>
     <p class="lede">
-      Five questions, then up to five of the closest dogs in this guide. The answers stay
-      in your browser. Nothing is sent to us. You can change a choice without
-      reloading the page.
+      Five questions, then up to five of the closest dogs in this guide, including
+      mixed breeds. A mix is labeled, and a curly coat is not a promise about
+      shedding or allergies. The answers stay in your browser. Nothing is sent
+      to us. You can change a choice without reloading the page.
     </p>
   </header>
 
@@ -196,18 +198,22 @@ const crumbs = [
         const link = el("a");
         link.href = match.breed.href;
 
+        const photo = el("span", "card-photo");
         const img = el("img");
         img.src = match.breed.image;
         img.alt = match.breed.imageAlt;
         img.width = 800;
         img.height = 600;
+        photo.append(img);
+        if (match.breed.kind === "mix") photo.append(el("span", "mix-badge", "Mixed Breed"));
 
         const body = el("div", "card-body");
+        const kindBit = match.breed.kind === "mix" ? "Mixed Breed · " : "";
         body.append(
           el(
             "p",
             "card-kicker",
-            `${index + 1}. ${match.breed.sizeLabel} · Shedding: ${match.breed.sheddingLabel}`,
+            `${index + 1}. ${kindBit}${match.breed.sizeLabel} · Shedding: ${match.breed.sheddingLabel}`,
           ),
           el("h3", undefined, match.breed.name),
           el("p", "card-summary", match.why),
@@ -223,7 +229,7 @@ const crumbs = [
         body.append(energy);
 
         if (match.caveat) body.append(el("p", "match-caveat", match.caveat));
-        link.append(img, body);
+        link.append(photo, body);
         item.append(link);
         list.append(item);
       });
