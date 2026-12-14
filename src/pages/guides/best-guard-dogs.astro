@@ -1,9 +1,11 @@
 ---
+import GuideBreed from "../../components/GuideBreed.astro";
 import GuideLayout from "../../components/GuideLayout.astro";
 ---
 
 <GuideLayout
   title="Best guard dogs"
+  documentTitle="Best guard dogs: alert breeds"
   description="Alert breeds in this guide that notice strangers, and why each one needs socialization, training, and an experienced handler."
 >
   <p class="lede">
@@ -15,46 +17,41 @@ import GuideLayout from "../../components/GuideLayout.astro";
 
   <h2>Experienced homes only</h2>
   <ul class="note-grid">
-    <li>
-      <h3><a href="/breeds/cane-corso/">Cane Corso</a></h3>
+    <GuideBreed slug="cane-corso">
       <p>
         A heavy guardian that watches first. Strength and suspicion are the
         breed. A first home, or a house of visiting children, is the wrong
         experiment.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/fila-brasileiro/">Fila Brasileiro</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="fila-brasileiro">
       <p>
         Bred to be wary of strangers, and serious about it. This is not a dog
         you socialize halfway. In some places the type is restricted. Read the
         breed page before you fall for the size.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/rottweiler/">Rottweiler</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="rottweiler">
       <p>
         Confident, and capable of being steady with the family it knows. Steady
         with your own kids is not the same as steady with every child who runs
         up. Training is not optional.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/doberman-pinscher/">Doberman Pinscher</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="doberman-pinscher">
       <p>
         Loyal and high-drive, and attached to its people. The watchfulness does
         not turn off because you wanted a sleek pet. Plan on daily work and a
         handler who has already lived with a dog.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/belgian-malinois/">Belgian Malinois</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="belgian-malinois">
       <p>
         A herding breed on the kennel-club form, and a protection dog in
         practice. Speed and drive are the point. A suburban yard and a weekend
         class are not the same as a handler with a real job for the dog.
       </p>
-    </li>
+    </GuideBreed>
   </ul>
 
   <h2>Alert, and still a family project</h2>

@@ -1,9 +1,11 @@
 ---
+import GuideBreed from "../../components/GuideBreed.astro";
 import GuideLayout from "../../components/GuideLayout.astro";
 ---
 
 <GuideLayout
   title="Best large dog breeds"
+  documentTitle="Best large dog breeds: size and care"
   description="Large dogs in this guide, including the grocery bill, the shorter lives, and the breeds that are not a casual choice."
 >
   <p class="lede">
@@ -15,35 +17,31 @@ import GuideLayout from "../../components/GuideLayout.astro";
 
   <h2>Often a steady large dog</h2>
   <ul class="note-grid">
-    <li>
-      <h3><a href="/breeds/labrador-retriever/">Labrador Retriever</a></h3>
+    <GuideBreed slug="labrador-retriever">
       <p>
         Friendly, sturdy, and usually delighted by people. The catch is size,
         chewing, and a dog that keeps playing after it should stop.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/golden-retriever/">Golden Retriever</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="golden-retriever">
       <p>
         Gentle and people-focused. The coat sheds and mats, and cancer, hips,
         and hearts belong in the conversation before you buy.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/poodle/">Poodle</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="poodle">
       <p>
         The page on this site uses Standard measurements. Trainable, and often
         good with children. The curls shed less and still need a groomer. A
         Toy or a Miniature is not this dog.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/boxer/">Boxer</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="boxer">
       <p>
         Playful and loyal, and bouncy enough to flatten a toddler. They
         overheat, and heart and cancer questions are worth asking.
       </p>
-    </li>
+    </GuideBreed>
   </ul>
 
   <h2>Gentle, and still a giant</h2>

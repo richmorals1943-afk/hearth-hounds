@@ -31,7 +31,7 @@ image: "../../assets/breeds/german-shepherd.jpg"
 imageAlt: "A sable and black German Shepherd standing in a grassy field, looking toward the camera."
 imageAuthor: "Hans Kemperman"
 imageLicense: "CC0"
-imageLicenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:German-shepherd-4040871920.jpg"
 featured: false
 ---

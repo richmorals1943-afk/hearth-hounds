@@ -1,9 +1,11 @@
 ---
+import GuideBreed from "../../components/GuideBreed.astro";
 import GuideLayout from "../../components/GuideLayout.astro";
 ---
 
 <GuideLayout
   title="Best family dogs"
+  documentTitle="Best family dogs: size and care"
   description="Dogs in this guide that often live well with children, and the size, noise, or health catch that comes with each one."
 >
   <p class="lede">
@@ -14,48 +16,42 @@ import GuideLayout from "../../components/GuideLayout.astro";
 
   <h2>Often a steady fit</h2>
   <ul class="note-grid">
-    <li>
-      <h3><a href="/breeds/labrador-retriever/">Labrador Retriever</a></h3>
+    <GuideBreed slug="labrador-retriever">
       <p>
         Friendly, sturdy, and usually delighted by children. The catch is size,
         chewing, and a dog that will keep playing after it should stop.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/golden-retriever/">Golden Retriever</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="golden-retriever">
       <p>
         Gentle and people-focused. The coat sheds and mats, and the health
         questions, including cancer, belong in the conversation before you buy.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/cavalier-king-charles-spaniel/">Cavalier King Charles Spaniel</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="cavalier-king-charles-spaniel">
       <p>
         Small, affectionate, and usually patient. Mitral valve disease is common
         enough in the breed that a heart check is not a footnote.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/poodle/">Poodle</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="poodle">
       <p>
         Trainable and often good with kids. A Standard is a lot of dog. A Toy is
         easy to injure. All three sizes need grooming you cannot skip.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/beagle/">Beagle</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="beagle">
       <p>
         Merry with children and other dogs. The voice carries, the nose beats
         the recall, and food willpower is not their gift.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/boxer/">Boxer</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="boxer">
       <p>
         Playful and loyal, and bouncy enough to flatten a toddler. They also
         overheat and have heart and cancer questions worth asking.
       </p>
-    </li>
+    </GuideBreed>
   </ul>
 
   <h2>Gentle, and still a project</h2>

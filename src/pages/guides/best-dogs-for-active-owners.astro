@@ -1,9 +1,11 @@
 ---
+import GuideBreed from "../../components/GuideBreed.astro";
 import GuideLayout from "../../components/GuideLayout.astro";
 ---
 
 <GuideLayout
   title="Best dogs for active owners"
+  documentTitle="Best dogs for active owners: daily exercise"
   description="Dogs in this guide that want a real outing most days, from herding breeds and Siberian Huskies to retrievers and water dogs."
 >
   <p class="lede">
@@ -15,34 +17,30 @@ import GuideLayout from "../../components/GuideLayout.astro";
 
   <h2>Built for a job</h2>
   <ul class="note-grid">
-    <li>
-      <h3><a href="/breeds/border-collie/">Border Collie</a></h3>
+    <GuideBreed slug="border-collie">
       <p>
         The most intense dog on this list. Brilliant with herding, sport, or
         real training, and a poor fit for a quiet house that wanted a pet.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/australian-shepherd/">Australian Shepherd</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="australian-shepherd">
       <p>
         A herding dog that wants work every day. The coat sheds, and the dog
         may try to herd children if nobody gives it sheep or a sport.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/australian-cattle-dog/">Australian Cattle Dog</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="australian-cattle-dog">
       <p>
         Tough, busy, and bred to nip heels. A long outing is the start of the
         day, not the whole of it. Not a beginner's herding dog.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/siberian-husky/">Siberian Husky</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="siberian-husky">
       <p>
         Miles, and a voice. They dig, they sing, and a fence that would hold a
         Labrador Retriever may not hold them. The coat blows twice a year.
       </p>
-    </li>
+    </GuideBreed>
   </ul>
 
   <h2>Sporting and working partners</h2>

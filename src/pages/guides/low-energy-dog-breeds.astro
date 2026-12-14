@@ -1,9 +1,11 @@
 ---
+import GuideBreed from "../../components/GuideBreed.astro";
 import GuideLayout from "../../components/GuideLayout.astro";
 ---
 
 <GuideLayout
   title="Low-energy dog breeds"
+  documentTitle="Low-energy dog breeds and care"
   description="Dogs in this guide that can live on shorter outings, and the heat, breathing, or size trade-off that still applies."
 >
   <p class="lede">
@@ -15,28 +17,25 @@ import GuideLayout from "../../components/GuideLayout.astro";
 
   <h2>Short walks, with a breathing catch</h2>
   <ul class="note-grid">
-    <li>
-      <h3><a href="/breeds/english-bulldog/">English Bulldog</a></h3>
+    <GuideBreed slug="english-bulldog">
       <p>
         A sofa and a cool, short walk cover a lot of days. The wrinkles, the
         airway, and the short lifespan are the fine print. Heat is not a small
         detail.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/french-bulldog/">French Bulldog</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="french-bulldog">
       <p>
         Lower energy than a retriever, which helps in a flat. They overheat,
         they snore, and a noisy breath at rest is a reason to call a vet.
       </p>
-    </li>
-    <li>
-      <h3><a href="/breeds/pug/">Pug</a></h3>
+    </GuideBreed>
+    <GuideBreed slug="pug">
       <p>
         Comic and often content with two easy walks. The coat still sheds, and
         the flat face means a hot sidewalk or a parked car is dangerous.
       </p>
-    </li>
+    </GuideBreed>
   </ul>
 
   <h2>Calm, and still not effortless</h2>

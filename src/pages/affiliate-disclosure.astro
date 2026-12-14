@@ -1,12 +1,21 @@
 ---
+import Breadcrumb from "../components/Breadcrumb.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
+
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Affiliate disclosure", href: "/affiliate-disclosure/" },
+];
 ---
 
 <BaseLayout
   title="Affiliate disclosure"
   description="Dogbreed Facts may earn a commission from affiliate links to retailers such as Amazon and Chewy. Recommendations are not paid placements."
+  crumbs={crumbs}
+  pageType="WebPage"
 >
   <article class="prose-page">
+    <Breadcrumb items={crumbs} />
     <p class="eyebrow">Disclosure</p>
     <h1>Affiliate disclosure</h1>
     <p class="lede">

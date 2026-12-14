@@ -374,6 +374,63 @@ select:focus-visible {
   margin: 0 0 0.4rem;
 }
 
+.note-grid li.guide-breed {
+  display: grid;
+  grid-template-columns: 7.75rem minmax(0, 1fr);
+  column-gap: 0.85rem;
+  row-gap: 0.35rem;
+  align-items: start;
+  padding: 0.75rem 0.85rem 0.55rem;
+}
+
+.guide-breed-photo {
+  grid-column: 1;
+  grid-row: 1;
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #e9e1d1;
+}
+
+.guide-breed-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #e9e1d1;
+}
+
+.guide-breed-copy {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.guide-breed-copy h3 {
+  margin: 0 0 0.35rem;
+  max-width: 100%;
+  font-size: 1.12rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.guide-breed-copy h3 a {
+  overflow-wrap: break-word;
+}
+
+.note-grid li.guide-breed .guide-breed-copy p {
+  margin: 0;
+}
+
+.note-grid li.guide-breed .photo-credit {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  margin: 0.15rem 0 0.2rem;
+  max-width: none;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
 /* Breed cards and filters ------------------------------------------------- */
 
 .breed-grid {
@@ -886,6 +943,17 @@ select {
   .detail-top {
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
     align-items: start;
+  }
+
+  .note-grid:has(.guide-breed) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .note-grid li.guide-breed {
+    grid-template-columns: 5.25rem minmax(0, 1fr);
+    column-gap: 0.65rem;
   }
 }
 

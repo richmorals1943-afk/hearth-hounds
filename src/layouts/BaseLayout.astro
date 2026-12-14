@@ -24,12 +24,37 @@ interface Props {
   crumbs?: Crumb[];
   article?: boolean;
   image?: string;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
+  /** About, Privacy, and Affiliate Disclosure. Other pages leave this unset. */
+  pageType?: "WebPage" | "AboutPage";
   website?: boolean;
 }
 
-const { title, description, crumbs = [], article = false, image, website = false } = Astro.props;
+const {
+  title,
+  description,
+  crumbs = [],
+  article = false,
+  image,
+  imageAlt,
+  imageWidth,
+  imageHeight,
+  pageType,
+  website = false,
+} = Astro.props;
 const siteName = "Dogbreed Facts";
 const fullTitle = title === siteName ? title : `${title} · ${siteName}`;
+
+// public/og-default.jpg is the share image for every page that does not
+// pass its own. It is the home-page world map with the site name on it.
+const defaultShare = {
+  src: "/og-default.jpg",
+  alt: "Dogbreed Facts: size, temperament, and care, beside an illustrated map of dog breeds.",
+  width: 1200,
+  height: 630,
+};
 
 // Astro.site comes from the `site` setting in astro.config.mjs.
 const canonicalPath = pageHref(Astro.url.pathname);
@@ -46,6 +71,28 @@ const organization = {
   name: siteName,
   url: siteOrigin,
 };
+
+const share = image
+  ? {
+      src: absolute(image),
+      alt: imageAlt || siteName,
+      width: imageWidth,
+      height: imageHeight,
+    }
+  : {
+      src: absolute(defaultShare.src),
+      alt: defaultShare.alt,
+      width: defaultShare.width,
+      height: defaultShare.height,
+    };
+
+const shareSized =
+  typeof share.width === "number" &&
+  typeof share.height === "number" &&
+  Number.isFinite(share.width) &&
+  Number.isFinite(share.height) &&
+  share.width > 0 &&
+  share.height > 0;
 
 const schemas: Record<string, unknown>[] = [];
 
@@ -69,6 +116,23 @@ if (crumbs.length > 0) {
       name: crumb.name,
       item: absolute(crumb.href),
     })),
+  });
+}
+
+if (pageType) {
+  schemas.push({
+    "@context": "https://schema.org",
+    "@type": pageType,
+    name: title,
+    description,
+    url: canonical.href,
+    isPartOf: {
+      "@type": "WebSite",
+      name: siteName,
+      url: siteOrigin,
+    },
+    publisher: organization,
+    primaryImageOfPage: share.src,
   });
 }
 
@@ -101,6 +165,21 @@ const jsonLd = schemas.map((schema) => JSON.stringify(schema).replace(/</g, "\\u
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={siteName} />
+    <meta property="og:image" content={share.src} />
+    <meta property="og:image:alt" content={share.alt} />
+    {
+      shareSized && (
+        <>
+          <meta property="og:image:width" content={share.width} />
+          <meta property="og:image:height" content={share.height} />
+        </>
+      )
+    }
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={share.src} />
+    <meta name="twitter:image:alt" content={share.alt} />
     <meta name="theme-color" content="#1e3a32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
