@@ -40,9 +40,9 @@ parents:
     slug: poodle
 ---
 
-A Cavapoo is a Cavalier King Charles Spaniel crossed with a Poodle, usually a Toy or a Miniature. In Australia the same dog is often called a Cavoodle. It is a mixed breed. The AKC does not recognize it. The useful description is a small companion that wants to be on the couch with someone and still has a bit of spaniel bounce.
+A Cavapoo is a Cavalier King Charles Spaniel crossed with a Poodle, usually a [Toy](/breeds/toy-poodle/) or a [Miniature](/breeds/miniature-poodle/). In Australia the same dog is often called a Cavoodle. It is a mixed breed. The AKC does not recognize it. The useful description is a small companion that wants to be on the couch with someone and still has a bit of spaniel bounce.
 
-This is not a mini, medium, and standard lineup the way a Goldendoodle is. The whole mix is small. A Toy Poodle parent tends toward the low end of the card, about 8 or 9 pounds and closer to 9 inches. A Miniature Poodle parent can land nearer 20 to 25 pounds and about 14 inches. The 8 to 25 pounds and 9 to 14 inches on this card are that spread. They are commonly reported ranges, not a standard. Ask what the parents weigh.
+This is not a mini, medium, and standard lineup the way a Goldendoodle is. The whole mix is small. A [Toy Poodle](/breeds/toy-poodle/) parent tends toward the low end of the card, about 8 or 9 pounds and closer to 9 inches. A [Miniature Poodle](/breeds/miniature-poodle/) parent can land nearer 20 to 25 pounds and about 14 inches. The 8 to 25 pounds and 9 to 14 inches on this card are that spread. They are commonly reported ranges, not a standard. Ask what the parents weigh.
 
 ## At home
 

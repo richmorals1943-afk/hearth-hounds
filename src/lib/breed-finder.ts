@@ -87,11 +87,14 @@ function joinAnd(items: string[]): string {
 
 // Guarding breeds, the Chow, and the Belgian Malinois. The Malinois is
 // herding on paper and a protection dog in practice, so a first home is a poor fit.
+// A Great Pyrenees is gentle with its family and still a livestock guardian
+// that barks the night shift, so the same caveat applies.
 function isPoorFirstDog(breed: QuizBreed): boolean {
   return (
     (breed.group === "working" && !breed.goodWithKids) ||
     breed.id === "chow-chow" ||
-    breed.id === "belgian-malinois"
+    breed.id === "belgian-malinois" ||
+    breed.id === "great-pyrenees"
   );
 }
 

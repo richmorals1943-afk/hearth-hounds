@@ -35,13 +35,19 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Poodle_(5297559944).jpg
 featured: false
 ---
 
-A Poodle is one breed in three sizes. Toys are 10 inches and under. Miniatures are over 10 inches and up to 15, and the AKC breed page puts them at about 10 to 15 pounds. Standards are over 15 inches. The AKC standard does not set a top height or a weight. The AKC breed page gives Standards at about 40 to 50 pounds for females and 60 to 70 for males. The 24 inches on this card is the top of the international standard size, about 60 cm. It is not an AKC maximum. The dog in the photograph is a Standard in a pet clip, not the shaved show trim.
+A Poodle is one breed in three sizes. The AKC registers them as one breed and shows them in three varieties. [Toys](/breeds/toy-poodle/) are 10 inches and under. [Miniatures](/breeds/miniature-poodle/) are over 10 inches and up to 15, and the AKC breed page puts them at about 10 to 15 pounds. Standards are over 15 inches. The AKC standard does not set a top height or a weight. The AKC breed page gives Standards at about 40 to 50 pounds for females and 60 to 70 for males. The 24 inches on this card is the top of the international standard size, about 60 cm. It is not an AKC maximum. The dog in the photograph is a Standard in a pet clip, not the shaved show trim.
 
 They were water dogs. The curly coat and the brains are still the point.
 
+## Poodle sizes
+
+This page is the Standard. The [Toy Poodle](/breeds/toy-poodle/) and the [Miniature Poodle](/breeds/miniature-poodle/) are the other two varieties. Same coat, same kind of mind, different body. A Toy is easy to injure. A Miniature needs less yard than a Standard and the same groomer.
+
+A [Maltipoo](/breeds/maltipoo/), [Cavapoo](/breeds/cavapoo/), or [Cockapoo](/breeds/cockapoo/) in this guide usually comes from a Toy or a Miniature, not a Standard. They still list Poodle as the parent, because that is the breed, and they show up under Popular mixes on this page. A larger mix, such as a [Goldendoodle](/breeds/goldendoodle/), may use any of the three sizes. Ask which one.
+
 ## At home
 
-Standards are often good with children when the children are not allowed to treat a 50-pound dog like a stuffed toy. Toys and Miniatures are the same breed with a smaller body, so a dropped Toy is a real injury. They want to be with people and they notice everything, which can mean barking at the hallway. A bored Poodle is inventive. Leave one alone with no job and you may not like the job it picks.
+Standards are often good with children when the children are not allowed to treat a 50-pound dog like a stuffed toy. A [Toy](/breeds/toy-poodle/) and a [Miniature](/breeds/miniature-poodle/) are the same breed with a smaller body, so a dropped Toy is a real injury. They want to be with people and they notice everything, which can mean barking at the hallway. A bored Poodle is inventive. Leave one alone with no job and you may not like the job it picks.
 
 ## Exercise
 

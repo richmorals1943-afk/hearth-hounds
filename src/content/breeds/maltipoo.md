@@ -40,9 +40,9 @@ parents:
     slug: poodle
 ---
 
-A Maltipoo is a Maltese crossed with a Poodle, almost always a Toy and sometimes a Miniature. It is a mixed breed. The AKC does not recognize it. The useful description is a small, people-focused dog whose coat is either a daily brush or a regular trip to a groomer.
+A Maltipoo is a Maltese crossed with a Poodle, almost always a [Toy](/breeds/toy-poodle/) and sometimes a [Miniature](/breeds/miniature-poodle/). It is a mixed breed. The AKC does not recognize it. The useful description is a small, people-focused dog whose coat is either a daily brush or a regular trip to a groomer.
 
-There is no standard size. A Toy Poodle parent is the usual dog: often about 5 to 15 pounds and about 8 to 11 inches. A Miniature Poodle parent can push toward 20 pounds and about 14 inches. The 5 to 20 pounds and 8 to 14 inches on this card cover that spread. They are commonly reported ranges, not a club rule. This is not a standard doodle. A cross with a Standard Poodle would be a different, larger dog, and it is not what most people mean by the name.
+There is no standard size. A [Toy Poodle](/breeds/toy-poodle/) parent is the usual dog: often about 5 to 15 pounds and about 8 to 11 inches. A [Miniature Poodle](/breeds/miniature-poodle/) parent can push toward 20 pounds and about 14 inches. The 5 to 20 pounds and 8 to 14 inches on this card cover that spread. They are commonly reported ranges, not a club rule. This is not a standard doodle. A cross with a [Standard Poodle](/breeds/poodle/) would be a different, larger dog, and it is not what most people mean by the name.
 
 ## At home
 
