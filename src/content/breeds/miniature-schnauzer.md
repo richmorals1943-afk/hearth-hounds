@@ -32,6 +32,7 @@ imageAuthor: "SheltieBoy"
 imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:AKC_Miniature_Schnauzer_Dog_Show_2013.jpg"
+imagePosition: top
 featured: false
 ---
 

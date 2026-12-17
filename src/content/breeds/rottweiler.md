@@ -32,6 +32,7 @@ imageAuthor: "Julián Monge-Nájera"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Rotweiller_dog_male_1.jpg"
+imagePosition: top
 featured: false
 ---
 

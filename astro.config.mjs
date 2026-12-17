@@ -17,4 +17,11 @@ export default defineConfig({
   // Cloudflare Pages can host that folder with no Node server running.
   output: "static",
   integrations: [sitemap()],
+  image: {
+    // Named positions still go through Sharp. A percentage such as "50% 20%"
+    // is turned into a crop first. See src/image-service.ts.
+    service: {
+      entrypoint: "./src/image-service.ts",
+    },
+  },
 });

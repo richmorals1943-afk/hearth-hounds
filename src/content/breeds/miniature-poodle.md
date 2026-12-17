@@ -32,6 +32,7 @@ imageAuthor: "Belinda"
 imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Miniature_Poodle_stacked.jpg"
+imagePosition: top
 featured: false
 ---
 

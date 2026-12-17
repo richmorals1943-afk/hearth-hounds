@@ -32,6 +32,7 @@ imageAuthor: "Rob Hanson"
 imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Pomeranian_orange-sable_Coco.jpg"
+imagePosition: top
 featured: false
 ---
 

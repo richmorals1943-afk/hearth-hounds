@@ -676,8 +676,14 @@ select {
 .plate img {
   display: block;
   width: 100%;
+  height: auto;
   border-radius: 18px;
   background: #e9e1d1;
+  /* The breed page shows the whole file, so this does not crop it.
+     The same focus used on the cards is here if the box is ever shorter
+     than the photograph. */
+  object-fit: cover;
+  object-position: var(--photo-position, center);
 }
 
 .plate figcaption {

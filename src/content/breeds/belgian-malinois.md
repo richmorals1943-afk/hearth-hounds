@@ -26,11 +26,12 @@ healthNotes: >
   Males are 24 to 26 inches and about 60 to 80 pounds. Females are 22 to 24 inches and about 40 to 60 pounds. The standard sets the heights and describes the weights as fitting that range. The card spans both sexes.
   Hips, elbows, and eyes are worth asking about. The temperament is the larger question. A soft, untrained Malinois is not a project for a first dog. This is general background, not a diagnosis.
 image: "../../assets/breeds/belgian-malinois.jpg"
-imageAlt: "Close portrait of a fawn Belgian Malinois with a black mask, erect ears, and tongue out, outdoors."
-imageAuthor: "D. Williams"
+imageAlt: "A fawn Belgian Malinois with a black mask and erect ears, running through dry grass."
+imageAuthor: "diveofficer"
 imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
-imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Belgian_Malinois_01.jpg"
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_female_Belgian_Shepherd_Malinois.jpg"
+imagePosition: top
 featured: false
 ---
 

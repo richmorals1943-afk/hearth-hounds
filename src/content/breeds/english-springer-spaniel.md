@@ -32,6 +32,7 @@ imageAuthor: "Dpmwi"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:2_Year_Old_Black_and_White_Springer_Spaniel.jpg"
+imagePosition: top
 featured: false
 ---
 

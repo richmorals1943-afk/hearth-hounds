@@ -33,6 +33,7 @@ imageAuthor: "Matt Wunderle"
 imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_French_Bulldog.jpg"
+imagePosition: top
 featured: false
 ---
 
