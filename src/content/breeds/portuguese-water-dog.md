@@ -32,6 +32,7 @@ imageAuthor: "Pgordon04"
 imageLicense: "CC BY-SA 3.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:PepperPWD.JPG"
+imagePosition: top
 featured: false
 ---
 

@@ -32,6 +32,7 @@ imageAuthor: "Acabashi"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Shih_Tzu_at_Easton_Lodge_Gardens_open_day,_Little_Easton,_Essex,_England_02.jpg"
+imagePosition: top
 featured: false
 ---
 

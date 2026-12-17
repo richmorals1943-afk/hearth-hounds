@@ -33,6 +33,7 @@ imageAuthor: "Alf Melin"
 imageLicense: "CC BY-SA 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:2011-04-02_a_Shiba_Inu_in_Japan.jpg"
+imagePosition: top
 featured: false
 ---
 

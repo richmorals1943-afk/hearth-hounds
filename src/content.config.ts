@@ -11,7 +11,8 @@
 import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
-import { GROUPS, IMAGE_POSITIONS, KINDS, SHEDDING, SIZES } from "./lib/options";
+import { isImagePosition } from "./lib/image-position";
+import { GROUPS, KINDS, SHEDDING, SIZES } from "./lib/options";
 
 const breeds = defineCollection({
   loader: glob({
@@ -83,7 +84,15 @@ const breeds = defineCollection({
     // Where the wide crops look. center is the default, so older files
     // do not need this line. top keeps a dog's head when the photo is a
     // tall portrait and the card, Compare, quiz, and share image are wide.
-    imagePosition: z.enum(IMAGE_POSITIONS).default("center"),
+    // "50% 20%" is a CSS object-position when top would hide the face or
+    // the feet. The same value is used on the breed page photo.
+    imagePosition: z
+      .string()
+      .default("center")
+      .refine(isImagePosition, {
+        message:
+          'Use center, top, bottom, left, right, or a CSS position such as "50% 20%".',
+      }),
 
     // true keeps the breed in the home page HTML as a backup.
     // Search engines and browsers with JavaScript off see those cards.

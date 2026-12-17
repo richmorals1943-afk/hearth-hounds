@@ -33,6 +33,7 @@ imageAuthor: "Tjitjak70"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Cane_corso_fawn.jpg"
+imagePosition: top
 featured: false
 ---
 

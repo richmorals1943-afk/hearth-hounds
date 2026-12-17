@@ -33,6 +33,7 @@ imageAuthor: "Tiffany Stockstill"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Lol_A_Domesticated_Siberian_Husky_Louisiana.jpg"
+imagePosition: "50% 30%"
 featured: false
 ---
 

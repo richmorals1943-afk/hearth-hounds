@@ -51,9 +51,11 @@ export const GROUP_LABELS: Record<BreedGroup, string> = {
   mixed: "Mixed Breed",
 };
 
-// Where a wide crop keeps its focus. Cards, Compare, the quiz, and the
-// share image are shorter than a tall portrait. "center" is the middle of
-// the file. "top" keeps the head when the dog is standing or sitting upright.
+// Named focuses for a wide crop. Cards, Compare, the quiz, and the share
+// image are shorter than a tall portrait. "center" is the middle of the file.
+// "top" keeps the head when the dog is standing or sitting upright.
+// A breed file may also use a CSS position such as "50% 20%". That check
+// lives in src/lib/image-position.ts, because Sharp cannot take the percentage.
 export const IMAGE_POSITIONS = ["center", "top", "bottom", "left", "right"] as const;
 export type ImagePosition = (typeof IMAGE_POSITIONS)[number];
 

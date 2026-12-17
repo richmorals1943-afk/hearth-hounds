@@ -32,6 +32,7 @@ imageAuthor: "TudorTulok"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Cheerful_Bichon_Frise.jpg"
+imagePosition: "50% 20%"
 featured: false
 ---
 
