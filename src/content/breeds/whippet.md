@@ -31,6 +31,7 @@ imageAuthor: "Winky from Vancouver, Canada"
 imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Fireworks_Whippets.jpg"
+imagePosition: top
 featured: false
 ---
 

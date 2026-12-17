@@ -213,7 +213,7 @@ Each breed page and each card on the home page shows the photograph named in tha
 
    `imageAlt` is the alt text on the breed page and on the card. `imageAuthor` is the photographer named on the file page. `imageLicense` is the short name from that page. `imageLicenseUrl` is the license link, and `imageSourceUrl` is the Commons file page itself.
 
-   `imagePosition` is optional. Leave it out and the wide crops use the center of the photo. Those crops are the breed cards, Compare, the Breed Finder, and the share image. The breed page itself still shows the whole photograph. If a tall photo loses the dog's head in a wide crop, add `imagePosition: top`. The other allowed values are `center`, `bottom`, `left`, and `right`.
+   `imagePosition` is optional. Leave it out and the wide crops use the center of the photo. Those crops are the breed cards, Compare, the Breed Finder, and the share image. The breed page itself still shows the whole photograph, and it uses the same focus if that frame is ever shorter than the file. If a tall photo loses the dog's head in a wide crop, add `imagePosition: top`. The other named values are `center`, `bottom`, `left`, and `right`. When `top` hides the face or cuts the dog in half, use a CSS position instead, for example `imagePosition: "50% 20%"`. The first number is horizontal and the second is vertical. `0%` is the top or left edge. `50% 50%` is the center.
 
 The breed page prints a line in this shape: "Photo: Author, CC BY-SA 4.0, via Wikimedia Commons". The license name links to `imageLicenseUrl`. "Wikimedia Commons" links to `imageSourceUrl`. If the file is missing, or a URL is not a URL, `npm run build` stops and names the file.
 

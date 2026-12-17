@@ -31,6 +31,7 @@ imageAuthor: "F. D. Richards from Clinton, MI"
 imageLicense: "CC BY-SA 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Thor,_2021_(51256377380).jpg"
+imagePosition: top
 featured: false
 kind: mix
 parents:

@@ -31,6 +31,7 @@ imageAuthor: "Ali19288"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Bernedoodle.jpg"
+imagePosition: top
 featured: false
 kind: mix
 parents:
