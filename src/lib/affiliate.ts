@@ -1,7 +1,7 @@
-// Amazon Associates links for the breed-page gear lists.
+// Amazon Associates links for breed-page and guide-page gear lists.
 //
 // An empty tag keeps ordinary Amazon search links and hides the FTC
-// disclosure. With a tag set, every breed page appends `tag=` to the Amazon
+// disclosure. With a tag set, every gear list appends `tag=` to the Amazon
 // links and shows the disclosure that points at `/affiliate-disclosure/`.
 
 export const AMAZON_AFFILIATE_TAG = "dogbreedfac0d-20";

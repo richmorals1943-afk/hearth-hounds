@@ -861,6 +861,22 @@ select {
   margin-top: 2rem;
 }
 
+.prose-page .helpful-gear {
+  margin-top: 2.6rem;
+}
+
+.prose-page .helpful-gear h2 {
+  margin: 0 0 0.4rem;
+}
+
+.prose-page .helpful-gear p {
+  max-width: 62ch;
+}
+
+.prose-page .helpful-gear-list p {
+  max-width: none;
+}
+
 /* Shop placeholder -------------------------------------------------------- */
 
 .shop-placeholder {

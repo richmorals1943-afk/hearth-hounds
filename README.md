@@ -92,7 +92,7 @@ src/content/breeds/       One Markdown file per breed
 src/assets/breeds/        Breed photographs. Astro resizes these at build time.
 src/layouts/BaseLayout.astro
 src/components/           Header, footer, cards, filters, guide layout
-src/lib/                  Small helpers: labels, sorting, number formatting, page addresses, similar breeds, helpful gear, Amazon affiliate links, sitemap dates, the guide list, the daily featured pick
+src/lib/                  Small helpers: labels, sorting, number formatting, page addresses, similar breeds, helpful gear, guide gear picks, Amazon affiliate links, sitemap dates, the guide list, the daily featured pick
 src/pages/                The addresses on the site
   index.astro             Home page, /
   about.astro             /about/
@@ -180,9 +180,11 @@ parents:
 
 After the care notes, every breed page shows **Helpful gear**, then **Similar breeds**. Gear is three items chosen from the breed's size, coat, shedding, energy, and a few known traits such as a flat face or a long back. The catalog and the matching live in `src/lib/gear.ts`. Similar breeds are three cards chosen from size, group, energy, coat, kids, and temperament. The list skips the breed itself and anyone already linked as a parent or a Popular mix. You do not add those cards by hand. A new breed file is included the next time the site is built.
 
+Every Best Breeds For… page shows the same **Gear picks** callout after the breed advice, with three items chosen for that guide's reader. Those lists live in `src/lib/guide-gear.ts`. The markup is `src/components/GearPicks.astro`, so breed pages and guide pages stay visually identical. A new guide needs a matching entry there, or the build stops.
+
 ## Amazon affiliate tag
 
-Leave `AMAZON_AFFILIATE_TAG` in `src/lib/affiliate.ts` as an empty string until you have an Amazon Associates tracking ID. While it is empty, gear links are ordinary Amazon searches and the breed pages do not show an affiliate disclosure. Paste the tag into that one constant, then run `npm run build`. Every breed page then appends `&tag=` to the Amazon links and shows the FTC disclosure line that points at `/affiliate-disclosure/`.
+`AMAZON_AFFILIATE_TAG` in `src/lib/affiliate.ts` is the Amazon Associates tracking ID. While it is empty, gear links are ordinary Amazon searches and the breed pages and Best Breeds For… pages do not show an affiliate disclosure. With the tag set, every gear list appends `&tag=` to the Amazon links and shows the FTC disclosure line that points at `/affiliate-disclosure/`.
 
 Set `group` to `mixed`. The breed list shows a Mixed Breed badge, and the type filter can show only mixes or only purebreds. Say in the article that the dog is not AKC-recognized. Size and weight are ranges people commonly see, not a kennel-club standard. When the mix is sold as mini, medium, and standard, say which size the card numbers describe. Coat and temperament vary. The page explains F1, F1b, and multigen. Do not write that the dog is hypoallergenic or guaranteed not to shed. A curly coat can shed less. It is not a promise.
 
