@@ -1,7 +1,7 @@
 // Each page is a folder with an index.html file, so the address that
 // answers without a redirect ends in a slash: /breeds/beagle/index.html
 // is /breeds/beagle/. A link that omits the slash is a different URL.
-// The host then answers with a redirect. Files, hashes, and the home
+// The host then answers with a 301 redirect. Files, hashes, and the home
 // page are not folders, so they stay as they are.
 
 const ASSET_EXTENSION =
