@@ -1,11 +1,10 @@
 // Amazon Associates links for the breed-page gear lists.
 //
-// Leave AMAZON_AFFILIATE_TAG empty until the site owner has an Associates
-// tracking ID. An empty tag keeps ordinary Amazon search links and hides the
-// FTC disclosure. Paste the tag here, rebuild, and every breed page starts
-// sending the tag and showing the disclosure.
+// An empty tag keeps ordinary Amazon search links and hides the FTC
+// disclosure. With a tag set, every breed page appends `tag=` to the Amazon
+// links and shows the disclosure that points at `/affiliate-disclosure/`.
 
-export const AMAZON_AFFILIATE_TAG = "";
+export const AMAZON_AFFILIATE_TAG = "dogbreedfac0d-20";
 
 /** True when a tracking tag is set, so pages should disclose affiliate links. */
 export function amazonAffiliateEnabled(): boolean {
