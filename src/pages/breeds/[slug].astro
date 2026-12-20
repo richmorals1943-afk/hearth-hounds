@@ -16,6 +16,7 @@ import ScaleMeter from "../../components/ScaleMeter.astro";
 import { pageHref } from "../../lib/page-href";
 import { breedPageTitle } from "../../lib/titles";
 import { mixesOf, parentLinks, sortByName } from "../../lib/breeds";
+import { similarBreedsById } from "../../lib/related-breeds";
 import { formatRange, kidsLabel } from "../../lib/format";
 import {
   ENERGY_HINTS,
@@ -30,17 +31,20 @@ export async function getStaticPaths() {
     await getCollection("breeds", ({ id }) => !id.startsWith("_")),
   );
 
+  const similarById = similarBreedsById(breeds);
+
   return breeds.map((breed) => ({
     params: { slug: breed.id },
-    props: { breed },
+    props: { breed, similarBreeds: similarById.get(breed.id) ?? [] },
   }));
 }
 
 interface Props {
   breed: CollectionEntry<"breeds">;
+  similarBreeds: CollectionEntry<"breeds">[];
 }
 
-const { breed } = Astro.props;
+const { breed, similarBreeds = [] } = Astro.props;
 const { Content } = await render(breed);
 const data = breed.data;
 const allBreeds = sortByName(
@@ -219,6 +223,23 @@ const crumbs = [
           </p>
           <ul class="breed-grid">
             {relatedMixes.map((mix) => <BreedCard breed={mix} heading="h3" />)}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      similarBreeds.length > 0 && (
+        <section class="similar-breeds">
+          <h2>Similar breeds</h2>
+          <p>
+            These dogs are close in size, energy, coat, or the kind of home they
+            usually suit. Open a card to see the same facts on that breed's page.
+          </p>
+          <ul class="breed-grid">
+            {similarBreeds.map((entry) => (
+              <BreedCard breed={entry} heading="h3" />
+            ))}
           </ul>
         </section>
       )
