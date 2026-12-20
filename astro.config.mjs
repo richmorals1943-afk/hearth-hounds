@@ -2,6 +2,7 @@
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import { lastmodForSitemapUrl } from "./src/lib/sitemap-lastmod.mjs";
+import trailingSlashRedirects from "./src/integrations/trailing-slash-redirects.mjs";
 
 // Public site URL, with https:// and no trailing slash.
 // The sitemap and the canonical link on each page are built from this value.
@@ -28,6 +29,7 @@ export default defineConfig({
         return item;
       },
     }),
+    trailingSlashRedirects(),
   ],
   image: {
     // Named positions still go through Sharp. A percentage such as "50% 20%"

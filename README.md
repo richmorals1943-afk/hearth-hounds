@@ -84,7 +84,7 @@ A `<script>` tag, like the one at the bottom of `src/components/BreedBrowser.ast
 ## Project structure
 
 ```text
-astro.config.mjs          Site URL, static output, sitemap
+astro.config.mjs          Site URL, static output, sitemap, trailing-slash 301s
 package.json              Dependencies and the npm scripts
 src/content.config.ts     Breed schema (the required fields)
 src/content/breeds/       One Markdown file per breed
@@ -141,7 +141,7 @@ You do not add a new HTML page. You add a row, and the existing template builds 
    cp src/content/breeds/_template.md src/content/breeds/poodle.md
    ```
 
-2. The file name is the web address. `poodle.md` becomes `/breeds/poodle/`. Keep the trailing slash. The page is a folder, and the address without the slash redirects. Use lowercase letters and hyphens. Do not start the name with `_`. Files that start with `_` are skipped on purpose so the template itself is not published.
+2. The file name is the web address. `poodle.md` becomes `/breeds/poodle/`. Keep the trailing slash. The page is a folder, and the address without the slash permanently redirects (301) to the slash form. Use lowercase letters and hyphens. Do not start the name with `_`. Files that start with `_` are skipped on purpose so the template itself is not published.
 
 3. Open the new file and replace the fields between the first pair of `---` lines. The notes in `_template.md` say what each field expects. A few rules that save time:
 
@@ -221,7 +221,7 @@ The breed page prints a line in this shape: "Photo: Author, CC BY-SA 4.0, via Wi
 
 ## Publish on Cloudflare Workers
 
-`npm run build` writes ordinary HTML, CSS, and images into `dist/`. There is no Node server for visitors. `wrangler.jsonc` serves that folder as static assets on Cloudflare Workers, and unknown addresses use the site's 404 page.
+`npm run build` writes ordinary HTML, CSS, and images into `dist/`. There is no Node server for visitors. The same command also writes `dist/_redirects`, which tells Cloudflare to answer HTML addresses that omit the trailing slash with a 301 to the slash form. Query strings are kept. The home page, files such as `robots.txt`, and `/_astro/` assets are not redirected. `wrangler.jsonc` serves that folder as static assets on Cloudflare Workers, and unknown addresses use the site's 404 page.
 
 Pushes to `main` deploy the production site at [https://dogbreed-facts.com](https://dogbreed-facts.com). Pull requests get a Cloudflare Workers Builds check. The build needs Node.js 22.23.4 or newer. This repository pins that version in `.node-version` and in `package.json`.
 
