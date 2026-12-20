@@ -75,4 +75,24 @@ export const guides: GuideLink[] = [
     title: "Doodle breeds compared",
     text: "The doodle and poo mixes in this guide, side by side: size, coat, and the fact that none of them is an AKC breed or a guarantee against allergies.",
   },
+  {
+    href: pageHref("/guides/quietest-dog-breeds"),
+    title: "Quietest dog breeds",
+    text: "Quieter, lower-barking breeds in this guide, and the yodel, the health catch, or the independence that still comes with each one.",
+  },
+  {
+    href: pageHref("/guides/best-dogs-for-hot-weather"),
+    title: "Best dogs for hot weather",
+    text: "Heat-tolerant breeds in this guide, and the drive, the recall, or the size catch that still applies when the day is hot.",
+  },
+  {
+    href: pageHref("/guides/easiest-dog-breeds-to-train"),
+    title: "Easiest dog breeds to train",
+    text: "Highly trainable breeds in this guide, and the energy, the job, or the experience catch that still comes with a dog that learns quickly.",
+  },
+  {
+    href: pageHref("/guides/best-dogs-for-kids-and-toddlers"),
+    title: "Best dogs for kids and toddlers",
+    text: "Patient, sturdy breeds in this guide for homes with younger children, and the size, bounce, or handling catch that still applies around toddlers.",
+  },
 ];

@@ -381,6 +381,114 @@ const GUIDE_GEAR: Record<string, GuideGearSection> = {
       },
     ],
   },
+  "quietest-dog-breeds": {
+    heading: "Helpful gear for a quieter dog",
+    lede: "Three practical picks for a household that wants less noise: a quiet indoor job, a den, and a chew that does not bounce off a shared wall.",
+    items: [
+      {
+        id: "lick-mat",
+        title: "Quiet lick mat",
+        reason:
+          "A lick mat keeps a dog busy indoors without a bouncing toy, which matters when the neighbors share a wall and the dog is already the quieter kind.",
+        query: "dog lick mat",
+      },
+      {
+        id: "crate",
+        title: "Indoor crate or playpen",
+        reason:
+          "A crate or playpen gives a quieter dog a den, so rest happens in one place instead of pacing the hallway when someone is at the door.",
+        query: "dog crate playpen indoor",
+      },
+      {
+        id: "chew",
+        title: "Durable chew toy",
+        reason:
+          "A durable chew gives a bored dog a legal job, because even a low-barking breed will invent a voice if the day was empty.",
+        query: "durable dog chew toy",
+      },
+    ],
+  },
+  "best-dogs-for-hot-weather": {
+    heading: "Helpful gear for a hot day",
+    lede: "Three practical picks for warm weather: shade on the body, water you can carry, and a mat that helps a dog cool down after the walk.",
+    items: [
+      {
+        id: "cooling-vest",
+        title: "Dog cooling vest",
+        reason:
+          "A cooling vest helps on a warm walk, and it does not replace shade, water, or quitting before the dog volunteers to keep going.",
+        query: "dog cooling vest",
+      },
+      {
+        id: "water-bottle",
+        title: "Collapsible travel water bottle",
+        reason:
+          "A collapsible bottle and cup mean the dog can drink on the walk, which matters because heat stops an outing before enthusiasm does.",
+        query: "collapsible dog water bottle travel",
+      },
+      {
+        id: "cooling-mat",
+        title: "Cooling mat",
+        reason:
+          "A cooling mat gives a dog a cooler place to rest after the walk, including the short-coated breeds that still overheat if the day ran long.",
+        query: "dog cooling mat",
+      },
+    ],
+  },
+  "easiest-dog-breeds-to-train": {
+    heading: "Helpful gear for training",
+    lede: "Three practical picks for a dog that learns quickly: a marker, rewards you can reach, and a line that keeps practice safe.",
+    items: [
+      {
+        id: "clicker",
+        title: "Dog training clicker",
+        reason:
+          "A clicker marks the good moment, so a quick learner hears the same signal instead of waiting for a treat that arrives late.",
+        query: "dog training clicker",
+      },
+      {
+        id: "treat-pouch",
+        title: "Training treat pouch",
+        reason:
+          "A treat pouch keeps rewards on you, so a short lesson can happen when the dog offers the behavior instead of when someone finds the bag.",
+        query: "dog training treat pouch",
+      },
+      {
+        id: "long-line",
+        title: "Long training line",
+        reason:
+          "A long line lets a bright dog practice a recall in a safe arc without trusting an unfinished come when something interesting moves.",
+        query: "dog long training line",
+      },
+    ],
+  },
+  "best-dogs-for-kids-and-toddlers": {
+    heading: "Helpful gear for a house with toddlers",
+    lede: "Three practical picks for younger children: a retreat the dog can use, something legal to chew, and a bed that survives the wash.",
+    items: [
+      {
+        id: "gate",
+        title: "Pet gate",
+        reason:
+          "A pet gate gives a dog a room away from toddler traffic, which is kinder than hoping a two-year-old will remember to leave a sleeping dog alone.",
+        query: "dog pet gate",
+      },
+      {
+        id: "chew",
+        title: "Durable chew toy",
+        reason:
+          "A sturdy chew gives a family dog a legal job when the kids are busy, so the furniture and the toddler's toys are not the project.",
+        query: "durable dog chew toy",
+      },
+      {
+        id: "washable-bed",
+        title: "Machine-washable dog bed",
+        reason:
+          "A washable bed is easier to keep in a house with toddlers, where snacks, muddy paws, and nap time all land in the same spot.",
+        query: "machine washable dog bed",
+      },
+    ],
+  },
 };
 
 function slugFromGuideHref(href: string): string {
