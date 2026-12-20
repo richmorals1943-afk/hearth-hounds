@@ -599,3 +599,39 @@ export function helpfulGearFor(breed: Breed): GearPick[] {
 export function helpfulGearHeading(breedName: string): string {
   return `Helpful gear for the ${breedName}`;
 }
+
+/**
+ * Three gear picks for a comparison page. Shared needs come first, then
+ * each breed's remaining picks, so the list stays useful for both dogs.
+ */
+export function helpfulGearForPair(breedA: Breed, breedB: Breed): GearPick[] {
+  const picksA = helpfulGearFor(breedA);
+  const picksB = helpfulGearFor(breedB);
+  const byIdB = new Map(picksB.map((pick) => [pick.id, pick]));
+  const merged: GearPick[] = [];
+  const seen = new Set<string>();
+
+  const add = (pick: GearPick, reason = pick.reason) => {
+    if (seen.has(pick.id) || merged.length >= HELPFUL_GEAR_COUNT) return;
+    seen.add(pick.id);
+    merged.push({ ...pick, reason });
+  };
+
+  for (const pick of picksA) {
+    if (!byIdB.has(pick.id)) continue;
+    add(
+      pick,
+      `Useful for a ${breedA.data.name} or a ${breedB.data.name}. ${pick.reason}`,
+    );
+  }
+  for (const pick of picksA) add(pick);
+  for (const pick of picksB) add(pick);
+
+  if (merged.length < HELPFUL_GEAR_COUNT) {
+    throw new Error(
+      `${breedA.id} vs ${breedB.id} matched only ${merged.length} gear items.`,
+    );
+  }
+
+  return merged;
+}

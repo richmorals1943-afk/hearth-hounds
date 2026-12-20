@@ -86,6 +86,12 @@ export function sourcesForSitemapUrl(pageUrl) {
     return [`src/content/breeds/${breed[1]}.md`, "src/pages/breeds/[slug].astro"];
   }
 
+  if (pathname === "/compare/") return ["src/pages/compare.astro", "src/lib/comparisons.ts"];
+  const comparison = pathname.match(/^\/compare\/([^/]+)\/$/);
+  if (comparison) {
+    return ["src/lib/comparisons.ts", "src/pages/compare/[slug].astro"];
+  }
+
   if (pathname === "/guides/") return ["src/pages/guides/index.astro"];
   const guide = pathname.match(/^\/guides\/([^/]+)\/$/);
   if (guide) return [`src/pages/guides/${guide[1]}.astro`];

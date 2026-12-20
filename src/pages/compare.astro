@@ -5,6 +5,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Breadcrumb from "../components/Breadcrumb.astro";
 import { pageHref } from "../lib/page-href";
 import { sortByName } from "../lib/breeds";
+import { COMPARISONS, comparisonHref } from "../lib/comparisons";
 import { formatRange } from "../lib/format";
 import {
   ENERGY_HINTS,
@@ -50,20 +51,7 @@ const compareBreeds = await Promise.all(
 
 const compareJson = JSON.stringify(compareBreeds).replace(/</g, "\\u003c");
 
-const popular = [
-  { a: "goldendoodle", b: "labradoodle", label: "Goldendoodle vs. Labradoodle" },
-  { a: "golden-retriever", b: "labrador-retriever", label: "Golden Retriever vs. Labrador Retriever" },
-  { a: "french-bulldog", b: "pug", label: "French Bulldog vs. Pug" },
-  { a: "german-shepherd", b: "doberman-pinscher", label: "German Shepherd vs. Doberman Pinscher" },
-  { a: "poodle", b: "portuguese-water-dog", label: "Poodle vs. Portuguese Water Dog" },
-  { a: "toy-poodle", b: "miniature-poodle", label: "Toy Poodle vs. Miniature Poodle" },
-  { a: "border-collie", b: "australian-shepherd", label: "Border Collie vs. Australian Shepherd" },
-  { a: "bernese-mountain-dog", b: "great-dane", label: "Bernese Mountain Dog vs. Great Dane" },
-  { a: "greyhound", b: "italian-greyhound", label: "Greyhound vs. Italian Greyhound" },
-  { a: "greyhound", b: "whippet", label: "Greyhound vs. Whippet" },
-  { a: "cardigan-welsh-corgi", b: "pembroke-welsh-corgi", label: "Cardigan Welsh Corgi vs. Pembroke Welsh Corgi" },
-  { a: "bullmastiff", b: "mastiff", label: "Bullmastiff vs. Mastiff" },
-];
+const popular = COMPARISONS;
 
 const crumbs = [
   { name: "Home", href: "/" },
@@ -73,7 +61,7 @@ const crumbs = [
 
 <BaseLayout
   title="Compare breeds"
-  description="Compare any two Dogbreed Facts breeds side by side: size, coat, energy, grooming, and the health note."
+  description="Compare any two Dogbreed Facts breeds side by side, or open a dedicated page for a popular matchup such as Golden Retriever vs. Labrador Retriever."
   crumbs={crumbs}
 >
   <header class="page-intro">
@@ -103,18 +91,26 @@ const crumbs = [
 
     <div id="compare-results"></div>
 
-    <h2>Popular comparisons</h2>
-    <ul class="pill-row">
-      {
-        popular.map((item) => (
-          <li>
-            <a class="pill" href={pageHref(`/compare?a=${item.a}&b=${item.b}`)} data-a={item.a} data-b={item.b}>
-              {item.label}
-            </a>
-          </li>
-        ))
-      }
-    </ul>
+    <section class="popular-comparisons" aria-labelledby="popular-comparisons-heading">
+      <h2 id="popular-comparisons-heading">Popular comparisons</h2>
+      <p>
+        These fifteen pages put two breeds next to each other with the same
+        facts, a short verdict, and links back to the full write-ups. The tool
+        above can still compare any other pair in the guide.
+      </p>
+      <ul class="popular-compare-grid">
+        {
+          popular.map((item) => (
+            <li>
+              <a href={comparisonHref(item.slug)}>
+                <strong>{item.title}</strong>
+                <span>{item.cardBlurb}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
   </div>
 
   <noscript>

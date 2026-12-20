@@ -1,6 +1,6 @@
 # Dogbreed Facts
 
-Dogbreed Facts is a static website about dog breeds, built with [Astro](https://astro.build/) and published at [https://dogbreed-facts.com](https://dogbreed-facts.com). It has 100 breed pages (92 purebreds and 8 mixed breeds), 13 Best Breeds For… pages, a Breed Finder, and a Compare tool. Pushes to `main` deploy on Cloudflare Workers.
+Dogbreed Facts is a static website about dog breeds, built with [Astro](https://astro.build/) and published at [https://dogbreed-facts.com](https://dogbreed-facts.com). It has 100 breed pages (92 purebreds and 8 mixed breeds), 13 Best Breeds For… pages, a Breed Finder, a Compare tool, and 15 dedicated Breed vs. Breed pages. Pushes to `main` deploy on Cloudflare Workers.
 
 Best Breeds For… is the name visitors see. The addresses are still `/guides/` and `/guides/<slug>/`. Those URLs stay put so pages that are already indexed do not move.
 
@@ -98,6 +98,7 @@ src/pages/                The addresses on the site
   about.astro             /about/
   breed-finder.astro      /breed-finder/
   compare.astro           /compare/
+  compare/[slug].astro    /compare/golden-retriever-vs-labrador-retriever/ and the other dedicated matchups
   404.astro               Unknown addresses
   breeds/index.astro      /breeds/
   breeds/[slug].astro     /breeds/beagle/ and the other breed pages
@@ -184,11 +185,17 @@ Every Best Breeds For… page shows the same **Gear picks** callout after the br
 
 ## Amazon affiliate tag
 
-`AMAZON_AFFILIATE_TAG` in `src/lib/affiliate.ts` is the Amazon Associates tracking ID. While it is empty, gear links are ordinary Amazon searches and the breed pages and Best Breeds For… pages do not show an affiliate disclosure. With the tag set, every gear list appends `&tag=` to the Amazon links and shows the FTC disclosure line that points at `/affiliate-disclosure/`.
+`AMAZON_AFFILIATE_TAG` in `src/lib/affiliate.ts` is the Amazon Associates tracking ID. While it is empty, gear links are ordinary Amazon searches and the breed pages, Best Breeds For… pages, and Breed vs. Breed pages do not show an affiliate disclosure. With the tag set, every gear list appends `&tag=` to the Amazon links and shows the FTC disclosure line that points at `/affiliate-disclosure/`.
 
 Set `group` to `mixed`. The breed list shows a Mixed Breed badge, and the type filter can show only mixes or only purebreds. Say in the article that the dog is not AKC-recognized. Size and weight are ranges people commonly see, not a kennel-club standard. When the mix is sold as mini, medium, and standard, say which size the card numbers describe. Coat and temperament vary. The page explains F1, F1b, and multigen. Do not write that the dog is hypoallergenic or guaranteed not to shed. A curly coat can shed less. It is not a promise.
 
 The Breed Finder and Compare read the same collection, so a new mix shows up in both once the file builds.
+
+## Breed vs. Breed pages
+
+Fifteen dedicated comparison pages live at `/compare/<breed-a>-vs-<breed-b>/`. The list is `src/lib/comparisons.ts`. Each page reads the two breed files for size, coat, and the other card facts, then adds a short verdict and the plain-English sections. Gear picks use `src/components/GearPicks.astro`, the same callout as the breed and guide pages. Both slugs must already exist in `src/content/breeds`. The `/compare/` page links to all fifteen. A breed page that appears in a matchup links to those comparison pages.
+
+To add another matchup, add one object to `COMPARISONS` and write the verdict, the three sections, and the choose-if lists. Keep the slug in the form `breed-a-vs-breed-b`. The build stops if a breed slug is missing.
 
 ## Best Breeds For…
 
@@ -231,7 +238,7 @@ The breed page prints a line in this shape: "Photo: Author, CC BY-SA 4.0, via Wi
 
 Pushes to `main` deploy the production site at [https://dogbreed-facts.com](https://dogbreed-facts.com). Pull requests get a Cloudflare Workers Builds check. The build needs Node.js 22.23.4 or newer. This repository pins that version in `.node-version` and in `package.json`.
 
-`site` in `astro.config.mjs` is `https://dogbreed-facts.com`. Include `https://` and do not add a slash at the end. The sitemap and the canonical links use that address. After a deploy, `https://dogbreed-facts.com/sitemap-index.xml` lists the home page, the breed pages (purebred and mixed), the Breed Finder, Compare, and the Best Breeds For… pages. Those last pages are still under `/guides/` in the sitemap.
+`site` in `astro.config.mjs` is `https://dogbreed-facts.com`. Include `https://` and do not add a slash at the end. The sitemap and the canonical links use that address. After a deploy, `https://dogbreed-facts.com/sitemap-index.xml` lists the home page, the breed pages (purebred and mixed), the Breed Finder, Compare, the dedicated Breed vs. Breed pages under `/compare/`, and the Best Breeds For… pages. Those last pages are still under `/guides/` in the sitemap.
 
 There is no separate server to restart. If a page looks stale, wait for that deploy to finish and refresh.
 

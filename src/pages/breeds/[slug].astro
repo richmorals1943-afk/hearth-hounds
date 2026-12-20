@@ -18,6 +18,7 @@ import { pageHref } from "../../lib/page-href";
 import { breedPageTitle } from "../../lib/titles";
 import { mixesOf, parentLinks, sortByName } from "../../lib/breeds";
 import { similarBreedsById } from "../../lib/related-breeds";
+import { comparisonsForBreed, comparisonHref } from "../../lib/comparisons";
 import { formatRange, kidsLabel } from "../../lib/format";
 import {
   ENERGY_HINTS,
@@ -53,6 +54,7 @@ const allBreeds = sortByName(
 );
 const parents = parentLinks(breed, allBreeds);
 const relatedMixes = mixesOf(breed.id, allBreeds);
+const breedComparisons = comparisonsForBreed(breed.id);
 const isMix = data.kind === "mix";
 const poodleMix = data.parents.some((parent) => parent.slug === "poodle");
 const hero = await getImage({ src: data.image, width: 1200 });
@@ -215,6 +217,25 @@ const crumbs = [
     </div>
 
     <HelpfulGear breed={breed} />
+
+    {
+      breedComparisons.length > 0 && (
+        <section class="breed-comparisons">
+          <h2>Compare the {data.name}</h2>
+          <p>
+            These pages put the {data.name} next to another breed in this guide.
+            You can also <a href={pageHref("/compare")}>compare any two breeds</a>.
+          </p>
+          <ul class="pill-row">
+            {breedComparisons.map((item) => (
+              <li>
+                <a class="pill" href={comparisonHref(item.slug)}>{item.title}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
 
     {
       relatedMixes.length > 0 && (
