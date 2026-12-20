@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
+import trailingSlashRedirects from "./src/integrations/trailing-slash-redirects.mjs";
 
 // Public site URL, with https:// and no trailing slash.
 // The sitemap and the canonical link on each page are built from this value.
@@ -16,7 +17,7 @@ export default defineConfig({
   // "static" means `npm run build` writes plain HTML files into dist/.
   // Cloudflare Pages can host that folder with no Node server running.
   output: "static",
-  integrations: [sitemap()],
+  integrations: [sitemap(), trailingSlashRedirects()],
   image: {
     // Named positions still go through Sharp. A percentage such as "50% 20%"
     // is turned into a crop first. See src/image-service.ts.
