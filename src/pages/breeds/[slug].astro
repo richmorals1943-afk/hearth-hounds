@@ -214,6 +214,8 @@ const crumbs = [
       <Content />
     </div>
 
+    <HelpfulGear breed={breed} />
+
     {
       relatedMixes.length > 0 && (
         <section class="related-mixes">
@@ -228,8 +230,6 @@ const crumbs = [
         </section>
       )
     }
-
-    <HelpfulGear breed={breed} />
 
     {
       similarBreeds.length > 0 && (

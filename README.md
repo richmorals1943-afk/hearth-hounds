@@ -178,7 +178,7 @@ parents:
 
 `slug` is the file name of a breed that already has a page. The mix page links to that page, and the parent page lists the mix under Popular mixes. If a parent does not have a page here yet, keep `name` and leave `slug` out. The name still shows. It is not a link, so the site never points at a missing page.
 
-Every breed page also ends with **Helpful gear** and **Similar breeds**. Gear is three items chosen from the breed's size, coat, shedding, energy, and a few known traits such as a flat face or a long back. The catalog and the matching live in `src/lib/gear.ts`. Similar breeds are three cards chosen from size, group, energy, coat, kids, and temperament. The list skips the breed itself and anyone already linked as a parent or a Popular mix. You do not add those cards by hand. A new breed file is included the next time the site is built.
+After the care notes, every breed page shows **Helpful gear**, then **Similar breeds**. Gear is three items chosen from the breed's size, coat, shedding, energy, and a few known traits such as a flat face or a long back. The catalog and the matching live in `src/lib/gear.ts`. Similar breeds are three cards chosen from size, group, energy, coat, kids, and temperament. The list skips the breed itself and anyone already linked as a parent or a Popular mix. You do not add those cards by hand. A new breed file is included the next time the site is built.
 
 ## Amazon affiliate tag
 
