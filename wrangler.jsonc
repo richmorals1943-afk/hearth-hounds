@@ -4,6 +4,10 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
+    // html_handling stays at the default auto-trailing-slash so folder
+    // pages still resolve. That default answers a missing slash with 307.
+    // npm run build writes dist/_redirects, which Cloudflare applies first
+    // and which issues a 301 to the trailing-slash URL instead.
   },
   "previews": {}
 }
