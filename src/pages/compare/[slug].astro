@@ -1,0 +1,306 @@
+---
+// One static page per dedicated breed matchup.
+// The list lives in src/lib/comparisons.ts. Card facts come from the
+// breed collection, so this page cannot invent a weight or a lifespan.
+
+import { getImage, Image } from "astro:assets";
+import { getCollection } from "astro:content";
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import GearPicks from "../../components/GearPicks.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { sortByName } from "../../lib/breeds";
+import {
+  apartmentFitLabel,
+  assertComparisonCatalog,
+  COMPARISONS,
+  comparisonHref,
+  relatedComparisons,
+  trainabilityLabel,
+} from "../../lib/comparisons";
+import { formatRange, kidsLabel } from "../../lib/format";
+import { helpfulGearForPair } from "../../lib/gear";
+import {
+  ENERGY_HINTS,
+  GROOMING_HINTS,
+  GROUP_LABELS,
+  SHEDDING_LABELS,
+  SIZE_LABELS,
+} from "../../lib/options";
+import { pageHref } from "../../lib/page-href";
+
+export async function getStaticPaths() {
+  const breeds = sortByName(
+    await getCollection("breeds", ({ id }) => !id.startsWith("_")),
+  );
+  const byId = new Map(breeds.map((breed) => [breed.id, breed]));
+  assertComparisonCatalog(new Set(byId.keys()));
+
+  return COMPARISONS.map((comparison) => {
+    const breedA = byId.get(comparison.a);
+    const breedB = byId.get(comparison.b);
+    if (!breedA || !breedB) {
+      throw new Error(`${comparison.slug} is missing a breed file.`);
+    }
+    return {
+      params: { slug: comparison.slug },
+      props: { comparison, breedA, breedB },
+    };
+  });
+}
+
+const { comparison, breedA, breedB } = Astro.props;
+const related = relatedComparisons(comparison);
+const gear = helpfulGearForPair(breedA, breedB);
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Compare", href: "/compare/" },
+  { name: comparison.title, href: comparisonHref(comparison.slug) },
+];
+
+const rows = [
+  {
+    label: "Group",
+    a: GROUP_LABELS[breedA.data.group],
+    b: GROUP_LABELS[breedB.data.group],
+  },
+  {
+    label: "Size",
+    a: SIZE_LABELS[breedA.data.size],
+    b: SIZE_LABELS[breedB.data.size],
+  },
+  {
+    label: "Weight",
+    a: formatRange(breedA.data.weightLbs.min, breedA.data.weightLbs.max, "lb"),
+    b: formatRange(breedB.data.weightLbs.min, breedB.data.weightLbs.max, "lb"),
+  },
+  {
+    label: "Height",
+    a: formatRange(breedA.data.heightInches.min, breedA.data.heightInches.max, "in"),
+    b: formatRange(breedB.data.heightInches.min, breedB.data.heightInches.max, "in"),
+  },
+  {
+    label: "Lifespan",
+    a: formatRange(breedA.data.lifespanYears.min, breedA.data.lifespanYears.max, "years"),
+    b: formatRange(breedB.data.lifespanYears.min, breedB.data.lifespanYears.max, "years"),
+  },
+  {
+    label: "Energy",
+    a: `${breedA.data.energyLevel} / 5. ${ENERGY_HINTS[breedA.data.energyLevel]}`,
+    b: `${breedB.data.energyLevel} / 5. ${ENERGY_HINTS[breedB.data.energyLevel]}`,
+  },
+  {
+    label: "Shedding",
+    a: SHEDDING_LABELS[breedA.data.shedding],
+    b: SHEDDING_LABELS[breedB.data.shedding],
+  },
+  {
+    label: "Grooming",
+    a: `${breedA.data.groomingNeeds} / 5. ${GROOMING_HINTS[breedA.data.groomingNeeds]}`,
+    b: `${breedB.data.groomingNeeds} / 5. ${GROOMING_HINTS[breedB.data.groomingNeeds]}`,
+  },
+  {
+    label: "Trainability",
+    a: trainabilityLabel(breedA.id),
+    b: trainabilityLabel(breedB.id),
+  },
+  {
+    label: "Family",
+    a: kidsLabel(breedA.data.goodWithKids),
+    b: kidsLabel(breedB.data.goodWithKids),
+  },
+  {
+    label: "Apartment",
+    a: apartmentFitLabel(breedA.data.size, breedA.data.energyLevel),
+    b: apartmentFitLabel(breedB.data.size, breedB.data.energyLevel),
+  },
+  {
+    label: "Recognition",
+    a: breedA.data.kind === "mix" ? "Mixed breed, not AKC-recognized" : "Purebred",
+    b: breedB.data.kind === "mix" ? "Mixed breed, not AKC-recognized" : "Purebred",
+  },
+];
+
+const shareImage =
+  breedA.data.imagePosition === "center"
+    ? await getImage({ src: breedA.data.image, width: 1200 })
+    : await getImage({
+        src: breedA.data.image,
+        width: 1200,
+        height: 630,
+        fit: "cover",
+        position: breedA.data.imagePosition,
+      });
+---
+
+<BaseLayout
+  title={comparison.title}
+  description={comparison.description}
+  crumbs={crumbs}
+  article
+  image={shareImage.src}
+  imageAlt={breedA.data.imageAlt}
+  imageWidth={Number(shareImage.attributes.width)}
+  imageHeight={Number(shareImage.attributes.height)}
+>
+  <article class="compare-page">
+    <Breadcrumb items={crumbs} />
+
+    <header class="compare-hero-copy">
+      <p class="eyebrow">Breed vs. breed</p>
+      <h1>{comparison.title}</h1>
+      <p class="compare-verdict-label">Quick verdict</p>
+      <p class="lede">{comparison.verdict}</p>
+    </header>
+
+    <div class="compare-hero-photos">
+      {
+        [breedA, breedB].map((breed) => (
+          <figure class="compare-hero-photo">
+            <a href={pageHref(`/breeds/${breed.id}`)}>
+              <span class="card-photo" style={`--photo-position: ${breed.data.imagePosition}`}>
+                <Image
+                  src={breed.data.image}
+                  alt={breed.data.imageAlt}
+                  width={800}
+                  densities={[1, 2]}
+                />
+                {breed.data.kind === "mix" && <span class="mix-badge">Mixed Breed</span>}
+              </span>
+            </a>
+            <figcaption>
+              <a href={pageHref(`/breeds/${breed.id}`)}>{breed.data.name}</a>
+              <span>
+                Photo: {breed.data.imageAuthor}, {breed.data.imageLicense}
+              </span>
+            </figcaption>
+          </figure>
+        ))
+      }
+    </div>
+
+    <p class="compare-tool-line">
+      Prefer the live tool?{" "}
+      <a href={pageHref(`/compare/?a=${breedA.id}&b=${breedB.id}`)}>
+        Open {breedA.data.name} and {breedB.data.name} in Compare
+      </a>.
+    </p>
+
+    <section class="compare-table-wrap" aria-labelledby="compare-table-heading">
+      <h2 id="compare-table-heading">Side by side</h2>
+      <p>
+        The numbers and scores come from the same breed files as the rest of
+        this guide. Apartment fit uses the same size and energy rule as the
+        Breed Finder. Trainability is a short reading of each breed page, not a
+        kennel-club score.
+      </p>
+      <div class="compare-table-scroll">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th scope="col">Fact</th>
+              <th scope="col">
+                <a href={pageHref(`/breeds/${breedA.id}`)}>{breedA.data.name}</a>
+              </th>
+              <th scope="col">
+                <a href={pageHref(`/breeds/${breedB.id}`)}>{breedB.data.name}</a>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              rows.map((row) => (
+                <tr>
+                  <th scope="row">{row.label}</th>
+                  <td data-breed={breedA.data.name}>{row.a}</td>
+                  <td data-breed={breedB.data.name}>{row.b}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="compare-copy">
+      <h2>Temperament and lifestyle</h2>
+      {comparison.temperament.map((paragraph) => <p>{paragraph}</p>)}
+    </section>
+
+    <section class="compare-copy">
+      <h2>Grooming and shedding</h2>
+      {comparison.grooming.map((paragraph) => <p>{paragraph}</p>)}
+    </section>
+
+    <section class="compare-copy">
+      <h2>Exercise and training</h2>
+      {comparison.exercise.map((paragraph) => <p>{paragraph}</p>)}
+    </section>
+
+    <section class="compare-health">
+      <h2>Health notes</h2>
+      <div class="compare-health-grid">
+        <div class="health">
+          <h3>{breedA.data.name}</h3>
+          <p>{breedA.data.healthNotes}</p>
+        </div>
+        <div class="health">
+          <h3>{breedB.data.name}</h3>
+          <p>{breedB.data.healthNotes}</p>
+        </div>
+      </div>
+      <p class="compare-health-note">
+        These notes are background, not a diagnosis. Real dogs miss the averages.
+      </p>
+    </section>
+
+    <section class="compare-choose" aria-labelledby="compare-choose-heading">
+      <h2 id="compare-choose-heading">Which one fits</h2>
+      <div class="compare-choose-grid">
+        <div>
+          <h3>Choose {breedA.data.name} if…</h3>
+          <ul>
+            {comparison.chooseA.map((item) => <li>{item}</li>)}
+          </ul>
+          <p>
+            <a class="text-link" href={pageHref(`/breeds/${breedA.id}`)}>
+              Read the {breedA.data.name} page
+            </a>
+          </p>
+        </div>
+        <div>
+          <h3>Choose {breedB.data.name} if…</h3>
+          <ul>
+            {comparison.chooseB.map((item) => <li>{item}</li>)}
+          </ul>
+          <p>
+            <a class="text-link" href={pageHref(`/breeds/${breedB.id}`)}>
+              Read the {breedB.data.name} page
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <GearPicks
+      heading={`Helpful gear for a ${breedA.data.name} or a ${breedB.data.name}`}
+      lede="Three practical picks matched to these two breeds' size, coat, and energy."
+      picks={gear}
+    />
+
+    <section class="related-comparisons">
+      <h2>Related comparisons</h2>
+      <ul class="pill-row">
+        {
+          related.map((item) => (
+            <li>
+              <a class="pill" href={comparisonHref(item.slug)}>{item.title}</a>
+            </li>
+          ))
+        }
+        <li>
+          <a class="pill" href={pageHref("/compare/")}>Compare any two breeds</a>
+        </li>
+      </ul>
+    </section>
+  </article>
+</BaseLayout>
