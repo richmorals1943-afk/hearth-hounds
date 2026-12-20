@@ -1,6 +1,6 @@
 # Dogbreed Facts
 
-Dogbreed Facts is a static website about dog breeds, built with [Astro](https://astro.build/) and published at [https://dogbreed-facts.com](https://dogbreed-facts.com). It has 100 breed pages (92 purebreds and 8 mixed breeds), 13 Best Breeds For… pages, a Breed Finder, a Compare tool, and 15 dedicated Breed vs. Breed pages. Pushes to `main` deploy on Cloudflare Workers.
+Dogbreed Facts is a static website about dog breeds, built with [Astro](https://astro.build/) and published at [https://dogbreed-facts.com](https://dogbreed-facts.com). It has 100 breed pages (92 purebreds and 8 mixed breeds), 17 Best Breeds For… pages, a Breed Finder, a Compare tool, and 15 dedicated Breed vs. Breed pages. Pushes to `main` deploy on Cloudflare Workers.
 
 Best Breeds For… is the name visitors see. The addresses are still `/guides/` and `/guides/<slug>/`. Those URLs stay put so pages that are already indexed do not move.
 
