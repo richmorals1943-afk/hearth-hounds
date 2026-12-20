@@ -656,8 +656,48 @@ select {
 }
 
 .related-mixes,
-.similar-breeds {
+.similar-breeds,
+.helpful-gear {
   margin-top: 2.2rem;
+}
+
+.helpful-gear h2 {
+  margin-bottom: 0.35rem;
+}
+
+.helpful-gear-lede,
+.helpful-gear-disclosure {
+  color: var(--ink-soft);
+  max-width: 62ch;
+}
+
+.helpful-gear-disclosure {
+  font-size: 0.95rem;
+}
+
+.helpful-gear-list {
+  list-style: none;
+  display: grid;
+  gap: 0.8rem;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+
+.helpful-gear-list li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.95rem 1rem 1rem;
+}
+
+.helpful-gear-list h3 {
+  font-size: 1.15rem;
+  margin: 0 0 0.35rem;
+}
+
+.helpful-gear-list p {
+  margin: 0 0 0.65rem;
+  color: var(--ink-soft);
 }
 
 .related-mixes h2,
@@ -983,7 +1023,8 @@ select {
   .breed-grid,
   .note-grid,
   .meter-row,
-  .compare-grid {
+  .compare-grid,
+  .helpful-gear-list {
     grid-template-columns: 1fr 1fr;
   }
 
@@ -1004,7 +1045,8 @@ select {
   }
 
   .breed-grid,
-  .note-grid {
+  .note-grid,
+  .helpful-gear-list {
     grid-template-columns: 1fr 1fr 1fr;
   }
 

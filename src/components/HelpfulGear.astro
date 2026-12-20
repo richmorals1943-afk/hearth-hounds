@@ -1,0 +1,53 @@
+---
+// Compact gear list for one breed page. Matching lives in src/lib/gear.ts.
+// Affiliate tracking and the FTC line turn on together when
+// AMAZON_AFFILIATE_TAG in src/lib/affiliate.ts is no longer empty.
+
+import type { CollectionEntry } from "astro:content";
+import { amazonAffiliateEnabled } from "../lib/affiliate";
+import { helpfulGearFor, helpfulGearHeading } from "../lib/gear";
+import { pageHref } from "../lib/page-href";
+
+interface Props {
+  breed: CollectionEntry<"breeds">;
+}
+
+const { breed } = Astro.props;
+const picks = helpfulGearFor(breed);
+const heading = helpfulGearHeading(breed.data.name);
+const showDisclosure = amazonAffiliateEnabled();
+---
+
+<section class="helpful-gear" aria-labelledby="helpful-gear-heading">
+  <h2 id="helpful-gear-heading">{heading}</h2>
+  <p class="helpful-gear-lede">
+    Three practical picks matched to this breed's size, coat, and energy.
+  </p>
+  {
+    showDisclosure && (
+      <p class="helpful-gear-disclosure">
+        As an Amazon Associate, Dogbreed Facts earns from qualifying purchases.
+        See the{" "}
+        <a href={pageHref("/affiliate-disclosure")}>affiliate disclosure</a>.
+      </p>
+    )
+  }
+  <ul class="helpful-gear-list">
+    {
+      picks.map((item) => (
+        <li>
+          <h3>{item.title}</h3>
+          <p>{item.reason}</p>
+          <a
+            class="text-link"
+            href={item.href}
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+          >
+            Check on Amazon
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</section>

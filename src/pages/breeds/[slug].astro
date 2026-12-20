@@ -10,6 +10,7 @@ import { getImage } from "astro:assets";
 import { getCollection, render } from "astro:content";
 import Breadcrumb from "../../components/Breadcrumb.astro";
 import BreedCard from "../../components/BreedCard.astro";
+import HelpfulGear from "../../components/HelpfulGear.astro";
 import type { CollectionEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ScaleMeter from "../../components/ScaleMeter.astro";
@@ -227,6 +228,8 @@ const crumbs = [
         </section>
       )
     }
+
+    <HelpfulGear breed={breed} />
 
     {
       similarBreeds.length > 0 && (
