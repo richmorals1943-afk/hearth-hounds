@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Bernedoodle.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/bernedoodle-2.jpg"
+    alt: "Close-up of a cream Bernedoodle sitting indoors, tongue out."
+    author: "Didlidou86"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Motchi.jpg"
+    position: "50% 28%"
+  - image: "../../assets/breeds/bernedoodle-3.jpg"
+    alt: "A gray, black, and white Bernedoodle lying in a dog bed, tongue out."
+    author: "Jsinghmpls"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bernedoodle_Adolescent.jpg"
+    position: "50% 15%"
+  - image: "../../assets/breeds/bernedoodle-4.jpg"
+    alt: "A black and white Bernedoodle puppy sitting in a basket."
+    author: "Bernedoodles"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Hurricane_Creek_Mini_Bernedoodle_Puppy.jpg"
+    position: center
 featured: false
 kind: mix
 parents:

@@ -32,6 +32,28 @@ imageAuthor: "Hans Kemperman"
 imageLicense: "CC0"
 imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:German-shepherd-4040871920.jpg"
+gallery:
+  - image: "../../assets/breeds/german-shepherd-2.jpg"
+    alt: "A black and tan German Shepherd lying on green grass."
+    author: "Jakub Hałun"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:20110425_German_Shepherd_Dog_8473.jpg"
+    position: center
+  - image: "../../assets/breeds/german-shepherd-3.jpg"
+    alt: "Close-up of a long-coated German Shepherd's face, ears up and tongue out."
+    author: "Joseph Gage"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A6309199_(51302434598).jpg"
+    position: top
+  - image: "../../assets/breeds/german-shepherd-4.jpg"
+    alt: "A German Shepherd sitting on grass beside a Marine handler."
+    author: "Lance Cpl. Cory D. Polom"
+    license: "Public domain"
+    licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Marines"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Dog_saved_by_Marines_after_snake_bite_111215-M-EY704-004.jpg"
+    position: "55% 62%"
 featured: false
 ---
 

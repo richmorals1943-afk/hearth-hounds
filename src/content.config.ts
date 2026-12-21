@@ -94,6 +94,29 @@ const breeds = defineCollection({
           'Use center, top, bottom, left, right, or a CSS position such as "50% 20%".',
       }),
 
+    // Extra photographs under the hero on the breed page. Leave this out
+    // and the page shows only the main photo. Each item uses the same
+    // credit rules and the same object-position values as the hero.
+    gallery: z
+      .array(
+        z.object({
+          image: image(),
+          alt: z.string(),
+          author: z.string(),
+          license: z.string(),
+          licenseUrl: z.string().url(),
+          sourceUrl: z.string().url(),
+          position: z
+            .string()
+            .default("center")
+            .refine(isImagePosition, {
+              message:
+                'Use center, top, bottom, left, right, or a CSS position such as "50% 20%".',
+            }),
+        }),
+      )
+      .default([]),
+
     // true keeps the breed in the home page HTML as a backup.
     // Search engines and browsers with JavaScript off see those cards.
     // The daily three are chosen in the browser from every breed, so

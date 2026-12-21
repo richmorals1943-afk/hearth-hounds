@@ -232,6 +232,8 @@ Each breed page and each card on the home page shows the photograph named in tha
 
 The breed page prints a line in this shape: "Photo: Author, CC BY-SA 4.0, via Wikimedia Commons". The license name links to `imageLicenseUrl`. "Wikimedia Commons" links to `imageSourceUrl`. If the file is missing, or a URL is not a URL, `npm run build` stops and names the file.
 
+A breed can also list extra photographs in `gallery`. Leave the field out and the page shows only the main photo. Each item has `image`, `alt`, `author`, `license`, `licenseUrl`, and `sourceUrl`, plus an optional `position`. The file, the license, and `position` follow the same rules as the hero. Save extras as `src/assets/breeds/<slug>-2.jpg`, `<slug>-3.jpg`, and so on. The breed page shows the main photo first, then a row of thumbnails that swap the photo and the credit. The share image stays the main photo.
+
 ## Publish on Cloudflare Workers
 
 `npm run build` writes ordinary HTML, CSS, and images into `dist/`. There is no Node server for visitors. The same command also writes `dist/_redirects`, which tells Cloudflare to answer HTML addresses that omit the trailing slash with a 301 to the slash form. Query strings are kept. The home page, files such as `robots.txt`, and `/_astro/` assets are not redirected. `wrangler.jsonc` serves that folder as static assets on Cloudflare Workers, and unknown addresses use the site's 404 page.

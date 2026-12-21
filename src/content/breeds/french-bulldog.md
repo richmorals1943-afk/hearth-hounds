@@ -33,6 +33,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_French_Bulldog.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/french-bulldog-2.jpg"
+    alt: "A fawn French Bulldog standing in profile on a sandy beach."
+    author: "Cotebasque.es"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Amy2.jpg"
+    position: center
+  - image: "../../assets/breeds/french-bulldog-3.jpg"
+    alt: "A black and white French Bulldog standing on grass, facing the camera."
+    author: "JacWehrlin"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bouledogue_Fran%C3%A7ais_Bouli.JPG"
+    position: center
+  - image: "../../assets/breeds/french-bulldog-4.jpg"
+    alt: "A black French Bulldog lying on a tile floor with its tongue out."
+    author: "Enricoreda99"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bouledogue_francese_kenzo.jpg"
+    position: "42% 50%"
 featured: false
 ---
 

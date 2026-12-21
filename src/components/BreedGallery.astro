@@ -1,0 +1,228 @@
+---
+// Hero photo on a breed page.
+//
+// With no gallery items, the markup matches the original single photo:
+// one image, then the credit line. With gallery items, the same photo
+// stays first and a row of thumbnails swaps the image, the framing, and
+// the credit. The share image is still the primary photo, built by the page.
+
+import { getImage } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+interface GalleryItem {
+  image: ImageMetadata;
+  alt: string;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  sourceUrl: string;
+  position?: string;
+}
+
+interface Props {
+  name: string;
+  image: ImageMetadata;
+  alt: string;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  sourceUrl: string;
+  position: string;
+  gallery?: GalleryItem[];
+}
+
+const {
+  name,
+  image,
+  alt,
+  author,
+  license,
+  licenseUrl,
+  sourceUrl,
+  position,
+  gallery = [],
+} = Astro.props;
+
+const hero = await getImage({ src: image, width: 1200 });
+
+// Thumbnails are only built when there is something to switch to.
+// A breed with an empty gallery keeps the original single-image markup.
+const hasGallery = gallery.length > 0;
+const frames = hasGallery
+  ? await Promise.all(
+      [{ image, alt, author, license, licenseUrl, sourceUrl, position }, ...gallery].map(
+        async (item, index) => {
+          const full = index === 0 ? hero : await getImage({ src: item.image, width: 1200 });
+          const thumb = await getImage({ src: item.image, width: 240 });
+          return {
+            alt: item.alt,
+            author: item.author,
+            license: item.license,
+            licenseUrl: item.licenseUrl,
+            sourceUrl: item.sourceUrl,
+            position: item.position || "center",
+            src: full.src,
+            srcset: full.srcSet.attribute,
+            width: Number(full.attributes.width),
+            height: Number(full.attributes.height),
+            thumbSrc: thumb.src,
+            thumbSrcset: thumb.srcSet.attribute,
+            thumbWidth: Number(thumb.attributes.width),
+            thumbHeight: Number(thumb.attributes.height),
+          };
+        },
+      ),
+    )
+  : [];
+const active = frames[0];
+---
+
+{
+  hasGallery ? (
+    <figure class="plate has-gallery" style={`--photo-position: ${active.position}`} data-breed-gallery>
+      <img
+        src={active.src}
+        alt={active.alt}
+        width={active.width}
+        height={active.height}
+        srcset={active.srcset}
+        decoding="async"
+        data-breed-photo
+      />
+      <div class="gallery-strip" role="group" aria-label={`Photos of the ${name}`}>
+        {frames.map((frame, index) => (
+          <button
+            type="button"
+            class="gallery-thumb"
+            style={`--thumb-position: ${frame.position}`}
+            aria-pressed={index === 0 ? "true" : "false"}
+            aria-current={index === 0 ? "true" : undefined}
+            aria-label={`Show photo ${index + 1} of ${frames.length}: ${frame.alt}`}
+            data-src={frame.src}
+            data-srcset={frame.srcset}
+            data-width={frame.width}
+            data-height={frame.height}
+            data-alt={frame.alt}
+            data-author={frame.author}
+            data-license={frame.license}
+            data-license-url={frame.licenseUrl}
+            data-source-url={frame.sourceUrl}
+            data-position={frame.position}
+          >
+            <img
+              src={frame.thumbSrc}
+              alt=""
+              width={frame.thumbWidth}
+              height={frame.thumbHeight}
+              srcset={frame.thumbSrcset}
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+        ))}
+      </div>
+      <figcaption>
+        Photo: <span data-gallery-author>{active.author}</span>,{" "}
+        <a data-gallery-license href={active.licenseUrl}>{active.license}</a>, via{" "}
+        <a data-gallery-source href={active.sourceUrl}>Wikimedia Commons</a>.
+      </figcaption>
+    </figure>
+  ) : (
+    <figure class="plate" style={`--photo-position: ${position}`}>
+      <img
+        src={hero.src}
+        alt={alt}
+        width={hero.attributes.width}
+        height={hero.attributes.height}
+        srcset={hero.srcSet.attribute}
+        decoding="async"
+      />
+      <figcaption>
+        Photo: {author},{" "}
+        <a href={licenseUrl}>{license}</a>, via{" "}
+        <a href={sourceUrl}>Wikimedia Commons</a>.
+      </figcaption>
+    </figure>
+  )
+}
+
+<script>
+  function ready(plate) {
+    if (!(plate instanceof HTMLElement) || plate.dataset.galleryReady === "true") return;
+    plate.dataset.galleryReady = "true";
+
+    const photo = plate.querySelector("[data-breed-photo]");
+    const strip = plate.querySelector(".gallery-strip");
+    const author = plate.querySelector("[data-gallery-author]");
+    const license = plate.querySelector("[data-gallery-license]");
+    const source = plate.querySelector("[data-gallery-source]");
+    if (!(photo instanceof HTMLImageElement) || !(strip instanceof HTMLElement)) return;
+    if (!(author instanceof HTMLElement) || !(license instanceof HTMLAnchorElement)) return;
+    if (!(source instanceof HTMLAnchorElement)) return;
+
+    const buttons = [...strip.querySelectorAll("button")];
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    for (const button of buttons) {
+      const preload = new Image();
+      if (button.dataset.srcset) preload.srcset = button.dataset.srcset;
+      preload.src = button.dataset.src || "";
+    }
+    let token = 0;
+
+    function apply(button) {
+      photo.src = button.dataset.src || "";
+      photo.srcset = button.dataset.srcset || "";
+      photo.width = Number(button.dataset.width) || photo.width;
+      photo.height = Number(button.dataset.height) || photo.height;
+      photo.alt = button.dataset.alt || "";
+      plate.style.setProperty("--photo-position", button.dataset.position || "center");
+      author.textContent = button.dataset.author || "";
+      license.textContent = button.dataset.license || "";
+      license.href = button.dataset.licenseUrl || license.href;
+      source.href = button.dataset.sourceUrl || source.href;
+      for (const item of buttons) {
+        const on = item === button;
+        item.setAttribute("aria-pressed", on ? "true" : "false");
+        if (on) item.setAttribute("aria-current", "true");
+        else item.removeAttribute("aria-current");
+      }
+    }
+
+    function show(button) {
+      if (!(button instanceof HTMLButtonElement)) return;
+      if (button.getAttribute("aria-pressed") === "true") return;
+      const current = ++token;
+      if (reduce) {
+        apply(button);
+        return;
+      }
+      photo.classList.add("is-fading");
+      window.setTimeout(() => {
+        if (current !== token) return;
+        apply(button);
+        photo.classList.remove("is-fading");
+      }, 140);
+    }
+
+    for (const button of buttons) {
+      button.addEventListener("click", () => show(button));
+    }
+
+    strip.addEventListener("keydown", (event) => {
+      if (!(event.target instanceof HTMLButtonElement)) return;
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      event.preventDefault();
+      const index = buttons.indexOf(event.target);
+      if (index < 0) return;
+      const next =
+        event.key === "ArrowRight"
+          ? buttons[(index + 1) % buttons.length]
+          : buttons[(index - 1 + buttons.length) % buttons.length];
+      show(next);
+      next.focus();
+    });
+  }
+
+  document.querySelectorAll("[data-breed-gallery]").forEach(ready);
+</script>
