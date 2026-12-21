@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Flat_Coated_Retriever.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/flat-coated-retriever-2.jpg"
+    alt: "Close-up of a black Flat-Coated Retriever in profile, tongue out, against a blurred tan background."
+    author: "Strojmir"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:FCR_-_head.jpg"
+    position: "center"
+  - image: "../../assets/breeds/flat-coated-retriever-3.jpg"
+    alt: "A black Flat-Coated Retriever standing in tall grass, holding a retrieving dummy in its mouth."
+    author: "Gunnandreassen"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Flat_Coated_Retriever_retrieving.jpg"
+    position: "top"
+  - image: "../../assets/breeds/flat-coated-retriever-4.jpg"
+    alt: "A black Flat-Coated Retriever standing on a sandy shore beside calm water, a ball at its feet."
+    author: "Mennoj"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Flat-coated_Retriever_at_the_water.jpg"
+    position: "center"
 featured: false
 ---
 

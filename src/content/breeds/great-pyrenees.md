@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Great_Pyrenees_2.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/great-pyrenees-2.jpg"
+    alt: "A white Great Pyrenees standing in profile on a woodland path, mouth open."
+    author: "HeartSpoon"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Great_Pyrenees_Mountain_Dog.jpg"
+    position: "center"
+  - image: "../../assets/breeds/great-pyrenees-3.jpg"
+    alt: "A white Great Pyrenees sitting on a dirt overlook above a city and the ocean."
+    author: "Flickr user striatic"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Great_Pyrenees_sitting.jpg"
+    position: "center"
+  - image: "../../assets/breeds/great-pyrenees-4.jpg"
+    alt: "Close-up of a white Great Pyrenees lying outdoors, looking at the camera."
+    author: "Carly & Art"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Great_Pyrenees_portrait.jpg"
+    position: "50% 25%"
 featured: false
 ---
 

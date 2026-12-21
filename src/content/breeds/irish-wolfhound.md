@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Irish_Wolfhound_brindle_1.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/irish-wolfhound-2.jpg"
+    alt: "A grey Irish Wolfhound standing on grass, tongue out."
+    author: "Dux"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Irish_Wolfhound_3.jpg"
+    position: "center"
+  - image: "../../assets/breeds/irish-wolfhound-3.jpg"
+    alt: "Close-up of a grey Irish Wolfhound looking to the side, wearing a collar with tags."
+    author: "Airwolfhound"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Drew_-_Irish_Wolfhound_(20540782194).jpg"
+    position: "center"
+  - image: "../../assets/breeds/irish-wolfhound-4.jpg"
+    alt: "Close-up of a wheaten Irish Wolfhound lying down, head resting on its paws."
+    author: "Lilly M"
+    license: "CC BY 2.5"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.5"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Irish_Wolfhound_06.JPG"
+    position: "50% 35%"
 featured: false
 ---
 

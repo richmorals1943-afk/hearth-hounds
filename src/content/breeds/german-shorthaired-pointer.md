@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:German_Shorthaired_Pointer-DSC03797.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/german-shorthaired-pointer-2.jpg"
+    alt: "A liver and white German Shorthaired Pointer running toward the camera in a bikejoring harness, a bicycle behind."
+    author: "Harold Meerveld"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bikejoring_GSP.jpg"
+    position: "center"
+  - image: "../../assets/breeds/german-shorthaired-pointer-3.jpg"
+    alt: "A black roan German Shorthaired Pointer sitting indoors, wearing a red bow tie and a collar."
+    author: "Sk catz"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Black_roan_gsp.jpg"
+    position: "top"
+  - image: "../../assets/breeds/german-shorthaired-pointer-4.jpg"
+    alt: "A solid liver German Shorthaired Pointer standing on a rocky beach, wearing a black harness."
+    author: "Bea&Sparky"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:German_shorthaired_pointer.jpg"
+    position: "50% 35%"
 featured: false
 ---
 
