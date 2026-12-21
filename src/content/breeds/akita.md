@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:American_Akita_grey_3.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/akita-2.jpg"
+    alt: "A gray and white American Akita standing in tall grass, head lowered."
+    author: "Jrcrpntr"
+    license: "Public domain"
+    licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-self"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Male_American_Akita,_Moses.jpg"
+    position: "center"
+  - image: "../../assets/breeds/akita-3.jpg"
+    alt: "A brindle and white American Akita lying in a shallow rocky stream."
+    author: "Alden Chadwick"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:American_Akita.jpg"
+    position: "center"
+  - image: "../../assets/breeds/akita-4.jpg"
+    alt: "A red and white American Akita standing in profile in the snow, tail curled."
+    author: "Cozmo"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Riki,_American_Akita,_3_Years.jpg"
+    position: "center"
 featured: false
 ---
 

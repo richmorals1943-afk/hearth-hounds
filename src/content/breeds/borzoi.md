@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:BISS_CH_Abidjans_Q_Mercedes_Benz_(7284222074).jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/borzoi-2.jpg"
+    alt: "A brindle Borzoi standing in profile on grass."
+    author: "Sergey Khantsis"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Brindle_Borzoi.jpg"
+    position: "center"
+  - image: "../../assets/breeds/borzoi-3.jpg"
+    alt: "Close-up of a black and white Borzoi's head in profile, mouth open."
+    author: "Jaye Whitmire"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Borzoi_portrait_Flickr2.jpg"
+    position: "center"
+  - image: "../../assets/breeds/borzoi-4.jpg"
+    alt: "A white Borzoi standing in tall grass, backlit by a low sun."
+    author: "Billyboum"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:LEVRIER_BARZOI_IMG_3842.jpg"
+    position: "center"
 featured: false
 ---
 

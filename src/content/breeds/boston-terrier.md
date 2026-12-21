@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Boston_Terrier_Dog_002.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/boston-terrier-2.jpg"
+    alt: "A black and white Boston Terrier standing on grass, facing the camera."
+    author: "SachaROBERT"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Boston_terrierfemelle.jpg"
+    position: "center"
+  - image: "../../assets/breeds/boston-terrier-3.jpg"
+    alt: "Close-up profile of a black and white Boston Terrier's head."
+    author: "Sendai Blog"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_Boston_terrier.jpg"
+    position: "center"
+  - image: "../../assets/breeds/boston-terrier-4.jpg"
+    alt: "A brindle and white Boston Terrier standing in profile on pavement."
+    author: "Andreas Schlaugat"
+    license: "CC BY 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Boston-terrier-carlos-de.JPG"
+    position: "center"
 featured: false
 ---
 
