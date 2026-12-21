@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_female_Belgian_Shepherd_Malinois.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/belgian-malinois-2.jpg"
+    alt: "Close-up portrait of a Belgian Malinois with a black mask and tongue out."
+    author: "SheltieBoy"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Belgian_Malinois.jpg"
+    position: "50% 20%"
+  - image: "../../assets/breeds/belgian-malinois-3.jpg"
+    alt: "A Belgian Malinois leaping at a handler in a bite suit during training."
+    author: "Urack1"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Attaque_face_baton.JPG"
+    position: center
+  - image: "../../assets/breeds/belgian-malinois-4.jpg"
+    alt: "A Belgian Malinois in a police harness lying in the snow, looking up."
+    author: "U.S. Department of Defense"
+    license: "Public domain"
+    licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:131125-F-BH151-166_(11172202374).jpg"
+    position: "40% 42%"
 featured: false
 ---
 

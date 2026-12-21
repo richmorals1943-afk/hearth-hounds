@@ -10,6 +10,7 @@ import { getImage } from "astro:assets";
 import { getCollection, render } from "astro:content";
 import Breadcrumb from "../../components/Breadcrumb.astro";
 import BreedCard from "../../components/BreedCard.astro";
+import BreedGallery from "../../components/BreedGallery.astro";
 import HelpfulGear from "../../components/HelpfulGear.astro";
 import type { CollectionEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
@@ -115,21 +116,17 @@ const crumbs = [
     </header>
 
     <div class="detail-top">
-      <figure class="plate" style={`--photo-position: ${data.imagePosition}`}>
-        <img
-          src={hero.src}
-          alt={data.imageAlt}
-          width={hero.attributes.width}
-          height={hero.attributes.height}
-          srcset={hero.srcSet.attribute}
-          decoding="async"
-        />
-        <figcaption>
-          Photo: {data.imageAuthor},{" "}
-          <a href={data.imageLicenseUrl}>{data.imageLicense}</a>, via{" "}
-          <a href={data.imageSourceUrl}>Wikimedia Commons</a>.
-        </figcaption>
-      </figure>
+      <BreedGallery
+        name={data.name}
+        image={data.image}
+        alt={data.imageAlt}
+        author={data.imageAuthor}
+        license={data.imageLicense}
+        licenseUrl={data.imageLicenseUrl}
+        sourceUrl={data.imageSourceUrl}
+        position={data.imagePosition}
+        gallery={data.gallery}
+      />
 
       <dl class="facts">
         <div>

@@ -32,6 +32,28 @@ imageAuthor: "IDS.photos from Tiverton, UK"
 imageLicense: "CC BY-SA 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg"
+gallery:
+  - image: "../../assets/breeds/labrador-retriever-2.jpg"
+    alt: "A black Labrador Retriever lying on a brick patio."
+    author: "losch"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:0312_Black_Labrador_IMG_5357.jpg"
+    position: center
+  - image: "../../assets/breeds/labrador-retriever-3.jpg"
+    alt: "Close-up of a chocolate Labrador Retriever's head in profile."
+    author: "Friedrich Haag"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Heimtier_002_2015_04_16.jpg"
+    position: "38% 48%"
+  - image: "../../assets/breeds/labrador-retriever-4.jpg"
+    alt: "A yellow Labrador Retriever puppy lying on a patio and chewing cardboard."
+    author: "Public class"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Lab_puppy.jpg"
+    position: "55% 42%"
 featured: false
 ---
 

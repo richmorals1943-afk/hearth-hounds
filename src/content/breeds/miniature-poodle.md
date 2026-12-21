@@ -33,6 +33,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Miniature_Poodle_stacked.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/miniature-poodle-2.jpg"
+    alt: "An apricot Miniature Poodle in a show clip lying on a table."
+    author: "Boxerista96"
+    license: "CC BY 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Miniature_poodle.jpg"
+    position: "40% 42%"
+  - image: "../../assets/breeds/miniature-poodle-3.jpg"
+    alt: "An apricot Miniature Poodle sitting on a pale wood floor, looking up."
+    author: "UszkarFoto92"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Miniature_Poodle_(Hungary).jpg"
+    position: "50% 20%"
+  - image: "../../assets/breeds/miniature-poodle-4.jpg"
+    alt: "A silver Miniature Poodle standing on a rock outdoors, holding a ball."
+    author: "Dorian Wallender"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:BELLA_POSING_(47436566131).jpg"
+    position: center
 featured: false
 ---
 
