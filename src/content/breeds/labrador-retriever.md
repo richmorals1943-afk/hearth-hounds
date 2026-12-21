@@ -1,5 +1,4 @@
 ---
-# Worked example. Notes on every field live in _template.md.
 name: "Labrador Retriever"
 summary: "A sturdy, people-focused retriever that wants a job for its energy and will leave hair on every dark sweater."
 group: "sporting"
@@ -24,9 +23,9 @@ groomingNeeds: 2
 goodWithKids: true
 shedding: "heavy"
 healthNotes: >
-  Hips, elbows, and eyes are the usual topics to ask a breeder or rescue about.
-  Some sporting lines also carry exercise-induced collapse.
+  Hips, elbows, and eyes are the usual topics to ask a breeder or rescue about. Some sporting lines also carry exercise-induced collapse.
   Extra weight and hot-weather overdoing it cause more everyday trouble than rare diseases do.
+  This is general background, not a diagnosis.
 image: "../../assets/breeds/labrador-retriever.jpg"
 imageAlt: "A yellow Labrador Retriever standing in profile on a grassy hillside."
 imageAuthor: "IDS.photos from Tiverton, UK"
@@ -36,18 +35,18 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2
 featured: false
 ---
 
-A Labrador is built like a friendly athlete: a broad head, a thick tail that can clear a coffee table, and a short coat that still manages to shed. The useful part is the personality. This is a dog that wants a person, a task, and then another task.
+A Labrador is built like a friendly athlete: a broad head, a thick tail that can clear a coffee table, and a short coat that still manages to shed. This is a dog that wants a person, a task, and then another task.
 
 ## At home
 
-Most Labs are cheerful and a little rude in a lovable way. They lean on your legs, carry a shoe they are proud of, and assume every visitor came to see them. They usually do well with children because the default mood is play, not suspicion. That softness still needs manners. A seventy-pound greeting is still seventy pounds.
+Most Labs are cheerful and a little rude in a lovable way. They lean on your legs and assume every visitor came to see them. They usually do well with children because the default mood is play. That softness still needs manners. A seventy-pound greeting is still seventy pounds.
 
-They are famously motivated by food, which makes training easier and weight gain easier too. Measure meals. A lean Labrador moves better and lives more comfortably than a chubby one.
+They are famously motivated by food, which makes training easier and weight gain easier too. Measure meals. A lean Labrador moves better than a chubby one.
 
 ## Exercise
 
-Plan on real activity most days, not a single lap around the block. Retrieving, swimming, sniffing games, and short obedience sessions all fit. They will agree to keep going on a summer hike long after they should stop, so you have to be the one who calls it.
+Plan on real activity most days, not a single lap around the block. Retrieving, swimming, sniffing games, and short obedience sessions all fit. They will keep going on a summer hike long after they should stop, so you have to call it.
 
 ## Coat
 
-The coat is short, dense, and a bit oily, which is why water beads on a Lab that has just come out of a lake. A weekly brush is enough for most of the year. Brush daily when the undercoat lets go in spring and fall. Expect heavy shedding. Those are not low-allergy weeks.
+The coat is short, dense, and a bit oily, which is why water beads after a swim. A weekly brush is enough for most of the year. Brush daily when the undercoat lets go in spring and fall. Expect heavy shedding.
