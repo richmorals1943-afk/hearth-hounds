@@ -31,6 +31,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:American_staffordshire_terrier_2021_02.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/american-staffordshire-terrier-2.jpg"
+    alt: "A fawn American Staffordshire Terrier standing on grass, holding a stick."
+    author: "Oldwald4tler"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:American_Staffordshire_Terrier_(Sammy).JPG"
+    position: "center"
+  - image: "../../assets/breeds/american-staffordshire-terrier-3.jpg"
+    alt: "Close-up of a black and white American Staffordshire Terrier's face."
+    author: "State Farm"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:01_American_Staffordshire_terrier.jpg"
+    position: "center"
+  - image: "../../assets/breeds/american-staffordshire-terrier-4.jpg"
+    alt: "A brindle and white American Staffordshire Terrier standing in profile at a dog show."
+    author: "Canarian"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:AmStaff-brindlewhite3.jpg"
+    position: "center"
 featured: false
 ---
 

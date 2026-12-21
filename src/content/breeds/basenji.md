@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:2008-05-01_a_Basenji_03.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/basenji-2.jpg"
+    alt: "A red and white Basenji standing on a lead at an outdoor show, tail curled."
+    author: "Anne Jea."
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Basenji_Mutabaruga%27s_Besser_Jetzt_Als_Nie.jpg"
+    position: "center"
+  - image: "../../assets/breeds/basenji-3.jpg"
+    alt: "Close-up of a brindle Basenji's face and erect ears."
+    author: "PxHere"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_basenji.jpg"
+    position: "50% 30%"
+  - image: "../../assets/breeds/basenji-4.jpg"
+    alt: "A red and white Basenji standing in profile on a red show floor."
+    author: "Pleple2000"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Basenji_doros%C5%82y_pies.jpg"
+    position: "50% 22%"
 featured: false
 ---
 

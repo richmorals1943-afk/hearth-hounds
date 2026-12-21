@@ -31,6 +31,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:004_American_Pit_Bull_Terrier.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/american-pit-bull-terrier-2.jpg"
+    alt: "A tan American Pit Bull Terrier with a white chest looking at the camera outdoors."
+    author: "TheEditorSF"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:American_Pitbull_Terrier_-_Colby_Line.jpg"
+    position: "50% 25%"
+  - image: "../../assets/breeds/american-pit-bull-terrier-3.jpg"
+    alt: "A brindle American Pit Bull Terrier lying on a carpet indoors."
+    author: "SyalAntilles"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:American_Pit_Bull_Terrier.jpg"
+    position: "center"
+  - image: "../../assets/breeds/american-pit-bull-terrier-4.jpg"
+    alt: "A red American Pit Bull Terrier with a white chest lying on grass."
+    author: "Kpo!:D"
+    license: "Public domain"
+    licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-self"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:American_Pitbull_001.jpg"
+    position: "center"
 featured: false
 ---
 
