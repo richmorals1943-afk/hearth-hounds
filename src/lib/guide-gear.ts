@@ -92,7 +92,7 @@ const GUIDE_GEAR: Record<string, GuideGearSection> = {
         id: "slicker",
         title: "Curved slicker brush",
         reason:
-          "A curved slicker lifts the hair a low-shedding coat keeps, before it mats against the skin and the tidy floor becomes a grooming bill.",
+          "A curved slicker lifts the hair a low-shedding coat keeps, before it mats against the skin.",
         query: "curved slicker brush for dogs",
       },
       {
@@ -119,7 +119,7 @@ const GUIDE_GEAR: Record<string, GuideGearSection> = {
         id: "slicker",
         title: "Curved slicker brush",
         reason:
-          "A curved slicker lifts loose hair and dander from a coat that holds onto them, which is the grooming that actually cuts what lands in the room.",
+          "A curved slicker lifts loose hair and dander from a coat that holds onto them, which cuts what lands in the room.",
         query: "curved slicker brush for dogs",
       },
       {
@@ -403,7 +403,7 @@ const GUIDE_GEAR: Record<string, GuideGearSection> = {
         id: "chew",
         title: "Durable chew toy",
         reason:
-          "A durable chew gives a bored dog a legal job, because even a low-barking breed will invent a voice if the day was empty.",
+          "A durable chew gives a bored dog a legal job, because even a quieter breed will invent a voice if the day was empty.",
         query: "durable dog chew toy",
       },
     ],
