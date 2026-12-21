@@ -33,6 +33,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Chowchow1008.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/chow-chow-2.jpg"
+    alt: "Close-up of a black Chow Chow outdoors, with a thick mane around the face and tongue slightly out."
+    author: "Goran Vlacic from Vancouver"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_Chow_Chow_called_Ling_Chao_(40742896423).jpg"
+    position: "center"
+  - image: "../../assets/breeds/chow-chow-3.jpg"
+    alt: "A red Chow Chow walking in profile on grass at a dog show, tail curled over the back."
+    author: "Wojciech Pędzich"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Chow_chow_2021.jpg"
+    position: "center"
+  - image: "../../assets/breeds/chow-chow-4.jpg"
+    alt: "A red Chow Chow standing on a brick path, facing the camera, tongue out."
+    author: "Prayitno"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:01_Chow_Chow.jpg"
+    position: "top"
 featured: false
 ---
 
