@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 3.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Cairn_Terrier_-_002.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/cairn-terrier-2.jpg"
+    alt: "A dark brindle Cairn Terrier sitting in a grassy field, ears up and tongue out."
+    author: "Kaylsexton"
+    license: "CC BY 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Cairn_Terrier_2024.jpg"
+    position: "top"
+  - image: "../../assets/breeds/cairn-terrier-3.jpg"
+    alt: "A brindle Cairn Terrier in a yellow harness standing on pavement, looking up."
+    author: "Maria Bright"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_picture_of_my_dog_who_is_a_cairn_terrier.jpg"
+    position: "top"
+  - image: "../../assets/breeds/cairn-terrier-4.jpg"
+    alt: "A Cairn Terrier swimming, with its head and ears above the water."
+    author: "Amanxseattle"
+    license: "Public domain"
+    licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-self"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Cairn505.jpg"
+    position: "center"
 featured: false
 ---
 

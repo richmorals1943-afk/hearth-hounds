@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:AKC_American_Cocker_Spaniel_Dog_Show_2013.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/cocker-spaniel-2.jpg"
+    alt: "A brown and white American Cocker Spaniel lying on a red blanket beside heart-shaped pillows."
+    author: "Found Animals Foundation from Los Angeles, United States"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Valentine%27s_Day_Cocker_Spaniel_(8449492098).jpg"
+    position: "center"
+  - image: "../../assets/breeds/cocker-spaniel-3.jpg"
+    alt: "A cream American Cocker Spaniel sitting on a grooming table at an outdoor dog show."
+    author: "Matt Batchelor"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:An_American_Cocker_Spaniel.jpg"
+    position: "center"
+  - image: "../../assets/breeds/cocker-spaniel-4.jpg"
+    alt: "Close-up of a chocolate American Cocker Spaniel with long ears at a dog show."
+    author: "Arturo Pardavila III from Hoboken, NJ, USA"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:ASCOB_cocker_spaniel_at_Westminster_Dog_Show_(24713038219).jpg"
+    position: "top"
 featured: false
 ---
 

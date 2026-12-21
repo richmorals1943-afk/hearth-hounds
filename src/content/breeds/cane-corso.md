@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Cane_corso_fawn.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/cane-corso-2.jpg"
+    alt: "A black Cane Corso with a white chest walking in profile on grass at a dog show."
+    author: "Wojciech Pędzich"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Cane_corso_2021_02.jpg"
+    position: "center"
+  - image: "../../assets/breeds/cane-corso-3.jpg"
+    alt: "Close portrait of a dark brindle Cane Corso with a white chest, looking to the side."
+    author: "Topmoretta"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:TamiraIM.jpg"
+    position: "50% 25%"
+  - image: "../../assets/breeds/cane-corso-4.jpg"
+    alt: "A gray Cane Corso running across a sandy beach beside the water."
+    author: "Mikuschkin"
+    license: "CC BY 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Canecorso_grey.jpg"
+    position: "center"
 featured: false
 ---
 
