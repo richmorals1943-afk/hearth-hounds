@@ -23,7 +23,6 @@ groomingNeeds: 3
 goodWithKids: false
 shedding: "heavy"
 healthNotes: >
-  The standard sets height at 10.5 to 12.5 inches. Ideal weights are 30 to 38 pounds for dogs and 25 to 34 for bitches. The card spans those figures.
   Back and hip problems show up in a long-bodied, short-legged dog. Progressive retinal atrophy is also a question for this breed.
   This is general background, not a diagnosis.
 image: "../../assets/breeds/cardigan-welsh-corgi.jpg"
@@ -36,20 +35,16 @@ imagePosition: top
 featured: false
 ---
 
-A Cardigan Welsh Corgi is a herding dog that happens to be short. The ears are large and erect, the body is long, and the tail is a fox-like brush carried low. Height is 10.5 to 12.5 inches. Ideal weights are 30 to 38 pounds for dogs and 25 to 34 for bitches. The card uses 25 to 38 pounds so both windows fit. The useful description is a sturdy little cattle dog with a big bark and a habit of steering the household.
-
-They are not a Pembroke. Pembrokes are the other Welsh corgi, usually with a docked or naturally short tail and a slightly lighter build. This page is the Cardigan. The dog in the photograph is brindle and white, standing on a grooming table.
+A Cardigan Welsh Corgi is a herding dog that happens to be short. The ears are large and erect, the body is long, and the tail is a fox-like brush carried low. Height is 10.5 to 12.5 inches. Males are ideally 30 to 38 pounds. Females are 25 to 34. This is not a Pembroke, the other Welsh corgi, which usually has a docked or naturally short tail.
 
 ## At home
 
-They are affectionate and often funny, and they bark. A Cardigan left to manage the household will try to herd the children, the cat, and the vacuum. That nip at the heel is the old job, not a random mean streak, and it is a bad fit for a house of toddlers who run. Older kids who move calmly do better. They want to be in the middle of the family. A bored Cardigan is a loud one.
-
-They can be reserved with strangers. That watchfulness is part of the breed. Early, ordinary socialization matters.
+They are affectionate and they bark. A Cardigan left to manage the household will try to herd the children, the cat, and the vacuum. That nip at the heel is a poor fit for toddlers who run. Older kids who move calmly do better. They can be reserved with strangers.
 
 ## Exercise
 
-They need a real walk and something to think about most days, not a single lap and a couch. The short legs do not mean low energy. They do mean you should limit jumping off furniture. Stairs all day and extra weight are unkind to the back.
+They need a real walk and something to think about most days. Short legs do not mean low energy. Limit jumping off furniture. Extra weight is unkind to the long back.
 
 ## Coat
 
-The double coat sheds, and a couple of times a year it sheds in handfuls that surprise people who thought a small dog meant a small mess. Brush several times a week, and daily when the undercoat lets go. Do not shave it. Colors include red, sable, brindle, black and white, and blue merle. The coat is the dog's weatherproofing.
+The double coat sheds, sometimes in handfuls. Brush several times a week, and daily when the undercoat lets go. Do not shave it.

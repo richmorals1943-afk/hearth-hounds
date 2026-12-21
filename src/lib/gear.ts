@@ -253,12 +253,12 @@ const CATALOG: CatalogItem[] = [
     query: (p) => `${bandQuery(p.band)} harness`,
     reason: (p) =>
       p.brachy
-        ? `A harness keeps leash pressure off a ${p.name}'s airway, which a collar can crowd.`
+        ? `A harness keeps leash pressure off ${withArticle(p.name)}'s airway, which a collar can crowd.`
         : p.longBack
-          ? `A well-fitted harness spreads the load on a ${p.name} without pressing on the neck or the long back.`
+          ? `A well-fitted harness spreads the load on ${withArticle(p.name)} without pressing on the neck or the long back.`
           : p.band === "giant" || p.band === "large"
             ? `A sturdy ${bandQuery(p.band)} harness gives you a safer hold on a strong ${p.name} than a collar alone.`
-            : `A ${bandQuery(p.band)} harness fits a ${p.name} more kindly than a collar on a small neck.`,
+            : `A ${bandQuery(p.band)} harness fits ${withArticle(p.name)} more kindly than a collar on a small neck.`,
     score: (p) => {
       let score = 42;
       if (p.brachy) score += 38;
@@ -276,8 +276,8 @@ const CATALOG: CatalogItem[] = [
     query: () => "dog slicker brush",
     reason: (p) =>
       p.shedding === "low"
-        ? `A slicker brush lifts the coat a ${p.name} keeps instead of shedding, before it mats against the skin.`
-        : `A slicker brush gets through a ${p.name}'s coat and helps lift loose hair during a heavier shed.`,
+        ? `A slicker brush lifts the coat ${withArticle(p.name)} keeps instead of shedding, before it mats against the skin.`
+        : `A slicker brush gets through ${withArticle(p.name)}'s coat and helps lift loose hair during a heavier shed.`,
     score: (p) => {
       if (p.grooming <= 2 && !p.mats) return 0;
       if (p.grooming >= 5) return 86;
@@ -292,7 +292,7 @@ const CATALOG: CatalogItem[] = [
     title: () => "Steel detangling comb",
     query: () => "dog detangling comb",
     reason: (p) =>
-      `A steel comb finds the knots a brush can skip, especially behind the ears and in the longer hair of a ${p.name}.`,
+      `A steel comb finds the knots a brush can skip, especially behind the ears and in the longer hair of ${withArticle(p.name)}.`,
     score: (p) => {
       if (p.grooming <= 2 && !p.mats) return 0;
       if (p.grooming >= 5) return 87;
@@ -307,7 +307,7 @@ const CATALOG: CatalogItem[] = [
     title: () => "Undercoat rake",
     query: () => "dog undercoat rake",
     reason: (p) =>
-      `An undercoat rake reaches the dense coat a ${p.name} blows, so loose hair comes out in the yard instead of on the sofa.`,
+      `An undercoat rake reaches the dense coat ${withArticle(p.name)} blows, so loose hair comes out in the yard instead of on the sofa.`,
     score: (p) => {
       if (p.shedding === "low") return 0;
       if (p.shortCoat && p.grooming <= 2) return 0;
@@ -324,7 +324,7 @@ const CATALOG: CatalogItem[] = [
     title: () => "Rubber grooming mitt",
     query: () => "dog grooming mitt",
     reason: (p) =>
-      `A rubber mitt loosens the short hair a ${p.name} leaves on clothes and floors, without a heavy grooming session.`,
+      `A rubber mitt loosens the short hair ${withArticle(p.name)} leaves on clothes and floors, without a heavy grooming session.`,
     score: (p) => {
       if (p.grooming >= 4) return 0;
       if (p.shortCoat && p.shedding === "heavy") return 70;
@@ -340,8 +340,8 @@ const CATALOG: CatalogItem[] = [
     query: (p) => `orthopedic ${bandQuery(p.band)} bed`,
     reason: (p) =>
       p.band === "giant" || p.band === "large"
-        ? `An orthopedic bed supports the joints of a ${p.name}, which carry more weight than a typical sofa cushion is built for.`
-        : `An orthopedic bed gives a ${p.name} a supportive place to sleep, which matters for small joints and older dogs.`,
+        ? `An orthopedic bed supports the joints of ${withArticle(p.name)}, which carry more weight than a typical sofa cushion is built for.`
+        : `An orthopedic bed gives ${withArticle(p.name)} a supportive place to sleep, which matters for small joints and older dogs.`,
     score: (p) => {
       let score = 34;
       if (p.band === "giant") score += 32;
@@ -358,7 +358,7 @@ const CATALOG: CatalogItem[] = [
     title: (p) => `${capitalize(bandQuery(p.band))} crate`,
     query: (p) => `${bandQuery(p.band)} crate`,
     reason: (p) =>
-      `A crate sized for a ${bandQuery(p.band)} gives a ${p.name} a den for rest, travel, and house training.`,
+      `A crate sized for ${withArticle(bandQuery(p.band))} gives ${withArticle(p.name)} a den for rest, travel, and house training.`,
     score: (p) => 26 + (p.energy >= 4 ? 6 : 0),
   },
   {
@@ -371,8 +371,8 @@ const CATALOG: CatalogItem[] = [
         : "dog puzzle toy snuffle mat",
     reason: (p) =>
       p.group === "hound"
-        ? `A snuffle mat or puzzle lets a ${p.name} use its nose, which tires the mind when a walk has to stay short.`
-        : `A puzzle toy or snuffle mat gives a ${p.name} a job, so high energy does not turn into chewed furniture.`,
+        ? `A snuffle mat or puzzle lets ${withArticle(p.name)} use its nose, which tires the mind when a walk has to stay short.`
+        : `A puzzle toy or snuffle mat gives ${withArticle(p.name)} a job, so high energy does not turn into chewed furniture.`,
     score: (p) => {
       let score = 18;
       if (p.energy >= 5) score += 50;
@@ -390,7 +390,7 @@ const CATALOG: CatalogItem[] = [
     title: (p) => `Durable ${bandQuery(p.band)} chew toy`,
     query: (p) => `durable chew toy for ${bandQuery(p.band)}s`,
     reason: (p) =>
-      `A durable chew toy gives a ${p.name} something legal to work on when energy or boredom needs an outlet.`,
+      `A durable chew toy gives ${withArticle(p.name)} something legal to work on when energy or boredom needs an outlet.`,
     score: (p) => {
       let score = 16;
       if (p.energy >= 5) score += 28;
@@ -410,7 +410,7 @@ const CATALOG: CatalogItem[] = [
         : "slow feeder dog bowl",
     reason: (p) =>
       p.bloatProne
-        ? `A slow-feeder bowl stretches mealtime for a ${p.name}, a breed where gulping and bloat are worth taking seriously.`
+        ? `A slow-feeder bowl stretches mealtime for ${withArticle(p.name)}, a breed where gulping and bloat are worth taking seriously.`
         : `A slow-feeder bowl keeps a food-motivated ${p.name} from inhaling dinner and asking for more.`,
     score: (p) => {
       let score = 8;
@@ -428,7 +428,7 @@ const CATALOG: CatalogItem[] = [
     reason: (p) =>
       p.brachy
         ? `A cooling mat helps a flat-faced ${p.name} stay comfortable, because this breed overheats faster than a long-nosed dog.`
-        : `A cooling mat gives a ${p.name} a cooler place to rest when a heavy coat or warm weather makes heat the harder problem.`,
+        : `A cooling mat gives ${withArticle(p.name)} a cooler place to rest when a heavy coat or warm weather makes heat the harder problem.`,
     score: (p) => {
       let score = 0;
       if (p.brachy) score += 76;
@@ -455,10 +455,10 @@ const CATALOG: CatalogItem[] = [
       p.band === "giant" || p.band === "large" ? "dog car ramp large" : "dog stairs ramp",
     reason: (p) =>
       p.longBack
-        ? `Pet stairs or a ramp spare a ${p.name} the jumps that are hard on a long back.`
+        ? `Pet stairs or a ramp spare ${withArticle(p.name)} the jumps that are hard on a long back.`
         : p.band === "giant"
           ? `A ramp helps a giant ${p.name} get into the car or onto a favorite spot without a jarring leap.`
-          : `Pet stairs or a ramp help a ${p.name} reach the sofa or bed without a jump that is hard on small joints.`,
+          : `Pet stairs or a ramp help ${withArticle(p.name)} reach the sofa or bed without a jump that is hard on small joints.`,
     score: (p) => {
       let score = 10;
       if (p.longBack) score += 72;
@@ -474,7 +474,7 @@ const CATALOG: CatalogItem[] = [
     title: () => "Martingale collar",
     query: (p) => `${bandQuery(p.band)} martingale collar`,
     reason: (p) =>
-      `A martingale collar stays on a ${p.name}'s narrow head, which can slip a regular collar when the dog backs up.`,
+      `A martingale collar stays on ${withArticle(p.name)}'s narrow head, which can slip a regular collar when the dog backs up.`,
     score: (p) => (p.sighthound ? 91 : 0),
   },
   {
@@ -483,7 +483,7 @@ const CATALOG: CatalogItem[] = [
     title: (p) => `${capitalize(bandQuery(p.band))} life jacket`,
     query: (p) => `${bandQuery(p.band)} life jacket`,
     reason: (p) =>
-      `A life jacket is sensible for a ${p.name} around docks, boats, or open water, even for a breed that likes to swim.`,
+      `A life jacket is sensible for ${withArticle(p.name)} around docks, boats, or open water, even for a breed that likes to swim.`,
     score: (p) => (p.waterDog ? 82 : 0),
   },
   {
@@ -492,7 +492,7 @@ const CATALOG: CatalogItem[] = [
     title: () => "Dog ear cleaner",
     query: () => "dog ear cleaner",
     reason: (p) =>
-      `An ear cleaner helps keep a ${p.name}'s ears dry and clear, which matters when hair or long flaps trap moisture.`,
+      `An ear cleaner helps keep ${withArticle(p.name)}'s ears dry and clear, which matters when hair or long flaps trap moisture.`,
     score: (p) => (p.earCare ? 68 : 0),
   },
   {
@@ -502,8 +502,8 @@ const CATALOG: CatalogItem[] = [
     query: () => "dog wrinkle wipes",
     reason: (p) =>
       p.brachy
-        ? `Face wipes keep a ${p.name}'s folds and eye corners dry, which is the grooming that actually protects the skin.`
-        : `Face and wrinkle wipes help a ${p.name} stay clean in the folds that a bath often misses.`,
+        ? `Face wipes keep ${withArticle(p.name)}'s folds and eye corners dry, which is the grooming that actually protects the skin.`
+        : `Face and wrinkle wipes help ${withArticle(p.name)} stay clean in the folds that a bath often misses.`,
     score: (p) => {
       if (p.wrinkly || p.brachy) return 74;
       if (mentions(p.text, "tear stain")) return 50;
@@ -517,7 +517,7 @@ const CATALOG: CatalogItem[] = [
     query: () => "dog long training line",
     reason: (p) =>
       p.sighthound || p.group === "hound"
-        ? `A long line lets a ${p.name} sniff or sprint in a safe arc while you keep hold of a dog that may ignore recall.`
+        ? `A long line lets ${withArticle(p.name)} sniff or sprint in a safe arc while you keep hold of a dog that may ignore recall.`
         : `A long line gives a high-drive ${p.name} room to work without trusting an unfinished recall.`,
     score: (p) => {
       let score = 12;
@@ -534,7 +534,7 @@ const CATALOG: CatalogItem[] = [
     title: () => "Treat pouch",
     query: () => "dog training treat pouch",
     reason: (p) =>
-      `A treat pouch keeps rewards on you, which helps a ${p.name} learn manners in short, cheerful sessions.`,
+      `A treat pouch keeps rewards on you, which helps ${withArticle(p.name)} learn manners in short, cheerful sessions.`,
     score: (p) => {
       let score = 20;
       if (p.energy >= 4) score += 10;
@@ -549,7 +549,7 @@ const CATALOG: CatalogItem[] = [
     title: () => "Pet-hair vacuum",
     query: () => "pet hair vacuum",
     reason: (p) =>
-      `A vacuum that handles pet hair keeps up with a ${p.name}'s shed, especially when the undercoat lets go.`,
+      `A vacuum that handles pet hair keeps up with ${withArticle(p.name)}'s shed, especially when the undercoat lets go.`,
     score: (p) => {
       if (p.shedding === "low") return 0;
       if (p.shedding === "heavy") return 46;
@@ -560,6 +560,21 @@ const CATALOG: CatalogItem[] = [
 
 function capitalize(value: string): string {
   return value.charAt(0).toUpperCase() + value.slice(1);
+}
+
+/** "a" or "an" for the first word of a breed name or similar phrase. */
+export function indefiniteArticle(name: string): "a" | "an" {
+  const word = (name.trim().split(/\s+/)[0] ?? "").toLowerCase();
+  // Vowel letters that start with a consonant sound: "a unicorn", "a European".
+  if (/^(uni([^n]|$)|use|usual|euro|once?\b)/.test(word)) return "a";
+  // Silent h: "an hour". Havanese has a sounded H, so it stays "a Havanese".
+  if (/^(hour|honest|honor|honour|heir)/.test(word)) return "an";
+  if (/^[aeiou]/.test(word)) return "an";
+  return "a";
+}
+
+export function withArticle(name: string): string {
+  return `${indefiniteArticle(name)} ${name}`;
 }
 
 function rankedItems(profile: Profile): CatalogItem[] {
@@ -621,7 +636,7 @@ export function helpfulGearForPair(breedA: Breed, breedB: Breed): GearPick[] {
     if (!byIdB.has(pick.id)) continue;
     add(
       pick,
-      `Useful for a ${breedA.data.name} or a ${breedB.data.name}. ${pick.reason}`,
+      `Useful for ${withArticle(breedA.data.name)} or ${withArticle(breedB.data.name)}. ${pick.reason}`,
     );
   }
   for (const pick of picksA) add(pick);
