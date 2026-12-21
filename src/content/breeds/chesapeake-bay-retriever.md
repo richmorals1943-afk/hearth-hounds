@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 3.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Chesapeake_Bay_Retriever1.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/chesapeake-bay-retriever-2.jpg"
+    alt: "A brown Chesapeake Bay Retriever running toward the camera through snow, carrying a stick."
+    author: "Will Thomas"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Chesapeake_Bay_Retriever_in_the_snow.jpg"
+    position: "center"
+  - image: "../../assets/breeds/chesapeake-bay-retriever-3.jpg"
+    alt: "A brown Chesapeake Bay Retriever standing in profile on a blue show carpet."
+    author: "Canarian"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Chesapeakelahdennou.jpg"
+    position: "center"
+  - image: "../../assets/breeds/chesapeake-bay-retriever-4.jpg"
+    alt: "A deadgrass Chesapeake Bay Retriever sitting in front of a dog-show backdrop."
+    author: "Svenska Mässan from Sweden"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Grupp_8_CHESAPEAKE_BAY_RETRIEVER,_Ceslabben_Cherry_Blossom_(23920278469).jpg"
+    position: "top"
 featured: false
 ---
 

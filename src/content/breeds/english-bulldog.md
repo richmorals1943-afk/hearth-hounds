@@ -33,6 +33,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:English_Bulldog_red_&_white.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/english-bulldog-2.jpg"
+    alt: "A red English Bulldog with a white chest standing in profile on grass, wearing a leather harness."
+    author: "Joselodos"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:English_Bulldog_posing_in_profile.jpg"
+    position: "center"
+  - image: "../../assets/breeds/english-bulldog-3.jpg"
+    alt: "A white and brown English Bulldog standing on grass outdoors, mouth open and tongue out."
+    author: "Lua Bittencourt from Porto, Portugal"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Encontro_Dog_Institute_(41893163692).jpg"
+    position: "center"
+  - image: "../../assets/breeds/english-bulldog-4.jpg"
+    alt: "A brown and white English Bulldog sitting and looking up at the camera."
+    author: "NeboSchamp"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Ubi_Bruce.jpg"
+    position: "top"
 featured: false
 ---
 

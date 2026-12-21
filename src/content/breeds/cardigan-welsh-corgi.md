@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Cardigan_Welsh_Corgi_(12487420373).jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/cardigan-welsh-corgi-2.jpg"
+    alt: "A brindle and white Cardigan Welsh Corgi lying on coastal rocks, ears up."
+    author: "FatFairfax"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Welsh_Corgi_Cardigan_Dog_Rocks.jpg"
+    position: "center"
+  - image: "../../assets/breeds/cardigan-welsh-corgi-3.jpg"
+    alt: "A black and white Cardigan Welsh Corgi with a long tail jumping an agility hurdle."
+    author: "SheltieBoy"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Welsh_Corgi_Cardigan_Fond_Du_Lac_County_Kennel_Club.jpg"
+    position: "center"
+  - image: "../../assets/breeds/cardigan-welsh-corgi-4.jpg"
+    alt: "A brindle and white Cardigan Welsh Corgi lying in grass, large ears up, wearing a red collar."
+    author: "GrzegorzWicher"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Welsh_Corgi_Cardigan_named_Flow_2020_6.jpg"
+    position: "center"
 featured: false
 ---
 
