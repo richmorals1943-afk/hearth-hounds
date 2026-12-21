@@ -23,9 +23,8 @@ groomingNeeds: 4
 goodWithKids: false
 shedding: "low"
 healthNotes: >
-  The weight on this card is the standard's ceiling: not over 7 pounds. There is no official minimum, and smaller is not automatically better.
-  Ask about slipping kneecaps, collapsing trachea, and dental crowding. Low blood sugar can be a problem in tiny puppies.
-  A coat that sheds less is not a guarantee against allergies. This is general background, not a diagnosis.
+  Ask about slipping kneecaps, a collapsing trachea, and crowded teeth. Tiny puppies can drop into low blood sugar. A coat that sheds less is not a guarantee against allergies.
+  This is general background, not a diagnosis.
 image: "../../assets/breeds/yorkshire-terrier.jpg"
 imageAlt: "A Yorkshire Terrier with a tan and steel-blue coat lying on a jacket in the grass."
 imageAuthor: "Goldmull"
@@ -35,18 +34,20 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_Yorkshire_Terrier_DSC
 featured: false
 ---
 
-A Yorkshire Terrier is a toy dog from northern England, small enough to carry and confident enough to argue about it. The AKC breed page lists height at about 7 to 8 inches. The standard's weight rule is a ceiling: not over 7 pounds. The card shows 7 pounds for that reason. It is not a target, and there is no official minimum.
+A Yorkshire Terrier is a toy dog from northern England, small enough to carry and bold enough to argue about it. Adults stand about 7 to 8 inches. The weight rule is a ceiling: not over 7 pounds. Smaller is not automatically better.
 
-The coat is the advertisement: long, silky, tan on the head and a darker steel color on the body when it is grown out. Many pets wear it shorter. The hair still needs care either way.
+Grown out, the coat is long and silky, tan on the head and steel-blue on the body. Many pets wear it shorter. Either length needs care.
 
 ## At home
 
-They attach hard to their person and often appoint themselves lookout. That can mean a lot of barking for a dog you can hold in one hand. They are a poor fit for toddlers. A dropped Yorkie, or one that gets sat on, is a veterinary visit, and a dog this small may nip when it is grabbed. Older children who sit down to say hello do better. An apartment can work if someone is honest about the noise.
+They attach hard to their person and often bark as lookout. They are a poor fit for toddlers. A dropped Yorkie is a veterinary visit, and a dog this small may nip when grabbed. Older children do better.
+
+They are livelier than the lap-dog picture. This is a small terrier in a toy body.
 
 ## Exercise
 
-A couple of short walks and some indoor play cover a normal day. They are livelier than the lap-dog picture. They are not a hiking partner, and hot pavement is close to a chest that sits that near the ground. In cold weather a coat is not a costume. The silky hair is not a thick undercoat.
+A couple of short walks and some indoor play cover a normal day. Watch hot pavement, and use a coat in cold weather.
 
 ## Coat
 
-The coat sheds less than a double-coated dog. Hair still breaks, tangles, and collects oil if you never brush it. Plan on brushing several times a week, and a trim if you want the pet length to stay out of the eyes. That lower shed is not a promise that nobody will be allergic. Dander and saliva still exist. Teeth crowd in a tiny mouth, so dental care is part of grooming.
+The coat sheds less than a double coat and still tangles if you skip brushing. Brush several times a week, and trim pet length out of the eyes. Lower shed is not a promise against allergies. Crowded teeth make dental care part of grooming.
