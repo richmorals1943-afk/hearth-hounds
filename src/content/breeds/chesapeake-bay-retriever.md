@@ -23,8 +23,8 @@ groomingNeeds: 2
 goodWithKids: false
 shedding: "moderate"
 healthNotes: >
-  The standard sets males at 23 to 26 inches and 65 to 80 pounds, and females at 21 to 24 inches and 55 to 70 pounds. The card spans both.
-  Ask about hips, eyes, and a bleeding disorder called von Willebrand disease. Exercise-induced collapse also occurs. This is general background, not a diagnosis.
+  Ask about hips, eyes, and a bleeding disorder called von Willebrand disease. Exercise-induced collapse also occurs.
+  This is general background, not a diagnosis.
 image: "../../assets/breeds/chesapeake-bay-retriever.jpg"
 imageAlt: "A brown Chesapeake Bay Retriever standing in tall green grass, wavy coat wet-looking, tongue out, tail raised."
 imageAuthor: "Keith Rousseau"
@@ -35,20 +35,18 @@ imagePosition: top
 featured: false
 ---
 
-A Chesapeake Bay Retriever is a large American sporting dog, built to retrieve waterfowl in cold, rough water. The coat is short, harsh, and wavy, with a dense oily undercoat. The standard sets males at 23 to 26 inches and 65 to 80 pounds, and females at 21 to 24 inches and 55 to 70 pounds. The card spans both. The useful description is a powerful retriever that bonds hard to its household and does not offer that bond to everyone else.
-
-This is not a Labrador and not a Flat-Coated Retriever. Those are separate breeds, usually softer with strangers. The dog in the photograph is brown, standing in grass. Brown, sedge, and deadgrass are the usual colors.
+A Chesapeake Bay Retriever is a large American sporting dog, built to retrieve waterfowl in cold, rough water. The coat is short, harsh, and wavy, with a dense oily undercoat. Males are 23 to 26 inches and 65 to 80 pounds. Females are 21 to 24 inches and 55 to 70 pounds. This is not a Labrador. Brown, sedge, and deadgrass are the usual colors.
 
 ## At home
 
-With their own people many are loyal, bright, and happy to work. With strangers they are often reserved. That is the breed, not a training failure. They can be protective of the house. A Chesapeake that has not been socialized on purpose is a poor greeter.
+With their own people many are loyal and happy to work. With strangers they are often reserved. They can be protective of the house.
 
-They are a poor match for toddlers. The dog is strong, the patience is not endless, and a reserved retriever does not enjoy being climbed. Older children who leave the dog alone when it leaves the room do better. They want a job. A bored Chesapeake invents one.
+They are a poor match for toddlers. The dog is strong, and a reserved retriever does not enjoy being climbed. A bored Chesapeake invents a job.
 
 ## Exercise
 
-Plan on a real outing most days. A swim, a retrieve, or a long walk fits. A lap of the block does not. They were bred to break ice and keep going. An adult that only sees the backyard will tell you about it. Puppies should not be jogged into the ground. Adults can handle real exercise once they are grown.
+Plan on a real outing most days. A swim, a retrieve, or a long walk fits. Puppies should not be jogged into the ground.
 
 ## Coat
 
-The coat is a double coat with enough oil that water beads. A weekly brush covers most of the year. Brush more when the undercoat lets go. Shedding is moderate compared with a Husky's blow, and the hair that does come out is noticeable. Do not strip the oil with frequent baths. The coat is the weatherproofing. Colors run from light sedge to dark brown.
+The double coat has enough oil that water beads. A weekly brush covers most of the year, and more when the undercoat lets go. Do not strip the oil with frequent baths.

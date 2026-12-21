@@ -18,7 +18,7 @@ import {
   trainabilityLabel,
 } from "../../lib/comparisons";
 import { formatRange, kidsLabel } from "../../lib/format";
-import { helpfulGearForPair } from "../../lib/gear";
+import { helpfulGearForPair, withArticle } from "../../lib/gear";
 import {
   ENERGY_HINTS,
   GROOMING_HINTS,
@@ -282,7 +282,7 @@ const shareImage =
     </section>
 
     <GearPicks
-      heading={`Helpful gear for a ${breedA.data.name} or a ${breedB.data.name}`}
+      heading={`Helpful gear for ${withArticle(breedA.data.name)} or ${withArticle(breedB.data.name)}`}
       lede="Three practical picks matched to these two breeds' size, coat, and energy."
       picks={gear}
     />
