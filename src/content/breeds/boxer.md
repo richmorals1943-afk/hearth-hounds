@@ -31,6 +31,28 @@ imageAuthor: "OleNeitzel"
 imageLicense: "CC BY 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Deutscher_Boxer_Elmo_vom_Freudenreich,_liegend.jpg"
+gallery:
+  - image: "../../assets/breeds/boxer-2.jpg"
+    alt: "A fawn Boxer with a white chest and muzzle standing in profile."
+    author: "Canarian"
+    license: "CC BY 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bokserifawn1.jpg"
+    position: "38% 40%"
+  - image: "../../assets/breeds/boxer-3.jpg"
+    alt: "Close-up of a fawn Boxer at the beach, mouth open."
+    author: "marneejill"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Penny_at_the_beach_-_Flickr_-_marneejill.jpg"
+    position: center
+  - image: "../../assets/breeds/boxer-4.jpg"
+    alt: "A brindle Boxer with white markings running across grass with a piece of wood."
+    author: "OleNeitzel"
+    license: "CC BY 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Deutscher_Boxer_Elmo_vom_Freudenreich,_in_Bewegung.jpg"
+    position: center
 featured: true
 ---
 

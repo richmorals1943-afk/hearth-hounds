@@ -32,6 +32,28 @@ imageAuthor: "Marlies Kloet"
 imageLicense: "CC BY-SA 3.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:At_Sticker_Lumis_Golden.JPG"
+gallery:
+  - image: "../../assets/breeds/golden-retriever-2.jpg"
+    alt: "A Golden Retriever lying on grass beside a fence."
+    author: "Barras"
+    license: "CC BY 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_Golden_Retriever-9_(Barras).JPG"
+    position: center
+  - image: "../../assets/breeds/golden-retriever-3.jpg"
+    alt: "A Golden Retriever standing on a tiled porch, facing the camera."
+    author: "Slyronit"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Sultan,_the_Westin_Protector.jpg"
+    position: "50% 42%"
+  - image: "../../assets/breeds/golden-retriever-4.jpg"
+    alt: "A Golden Retriever lying in a field of purple wildflowers, mouth open."
+    author: "Mamashi31"
+    license: "CC BY 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Golden_retriever_2026_01_19.jpg"
+    position: "55% 45%"
 featured: false
 ---
 

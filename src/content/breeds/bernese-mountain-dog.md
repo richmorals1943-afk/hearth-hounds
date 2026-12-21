@@ -31,6 +31,28 @@ imageAuthor: "FriendlyToaster"
 imageLicense: "CC BY 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg"
+gallery:
+  - image: "../../assets/breeds/bernese-mountain-dog-2.jpg"
+    alt: "Close-up of a Bernese Mountain Dog's face, with a white blaze and rust markings."
+    author: "Lori Branham"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bernese_Mountain_Dog_(3346689641).jpg"
+    position: center
+  - image: "../../assets/breeds/bernese-mountain-dog-3.jpg"
+    alt: "A young Bernese Mountain Dog sitting on grass, facing the camera."
+    author: "AnetaAp"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bernese_Bountain_Dog_Boni.jpg"
+    position: "50% 30%"
+  - image: "../../assets/breeds/bernese-mountain-dog-4.jpg"
+    alt: "A Bernese Mountain Dog sitting on a leash beside a red bench."
+    author: "Takashi Hososhima"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_bench_vs_Miruku_(8113006533).jpg"
+    position: "65% 50%"
 featured: true
 ---
 

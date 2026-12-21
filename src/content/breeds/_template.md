@@ -44,6 +44,14 @@ imageLicense: "CC BY-SA 4.0" # the short name on the Commons page: CC0, CC BY 4.
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Example.jpg"
 # imagePosition: top # optional. center is the default. Use top when a tall photo loses the head in a wide crop. "50% 20%" is allowed when top is too high.
+# gallery: # optional. Leave this out for a single photo. Same license rules as the hero.
+#   - image: "../../assets/breeds/sample-breed-2.jpg"
+#     alt: "What this extra photograph shows."
+#     author: "Photographer name from the file page"
+#     license: "CC BY-SA 4.0"
+#     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+#     sourceUrl: "https://commons.wikimedia.org/wiki/File:Example-2.jpg"
+#     position: center # optional. Same values as imagePosition.
 featured: false # true = backup card on the home page when JavaScript is off. It does not pin the daily picks.
 # Mixed breeds only. Leave the next lines out for a purebred.
 # kind: mix # purebred is the default. mix is not an AKC-recognized breed.

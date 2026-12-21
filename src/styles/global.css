@@ -778,6 +778,64 @@ select {
   margin-top: 0.45rem;
 }
 
+/* Gallery breeds only. A plate without .has-gallery is unchanged. */
+.plate.has-gallery > img {
+  aspect-ratio: 4 / 3;
+  transition: opacity 160ms ease;
+}
+
+.plate.has-gallery > img.is-fading {
+  opacity: 0;
+}
+
+.gallery-strip {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.55rem;
+}
+
+.gallery-thumb {
+  flex: 1 1 0;
+  min-width: 0;
+  aspect-ratio: 1;
+  margin: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: #e9e1d1;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: inset 0 0 0 1px rgba(28, 25, 21, 0.12);
+}
+
+.plate .gallery-thumb img {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  background: transparent;
+  object-fit: cover;
+  object-position: var(--thumb-position, center);
+}
+
+.gallery-thumb:hover {
+  border-color: var(--clay);
+}
+
+.gallery-thumb[aria-pressed="true"] {
+  border-color: var(--pine);
+  box-shadow: 0 0 0 1px var(--pine);
+}
+
+.gallery-thumb[aria-pressed="true"]:hover {
+  border-color: var(--pine);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plate.has-gallery > img {
+    transition: none;
+  }
+}
+
 .facts {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
