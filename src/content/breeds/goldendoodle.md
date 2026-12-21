@@ -23,9 +23,9 @@ groomingNeeds: 5
 goodWithKids: true
 shedding: "low"
 healthNotes: >
-  There is no kennel-club standard. The card is the standard size people usually picture. Hips, elbows, and eyes are worth asking about on both sides of the family.
+  There is no kennel-club standard. Hips, elbows, and eyes are worth asking about on both sides of the family.
   Goldens are reported to get cancer more often than many breeds, and a large dog can bloat. A curly coat can hide skin trouble, including sebaceous adenitis from the Poodle side.
-  These are questions for a breeder or a rescue, not a diagnosis.
+  This is general background, not a diagnosis.
 image: "../../assets/breeds/goldendoodle.jpg"
 imageAlt: "A cream Goldendoodle with a curly coat sitting on a lawn, tongue out."
 imageAuthor: "Famartin"
@@ -41,18 +41,18 @@ parents:
     slug: poodle
 ---
 
-A Goldendoodle is a Golden Retriever crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. The useful description is a friendly, people-focused dog in a curly or wavy coat, and the size depends on which Poodle was used. The dog in the photograph is one adult. Littermates do not have to match that coat.
+A Goldendoodle is a Golden Retriever crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. The size depends on which Poodle was used. The dog in the photograph is one adult. Littermates do not have to match that coat.
 
-Sellers sort them by the Poodle parent, and the labels are not a standard. A petite or mini, usually from a [Toy](/breeds/toy-poodle/) or [Miniature Poodle](/breeds/miniature-poodle/), is often about 15 to 35 pounds and under about 17 inches. A medium is often about 30 to 50 pounds and about 17 to 21 inches. The numbers on this card are the standard size, the one people picture with a [Standard Poodle](/breeds/poodle/) parent: about 50 to 90 pounds and about 20 to 24 inches. Those bands overlap on purpose. Ask how big both parents are, and ask to see them if you can.
+A petite or mini, usually from a [Toy](/breeds/toy-poodle/) or [Miniature Poodle](/breeds/miniature-poodle/), is often about 15 to 35 pounds and under about 17 inches. A medium is often about 30 to 50 pounds and about 17 to 21 inches. The numbers on this page are the standard size, with a [Standard Poodle](/breeds/poodle/) parent: about 50 to 90 pounds and about 20 to 24 inches. Ask how big both parents are.
 
 ## At home
 
-Many are soft with people and patient with children when the children are not allowed to climb a 60-pound dog. They want to be in the room. A harsh tone lands harder than it needs to, which they share with a lot of Goldens. They are also bright, which means a bored one will invent a job. Leave the house without a plan and you may not like the plan the dog picks.
+Many are soft with people and patient with children who do not climb a 60-pound dog. They want to be in the room. A harsh tone lands harder than it needs to. A bored one will invent a job.
 
 ## Exercise
 
-A standard wants a real outing most days: a walk, some training, maybe a retrieve. A mini needs less distance and the same kind of attention. They are built to learn. Short, cheerful lessons go further than repeating a command after the dog has checked out.
+A standard wants a real outing most days: a walk, some training, maybe a retrieve. A mini needs less distance and the same kind of attention. Short, cheerful lessons work best.
 
 ## Coat
 
-The coat can be curls, waves, or something closer to a Golden's feathering. Hair that hangs on the dog needs brushing several times a week and a clip on a schedule, or a groomer. A curly coat often sheds less than a Golden's. That is the honest claim, and it is not a guarantee. A first cross can shed plenty. No generation is hypoallergenic. Hair, dander, and saliva can still bother someone.
+The coat can be curls, waves, or something closer to a Golden's feathering. Hair that hangs on the dog needs brushing several times a week and a clip on a schedule. A curly coat often sheds less than a Golden's. That is not a guarantee. No generation is hypoallergenic.

@@ -23,7 +23,6 @@ groomingNeeds: 4
 goodWithKids: true
 shedding: "moderate"
 healthNotes: >
-  The standard sets height, not weight. Males are ideally 15 inches, with a half inch either side. Females are ideally 14 inches, with a half inch either side. The 20 to 30 pounds on this card are the AKC breed page range.
   Ears, eyes, and hips are the practical questions, along with a skin and ear tendency that gets worse if the coat is left matted.
   This is general background, not a diagnosis.
 image: "../../assets/breeds/cocker-spaniel.jpg"
@@ -36,18 +35,16 @@ imagePosition: top
 featured: false
 ---
 
-A Cocker Spaniel, in the American Kennel Club, is the American Cocker Spaniel. It is the smallest sporting spaniel: compact, long-eared, and usually delighted to be with people. The ideal height is 15 inches for males and 14 inches for females, with half an inch of room either side. Males over 15.5 inches and females over 14.5 inches are disqualified in the ring. The standard does not set a weight. The AKC breed page lists about 20 to 30 pounds. This is not the English Cocker Spaniel, which is a separate breed with a lighter coat and a different outline.
+A Cocker Spaniel, in the American Kennel Club, is the American Cocker Spaniel. It is the smallest sporting spaniel: compact, long-eared, and usually delighted to be with people. Males are ideally 15 inches and females 14, with half an inch of room either side. The standard does not set a weight. About 20 to 30 pounds is the usual adult range. This is not the English Cocker Spaniel, which is a separate breed.
 
 ## At home
 
-The merry part is real. Many are soft, affectionate, and good with children who are gentle with the ears. They can also be noise-sensitive, and a dog that is not socialized can become fearful or snappy when reached over. The long ears are part of the picture and part of the work.
-
-They were flushing spaniels. The nose is still on duty. A walk without a leash plan becomes a bird hunt.
+Many are soft, affectionate, and good with children who are gentle with the ears. They can also be noise-sensitive. They were flushing spaniels. A walk without a leash plan becomes a bird hunt.
 
 ## Exercise
 
-A daily outing with some sniffing and a bit of retrieve covers a lot of ordinary days. They are sporting dogs, not lap-only dogs, even when the coat looks like a stuffed toy. A bored Cocker can bark and chew. They do not need a marathon. They do need to leave the house.
+A daily outing with some sniffing and a bit of retrieve covers a lot of ordinary days. They are sporting dogs, not lap-only dogs. A bored Cocker can bark and chew.
 
 ## Coat
 
-The show trim in the photograph is a style, not a requirement for a pet. The hair is still the job. Ears, feathering, and the top of the head mat if you skip them. Many pet owners keep a shorter clip and still need a brush several times a week plus a groomer on a schedule. Check the ears often. Hair packed in a warm ear canal is how infections start. Shedding is moderate, not a Husky's coat, and not nothing.
+The show trim in the photograph is a style, not a requirement for a pet. Ears, feathering, and the top of the head mat if you skip them. Brush several times a week and keep a groomer on a schedule. Check the ears often. Shedding is moderate.
