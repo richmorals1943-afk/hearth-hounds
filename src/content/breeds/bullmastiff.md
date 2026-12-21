@@ -23,7 +23,6 @@ groomingNeeds: 2
 goodWithKids: true
 shedding: "moderate"
 healthNotes: >
-  The standard sets dogs at 25 to 27 inches and 110 to 130 pounds, and bitches at 24 to 26 inches and 100 to 120 pounds. The card spans both.
   Ask about hips, elbows, and cancer. Bloat is an emergency worth learning before you need it. Many Bullmastiffs live only 7 to 9 years.
   This is general background, not a diagnosis.
 image: "../../assets/breeds/bullmastiff.jpg"
@@ -36,20 +35,18 @@ imagePosition: top
 featured: false
 ---
 
-A Bullmastiff is a large, short-coated guardian from England, developed by gamekeepers from Mastiff and Bulldog to deal with poachers. The standard sets dogs at 25 to 27 inches and 110 to 130 pounds, and bitches at 24 to 26 inches and 100 to 120 pounds. The card spans both. The useful description is a calm, substantial dog that leans, drools, and may decide the front door is its business.
-
-This is not a Mastiff, which is heavier and taller, and not a Bulldog, which is much smaller. The dog in the photograph is red with a black mask, standing in a show stack.
+A Bullmastiff is a large, short-coated guardian from England, developed from Mastiff and Bulldog. Dogs are 25 to 27 inches and 110 to 130 pounds. Bitches are 24 to 26 inches and 100 to 120 pounds. This is not a Mastiff, which is heavier and taller, and not a Bulldog, which is much smaller.
 
 ## At home
 
-Many are patient with the family they know, including children who have been taught not to climb a dog this size. The size is still the whole story. A lean-in hello knocks a child over. They want to be near you, and the couch was not built for them. Drool is ordinary. Keep a towel by the door and accept it, or pick another breed.
+Many are patient with the family they know, including children who do not climb a dog this size. A lean-in hello knocks a child over. Drool is ordinary. Keep a towel by the door, or pick another breed.
 
-They are guardians. Reserved with a stranger is normal. A Bullmastiff that has not been socialized on purpose can decide guests are a problem. That is the wrong experiment for a first dog or a house of visiting children. A fenced yard and a car that can carry them are part of the setup. Food, beds, and medicine cost what the pounds suggest.
+They are guardians. Reserved with a stranger is normal. A Bullmastiff that has not been socialized on purpose can decide guests are a problem. That is the wrong experiment for a first dog. Food, beds, and medicine cost what the pounds suggest.
 
 ## Exercise
 
-They need a daily walk and they do not need to be run. Puppies grow fast and stay clumsy. Forced jogging while the growth plates are open is a bad idea. Adults are often content with a steady outing and a long nap. The risk people under-prepare for is bloat. Learn the signs, skip hard exercise right around meals, and ask your vet what the plan is before you need it.
+They need a daily walk and they do not need to be run. Puppies grow fast. Forced jogging while the growth plates are open is a bad idea. Learn the signs of bloat, and skip hard exercise right around meals.
 
 ## Coat
 
-The coat is short and dense. A weekly brush, a wipe of the wrinkles, and a towel for the jowls cover most grooming. Shedding is moderate: short hairs, not a northern dog's blow, and enough to show on a dark sofa. Colors are red, fawn, and brindle. The coat is the cheap part. The grocery bill, the short life, and a possible emergency surgery are not.
+The coat is short and dense. A weekly brush, a wipe of the wrinkles, and a towel for the jowls cover most grooming. Shedding is moderate. Colors are red, fawn, and brindle.
