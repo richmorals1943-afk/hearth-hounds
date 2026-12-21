@@ -23,8 +23,9 @@ groomingNeeds: 4
 goodWithKids: false
 shedding: "moderate"
 healthNotes: >
-  There is no kennel-club standard. The card is the standard size. Hips, eyes, and the MDR1 drug-sensitivity gene are worth asking about, because Australian Shepherds carry them. Epilepsy shows up in that breed too.
-  Two merle parents can produce puppies that are deaf, blind, or both. Ask to see the parents. Shedding is often moderate. This is general background, not a diagnosis.
+  Ask about hips, eyes, epilepsy, and the MDR1 drug-sensitivity gene, because Australian Shepherds carry them.
+  Two merle parents can produce puppies that are deaf, blind, or both. Ask to see the parents.
+  This is general background, not a diagnosis.
 image: "../../assets/breeds/aussiedoodle.jpg"
 imageAlt: "A gray merle Aussiedoodle with a curly coat looking up at the camera outdoors."
 imageAuthor: "F. D. Richards from Clinton, MI"
@@ -41,18 +42,18 @@ parents:
     slug: poodle
 ---
 
-An Aussiedoodle is an Australian Shepherd crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. The useful description is a bright herding dog in a softer coat, and the herding part does not wash out because the coat is curly. This is a poor fit for a home that wants a calm couch partner.
+An Aussiedoodle is an Australian Shepherd crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. The herding part does not wash out because the coat is curly.
 
-The size follows the Poodle, and the words sellers use are not a standard. A toy is often about 10 to 15 pounds. A mini, from a [Miniature Poodle](/breeds/miniature-poodle/), is often about 15 to 35 pounds and roughly 13 to 18 inches. The numbers on this card are the standard, from a [Standard Poodle](/breeds/poodle/): about 45 to 70 pounds and about 19 to 25 inches. That is a real dog, closer to the Australian Shepherd than to a lap doodle. Ask which Poodle was used.
+Sellers use size words that are not a standard. A mini, from a [Miniature Poodle](/breeds/miniature-poodle/), is often about 15 to 35 pounds. The numbers on this page are the standard size, from a [Standard Poodle](/breeds/poodle/): about 45 to 70 pounds and 19 to 25 inches. Ask which Poodle was used.
 
 ## At home
 
-They bond hard and notice everything. Herding shows up as nipping heels, staring at movement, and a dog that would like the children to stay in a group. That is why this card says they are better with older kids, and with someone who has already lived with a dog. They can be wonderful partners for a person who wants a project. They are a lot for a first home that pictured a fluffy Golden.
+They bond hard and notice everything. Herding shows up as nipping heels and staring at movement. Older kids, and someone who has already lived with a dog, do better. They are a lot for a first home that pictured a fluffy Golden.
 
 ## Exercise
 
-Plan on a long outing and a job, most days. A walk is the minimum. Training, fetch, trick work, or an actual sport is what keeps the peace in the house. A yard is not exercise unless you go out with them. Left to invent a job, they will, and it may involve the couch.
+Plan on a long outing and a job, most days. A walk is the minimum. Training, fetch, or a sport keeps the peace in the house. A yard is not exercise unless you go out with them.
 
 ## Coat
 
-Curly, wavy, or a double coat that still sheds. Merle patterns are common because they are common in Australian Shepherds. Brushing and clips matter more when the coat is curly, and a shedding undercoat still needs a rake when it blows. Moderate shedding on this card is the honest average. Some curly dogs drop less hair. Some do not. No generation is hypoallergenic or non-shedding. Hair, dander, and saliva can still bother someone.
+The coat may be curly, wavy, or a double coat that still sheds. Brushing and clips matter more when the coat is curly. Some curly dogs drop less hair. Some do not. No generation is hypoallergenic or non-shedding.

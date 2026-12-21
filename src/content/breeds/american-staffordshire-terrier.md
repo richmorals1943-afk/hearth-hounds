@@ -23,9 +23,7 @@ groomingNeeds: 1
 goodWithKids: true
 shedding: "moderate"
 healthNotes: >
-  The standard sets height at 17 to 19 inches. It does not set a weight. The 40 to 70 pounds on this card are the figures on the AKC breed page.
-  Ask about hips, hearts, and skin. Cerebellar ataxia is a question for this breed. The standard does not print a lifespan. Twelve to sixteen years is the span on the AKC breed page.
-  This is general background, not a diagnosis.
+  Ask about hips, hearts, skin, and cerebellar ataxia. This is general background, not a diagnosis.
 image: "../../assets/breeds/american-staffordshire-terrier.jpg"
 imageAlt: "A red and white American Staffordshire Terrier standing on grass, looking up at a handler, natural ears."
 imageAuthor: "Wojciech Pędzich"
@@ -36,24 +34,18 @@ imagePosition: top
 featured: false
 ---
 
-An American Staffordshire Terrier is a medium, short-coated, muscular dog. The American Kennel Club recognized the breed in 1936. The standard sets height at 17 to 19 inches. It does not set a weight. The AKC breed page lists about 40 to 70 pounds. The useful description is a compact, powerful companion that bonds hard to its people and needs an owner who will train it.
-
-This is not an American Pit Bull Terrier, which the UKC registers and the AKC does not. The two breeds share history and are often confused. This is also not a Staffordshire Bull Terrier, which is a smaller British breed, and not a Bull Terrier, which has the egg-shaped head. "Pit bull" is a loose label people put on several breeds and on mixes. This page is the AKC breed.
-
-The dog in the photograph has natural ears. Cropped ears are a choice in some places, not a requirement.
+An American Staffordshire Terrier is a medium, short-coated, muscular dog. The AKC recognized the breed in 1936. This is not an American Pit Bull Terrier, which the UKC registers and the AKC does not. It is also not a Staffordshire Bull Terrier, and not a Bull Terrier. "Pit bull" is a loose label. This page is the AKC breed. The photograph shows natural ears. Cropping is optional.
 
 ## At home
 
-Many are affectionate with their own people, clownish at home, and fine with children when someone is actually supervising and the dog has been taught what play is allowed to look like. The strength is the part to take seriously. A happy lean from a dog this solid knocks a toddler over. Wrestling that is normal between two dogs is too much for a child. Some are choosier about other dogs than the friendly-with-people part suggests. Find that out before a crowded park, not during one. A fence matters.
+Many are affectionate, clownish at home, and fine with children when someone is supervising. A happy lean knocks a toddler over. Some are choosier about other dogs than the friendly-with-people part suggests. Find that out before a crowded park. A fence matters.
 
-Some cities, landlords, and insurance companies have rules that name this breed, or the broader type people call a pit bull. Those rules are local. They are not a description of the individual dog in front of you. Check the city, the lease, and the insurer before you commit.
-
-They want to be with people. A long empty day is a poor fit. So is a harsh training style. Short, fair, cheerful lessons work better than a lecture.
+Some cities, landlords, and insurers have rules that name this breed, or the broader pit-bull type. Check the city, the lease, and the insurer before you commit. They want to be with people. Short, fair lessons work better than a lecture.
 
 ## Exercise
 
-Plan on a real outing most days: a long walk, a game of fetch, something that uses the muscles and the brain. They do well at sports that ask them to jump, pull, or learn a course. A lap of the block does not finish an adult. A short coat is not permission to run at noon in July. You call the stop.
+Plan on a real outing most days: a long walk, fetch, or a sport that uses muscle and brain. A lap of the block does not finish an adult. A short coat is not permission to run at noon in July.
 
 ## Coat
 
-The coat is short, close, and glossy. A weekly brush and a wipe of the paws cover most grooming. Shedding is moderate: short hairs, year-round, not a double-coat blow. Any color, solid, parti, or patched, is accepted. The coat is the easy part. The training, the fence, and a check of the local rules are not.
+The coat is short, close, and glossy. A weekly brush and a wipe of the paws cover most grooming. Shedding is moderate: short hairs, year-round, not a double-coat blow.
