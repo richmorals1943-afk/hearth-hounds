@@ -23,10 +23,10 @@ groomingNeeds: 5
 goodWithKids: true
 shedding: "moderate"
 healthNotes: >
-  There is no kennel-club standard. The card is the standard size. Cancer is reported often in Bernese Mountain Dogs, and a Bernedoodle can inherit that risk. Do not assume the Poodle side grants a long life.
-  Hips, elbows, eyes, and bloat in the larger dogs are the other questions. Shedding is often moderate, especially in a first cross. This is general background, not a diagnosis.
+  Cancer is reported often in Bernese Mountain Dogs, and a Bernedoodle can inherit that risk. Do not assume the Poodle side grants a long life.
+  Ask about hips, elbows, eyes, and bloat in the larger dogs. This is general background, not a diagnosis.
 image: "../../assets/breeds/bernedoodle.jpg"
-imageAlt: "A tricolor Bernedoodle with a wavy brown, white, and black coat lying on a dog bed."
+imageAlt: "A brown, white, and black Bernedoodle with a wavy coat lying on a dog bed."
 imageAuthor: "Ali19288"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
@@ -41,18 +41,18 @@ parents:
     slug: poodle
 ---
 
-A Bernedoodle is a Bernese Mountain Dog crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. People picture the tricolor coat, the calm face, and a dog that is supposed to shed less than a Bernese. Some of that is real. The size, the coat, and the lifespan are the parts to read before the photograph wins.
+A Bernedoodle is a Bernese Mountain Dog crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. People picture a calm, tricolor dog that sheds less than a Bernese. Size, coat, and lifespan still need a close read.
 
-Sellers use three loose sizes, and they are not a standard. A tiny, usually from a [Toy](/breeds/toy-poodle/) or [Miniature Poodle](/breeds/miniature-poodle/), is often about 10 to 24 pounds. A mini is often about 25 to 49 pounds. The numbers on this card are the standard, from a [Standard Poodle](/breeds/poodle/): about 50 to 100 pounds and about 23 to 29 inches. A standard is still a big dog that leans. Ask which Poodle size was used, and ask how big the Bernese parent is. The bands people advertise overlap.
+Sellers use loose sizes that are not a standard. A tiny, from a [Toy](/breeds/toy-poodle/) or [Miniature Poodle](/breeds/miniature-poodle/), is often about 10 to 24 pounds. A mini is often about 25 to 49 pounds. This page describes the standard size, from a [Standard Poodle](/breeds/poodle/): about 50 to 100 pounds. Ask which Poodle was used.
 
 ## At home
 
-The good ones are affectionate and a little slower to boil than a sporting doodle. They are often patient with children who understand that a large dog is not a pony. They want their people nearby. A standard takes real floor space, and the muddy version of that coat takes a towel by the door. They can be soft. Cheerful, short lessons suit them better than a loud correction.
+The good ones are affectionate and slower to boil than a sporting doodle. They are often patient with children who understand that a large dog is not a pony. They want their people nearby. Cheerful, short lessons suit them better than a loud correction.
 
 ## Exercise
 
-A daily walk and some play are the ordinary day for a standard. They are not a Border Collie, and they are not a stuffed toy. A bored young one will chew. Heat is worth respecting, because the Bernese side is a heavy northern dog and a thick coat does not love August.
+A daily walk and some play fit a standard. They are not a Border Collie, and they are not a stuffed toy. A bored young one will chew. Heat is worth respecting, because the Bernese side is a heavy northern dog.
 
 ## Coat
 
-Wavy, curly, or a longer version of the Bernese coat. The tri-color pattern is common and not guaranteed. Brushing is a real chore, and a groomer is part of the budget. Shedding is the claim people buy. An F1 often still sheds, because the Bernese coat shows through. A curlier multigen dog may drop less hair. Neither one is hypoallergenic, and neither one is non-shedding as a promise. Hair, dander, and saliva remain.
+The coat may be wavy, curly, or closer to the Bernese coat. Brushing is a real chore, and a groomer is part of the budget. An F1 often still sheds. A curlier dog may drop less hair. Neither one is hypoallergenic or a non-shedding promise.

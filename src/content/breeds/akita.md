@@ -23,11 +23,10 @@ groomingNeeds: 3
 goodWithKids: false
 shedding: "heavy"
 healthNotes: >
-  Males are 26 to 28 inches and females 24 to 26. A male under 25 inches, or a female under 23, is a disqualification. The standard does not set a weight. The 70 to 130 pounds on this card are the figures on the AKC breed page, spanning both sexes.
-  Ask about hips, eyes, thyroid disease, and the autoimmune problems that show up in the breed. A deep chest also means bloat is a real emergency to know about.
-  This is general background, not a diagnosis.
+  Ask about hips, eyes, thyroid disease, and the autoimmune problems that show up in the breed.
+  A deep chest means bloat is a real emergency to know about. This is general background, not a diagnosis.
 image: "../../assets/breeds/akita.jpg"
-imageAlt: "A gray and white American Akita standing in profile on grass, curled tail over the back, with a handler's hand at the ear."
+imageAlt: "A sesame American Akita with white markings standing in profile on grass, curled tail over the back, with a handler's hand at the ear."
 imageAuthor: "Canarian"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
@@ -36,20 +35,18 @@ imagePosition: top
 featured: false
 ---
 
-An Akita is a large, powerful dog from Japan, with a broad head, small erect ears, and a tail carried in a curl over the back. Males are 26 to 28 inches at the shoulder. Females are 24 to 26. A male under 25 inches, or a female under 23, is disqualified in the ring. The standard does not set a weight. The AKC breed page lists about 100 to 130 pounds for males and about 70 to 100 for females, so the card uses 70 to 130. The useful description is a quiet, substantial dog that bonds hard to its household and does not offer that bond to everyone else.
-
-The American Kennel Club registers this dog simply as the Akita. In Japan, and in the international kennel clubs, the native dog is the Akita Inu, usually a bit lighter, and the larger dog is often called the American Akita. The photograph is the American type. Both are Akitas in ordinary speech. They are not the same show dog.
+An Akita is a large, powerful dog from Japan, with a broad head, small erect ears, and a tail curled over the back. Males are 26 to 28 inches. Females are 24 to 26. The AKC registers this dog as the Akita. In Japan the native dog is the Akita Inu, usually lighter.
 
 ## At home
 
-With their own people many are calm, clean, and deeply attached. With strangers they are reserved. That is the breed, not a training failure, though a puppy still needs kind practice with visitors. The standard itself says Akitas may be intolerant of other dogs, especially of the same sex. A dog park is a poor plan. So is a house that wanted a Labrador who greets every child at the door.
+With their own people many are calm, clean, and deeply attached. With strangers they are reserved. That is the breed, not a training failure. Many Akitas are intolerant of other dogs, especially of the same sex. A dog park is a poor plan.
 
-They are a poor match for toddlers. The dog is heavy, the patience is not endless, and a reserved guardian does not enjoy being climbed. Older children who leave the dog alone when it leaves the room do better. Early, ordinary socialization matters. An Akita that has never met the world does not become friendlier by being left in the yard.
+They are a poor match for toddlers. The dog is heavy, and a reserved guardian does not enjoy being climbed. Older children who leave the dog alone do better. Early socialization matters.
 
 ## Exercise
 
-A solid daily walk covers a lot of adult Akitas. They are not a sled dog that needs miles before breakfast, and they are not a couch ornament either. The coat is thick. Summer walks belong in the cool part of the day. A bored Akita can be inventive about fences, and a fence has to be taller and tighter than the one that holds a retriever. Recall off leash is a privilege, not a default, especially around other dogs.
+A solid daily walk covers a lot of adult Akitas. They are not a sled dog, and they are not a couch ornament. The coat is thick, so summer walks belong in the cool part of the day. A fence has to be taller and tighter than the one that holds a retriever.
 
 ## Coat
 
-The coat is a double coat: a harsh outer jacket and a dense undercoat. It sheds through the year and blows when the seasons change, in handfuls. Brush several times a week, and more during a blow. Baths are occasional. Shaving an Akita does not make a low-shed Akita. It leaves a northern-type dog without the coat that is supposed to handle weather. Colors include red, brindle, white, and pinto. The dog in the photograph is gray and white, a color this breed does wear.
+The coat is a harsh outer jacket over a dense undercoat. It sheds through the year and blows in handfuls when the seasons change. Brush several times a week, and more during a blow. Shaving does not make a low-shed Akita.
