@@ -65,7 +65,7 @@ They were water dogs. The curly coat and the brains are still the point.
 
 Same coat, same kind of mind, different body. A Toy is easy to injure. A Miniature needs less yard than a Standard and the same groomer.
 
-A [Maltipoo](/breeds/maltipoo/), [Cavapoo](/breeds/cavapoo/), or [Cockapoo](/breeds/cockapoo/) usually comes from a Toy or a Miniature. A larger mix, such as a [Goldendoodle](/breeds/goldendoodle/), may use any of the three sizes. Ask which one.
+A [Maltipoo](/breeds/maltipoo/), [Cavapoo](/breeds/cavapoo/), [Cockapoo](/breeds/cockapoo/), [Yorkipoo](/breeds/yorkipoo/), or [Shih-Poo](/breeds/shih-poo/) usually comes from a Toy or a Miniature. A larger mix, such as a [Goldendoodle](/breeds/goldendoodle/) or a [Sheepadoodle](/breeds/sheepadoodle/), may use any of the three sizes. Ask which one.
 
 ## At home
 
