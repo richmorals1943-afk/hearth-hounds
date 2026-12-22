@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 3.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Can_Setter_dog_GFDL.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/irish-setter-2.jpg"
+    alt: "A red Irish Setter standing in profile on a patio, tongue out."
+    author: "Victor Sounds"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Irish_Setter.jpg"
+    position: "center"
+  - image: "../../assets/breeds/irish-setter-3.jpg"
+    alt: "Close-up profile of a red Irish Setter with its mouth open."
+    author: "Adam Ziaja"
+    license: "CC BY 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Irish_Red_Setter.jpg"
+    position: "50% 20%"
+  - image: "../../assets/breeds/irish-setter-4.jpg"
+    alt: "A red Irish Setter on point in a grassy field, tail extended."
+    author: "Henktenklooster"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Irishsetteronpoint.JPG"
+    position: "center"
 featured: false
 ---
 

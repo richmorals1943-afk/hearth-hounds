@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:2_Year_Old_Black_and_White_Springer_Spaniel.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/english-springer-spaniel-2.jpg"
+    alt: "A wet liver and white English Springer Spaniel looking at the camera after swimming, garden flowers behind."
+    author: "travelmouse"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:English_Springer_Spaniel_after_swimming.jpg"
+    position: "50% 28%"
+  - image: "../../assets/breeds/english-springer-spaniel-3.jpg"
+    alt: "A liver and white English Springer Spaniel sitting on a wooden porch, looking to the side."
+    author: "Ofrockwood"
+    license: "Public domain"
+    licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-self"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:BuddyESS.JPG"
+    position: "center"
+  - image: "../../assets/breeds/english-springer-spaniel-4.jpg"
+    alt: "Close-up profile of a wet black and white English Springer Spaniel, head turned to the right."
+    author: "Alexander king"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Black_and_White_English_Springer_Spaniel.jpg"
+    position: "center"
 featured: false
 ---
 

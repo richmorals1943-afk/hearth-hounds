@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Maltese_Dog_1.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/maltese-2.jpg"
+    alt: "A white Maltese standing on a wooden floor, tongue out, one front paw raised."
+    author: "Ed Yourdon"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_cute_Maltese_dog.jpg"
+    position: "center"
+  - image: "../../assets/breeds/maltese-3.jpg"
+    alt: "A white Maltese running toward the camera across grass, wearing a dark harness."
+    author: "Pwnsey"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_Maltese_Running_in_the_Grass.jpg"
+    position: "center"
+  - image: "../../assets/breeds/maltese-4.jpg"
+    alt: "Close-up of a show-groomed white Maltese with black bows in its topknot."
+    author: "Chantiquemaltese"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_top_winning_Maltese.JPG"
+    position: "50% 15%"
 featured: false
 ---
 

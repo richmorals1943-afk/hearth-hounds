@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Italian_Greyhound_standing_gray_(cropped).jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/italian-greyhound-2.jpg"
+    alt: "A fawn Italian Greyhound standing in show profile on a red carpet, wearing a collar and lead."
+    author: "Lilly M"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Charcik_w%C5%82oski_453.jpg"
+    position: "top"
+  - image: "../../assets/breeds/italian-greyhound-3.jpg"
+    alt: "Close-up of a black Italian Greyhound looking at the camera."
+    author: "Tesori di Carli"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Charcik_w%C5%82oski_czarny_-_g%C5%82owa.jpg"
+    position: "center"
+  - image: "../../assets/breeds/italian-greyhound-4.jpg"
+    alt: "A fawn Italian Greyhound standing on a striped mat inside a sailboat cabin."
+    author: "Ehaynie63"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:An_italian_greyound_in_a_sailboat.jpg"
+    position: "50% 75%"
 featured: false
 ---
 

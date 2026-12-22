@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Grupp_9,_LHASA_APSO,_DK_JV-13_DK_V-14_DK_V-15_NO_UCH_NO_V-15_SE_UCH_Chic_Choix_Some_Like_It_Chic_(24014621720).jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/lhasa-apso-2.jpg"
+    alt: "Close-up of a cream Lhasa Apso with a long parted coat and a red band in its topknot, looking slightly upward."
+    author: "Asra Valorshon from Red Wing, United States"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Lhasa_Apso_(2772603427).jpg"
+    position: "50% 18%"
+  - image: "../../assets/breeds/lhasa-apso-3.jpg"
+    alt: "A silver-gray Lhasa Apso walking in show profile on a red carpet."
+    author: "Томасина"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Apso_in_Tallinn.JPG"
+    position: "center"
+  - image: "../../assets/breeds/lhasa-apso-4.jpg"
+    alt: "A gold Lhasa Apso lying outdoors and yawning, long coat falling over its face."
+    author: "localpups"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:3068-lhasa-apso-7_(20311514168).jpg"
+    position: "center"
 featured: false
 ---
 
