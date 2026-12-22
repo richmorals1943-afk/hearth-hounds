@@ -32,6 +32,28 @@ imageAuthor: "Pleple2000"
 imageLicense: "CC BY-SA 3.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Soft-coated_wheaten_terrier.jpg"
+gallery:
+  - image: "../../assets/breeds/soft-coated-wheaten-terrier-2.jpg"
+    alt: "Close-up of a pale Soft Coated Wheaten Terrier outdoors, facing the camera."
+    author: "Olivia Walsh"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Wheaten_Terrier_in_snow.jpg"
+    position: top
+  - image: "../../assets/breeds/soft-coated-wheaten-terrier-3.jpg"
+    alt: "A pale Soft Coated Wheaten Terrier standing on a porch step in front of a glass door."
+    author: "ACBest"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:My_Cute_Little_Soft_Coated_Wheaten_Terrier,_Clio.jpg"
+    position: center
+  - image: "../../assets/breeds/soft-coated-wheaten-terrier-4.jpg"
+    alt: "A golden Soft Coated Wheaten Terrier standing in profile on a show table."
+    author: "Томасина"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Wheaten_Terrier.JPG"
+    position: center
 featured: false
 ---
 

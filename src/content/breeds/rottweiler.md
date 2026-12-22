@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Rotweiller_dog_male_1.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/rottweiler-2.jpg"
+    alt: "A black and tan Rottweiler lying on grass, mouth open, wearing a patterned collar."
+    author: "Snapmann"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bay_Bay_(27255018996).jpg"
+    position: center
+  - image: "../../assets/breeds/rottweiler-3.jpg"
+    alt: "A black and tan Rottweiler walking toward the camera on a wooden boardwalk, tongue out."
+    author: "Phil Sangwell"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:%22Prince%22_(6302921969).jpg"
+    position: "top"
+  - image: "../../assets/breeds/rottweiler-4.jpg"
+    alt: "A black and tan Rottweiler running across dry grass with a toy in its mouth."
+    author: "Dg-505"
+    license: "CC BY 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Alpha_Jumps_-_panoramio.jpg"
+    position: center
 featured: false
 ---
 

@@ -31,6 +31,28 @@ imageAuthor: "Johnjptraynor"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Lulu_-_Samoyed_in_Snow.jpg"
+gallery:
+  - image: "../../assets/breeds/samoyed-2.jpg"
+    alt: "A white Samoyed standing in profile on grass, tongue out, tail curled over its back."
+    author: "Dllu"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Samoyed_dog_two_year_old_female_dllu.jpg"
+    position: center
+  - image: "../../assets/breeds/samoyed-3.jpg"
+    alt: "Close-up of a white Samoyed in a wooded area, tongue out."
+    author: "PeCeT_full"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Samoyed_in_the_woods_(54052050412).jpg"
+    position: center
+  - image: "../../assets/breeds/samoyed-4.jpg"
+    alt: "A white Samoyed sitting on a paved road, facing the camera."
+    author: "Alexander Patrikeev"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:11.10.2015_Samoyed_(cropped).jpg"
+    position: top
 featured: false
 ---
 

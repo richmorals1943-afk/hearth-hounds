@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 3.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:22Monate.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/west-highland-white-terrier-2.jpg"
+    alt: "A white West Highland White Terrier standing in profile on a show table beside a ribbon."
+    author: "Svenska Mässan"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Grupp_3,_WEST_HIGHLAND_WHITE_TERRIER,_Divine_And_Smash_Devil_In_Disguise_(24310212335).jpg"
+    position: center
+  - image: "../../assets/breeds/west-highland-white-terrier-3.jpg"
+    alt: "A white West Highland White Terrier standing on pavement in warm sunlight."
+    author: "Randy Robertson"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:1A_Westie_in_the_Golden_California_Sun.jpg"
+    position: top
+  - image: "../../assets/breeds/west-highland-white-terrier-4.jpg"
+    alt: "Close-up of a white West Highland White Terrier sitting indoors, ears upright."
+    author: "Cvmontuy"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Laysha_20160824.jpg"
+    position: top
 featured: false
 ---
 
