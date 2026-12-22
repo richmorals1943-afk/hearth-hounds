@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_male_domestic_greyhound.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/greyhound-2.jpg"
+    alt: "A blue Greyhound with a white chest standing on grass beside a chain-link fence."
+    author: "Speddie23"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Blue_Greyhound.jpg"
+    position: "center"
+  - image: "../../assets/breeds/greyhound-3.jpg"
+    alt: "A solid blue Greyhound lying on grass, wearing a collar with tags."
+    author: "Shaz91"
+    license: "CC BY 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Blue_greyhound.JPG"
+    position: "center"
+  - image: "../../assets/breeds/greyhound-4.jpg"
+    alt: "A brindle Greyhound standing in a shallow pond, drinking water."
+    author: "Supreme Chungus"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Brindle_greyhound_sipping_water_from_a_pond.jpg"
+    position: "50% 62%"
 featured: false
 ---
 

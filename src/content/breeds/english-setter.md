@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 3.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Bluebeltonsetter.JPG"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/english-setter-2.jpg"
+    alt: "Close-up of a wet orange belton English Setter looking at the camera, white coat flecked with orange, green foliage behind."
+    author: "Marshall Ska"
+    license: "Public domain"
+    licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-self"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:English_Setter_head.jpg"
+    position: "center"
+  - image: "../../assets/breeds/english-setter-3.jpg"
+    alt: "A blue belton English Setter moving through a grassy field, head lowered, wearing a dark collar."
+    author: "Dmitry A. Mottl"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:English_setter_in_the_field.jpg"
+    position: "center"
+  - image: "../../assets/breeds/english-setter-4.jpg"
+    alt: "Close-up of a black and white English Setter swimming, head above the water."
+    author: "Seamus Murray"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:English_Setter_black_water.jpg"
+    position: "center"
 featured: false
 ---
 

@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Giantschnauzerblacksilver1.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/giant-schnauzer-2.jpg"
+    alt: "A black Giant Schnauzer with cropped ears lying on grass, a stick near its front paws."
+    author: "Paul Kounine (mischivo)"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:GiantSchnauzer_Grass.jpg"
+    position: "center"
+  - image: "../../assets/breeds/giant-schnauzer-3.jpg"
+    alt: "A pepper-and-salt Giant Schnauzer standing in show profile, a handler behind the dog."
+    author: "Canarian"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Riesen-pepper%26salt1.jpg"
+    position: "top"
+  - image: "../../assets/breeds/giant-schnauzer-4.jpg"
+    alt: "A black Giant Schnauzer with uncropped ears lying in grass, wearing a chain collar."
+    author: "Der Schnauzer"
+    license: "CC BY 1.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/1.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Schnauzer_g%C3%A9ant_noir.jpg"
+    position: "center"
 featured: false
 ---
 
