@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_Scottish_Terrier.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/scottish-terrier-2.jpg"
+    alt: "Close-up of a dark brindle Scottish Terrier looking at the camera."
+    author: "Cvmontuy"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Scottish_Terrier_160501.png"
+    position: "50% 20%"
+  - image: "../../assets/breeds/scottish-terrier-3.jpg"
+    alt: "A wheaten Scottish Terrier standing in profile on a show table."
+    author: "Pleple2000"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Terier_szkocki_pszenica_980.jpg"
+    position: center
+  - image: "../../assets/breeds/scottish-terrier-4.jpg"
+    alt: "Close-up of a brindle Scottish Terrier sitting indoors, facing the camera."
+    author: "Zantastik"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Angus_the_Scottish_Terrier_(2005).jpg"
+    position: center
 featured: false
 ---
 

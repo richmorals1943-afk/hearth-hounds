@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Staffordshire_Bull_Terrier_brindle_portrait.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/staffordshire-bull-terrier-2.jpg"
+    alt: "A black Staffordshire Bull Terrier standing in profile on a show platform, tongue out."
+    author: "Томасина"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:StaffBull.JPG"
+    position: center
+  - image: "../../assets/breeds/staffordshire-bull-terrier-3.jpg"
+    alt: "A brindle and white Staffordshire Bull Terrier lying on grass, licking its nose, a red ball nearby."
+    author: "V.O.ERIC"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:DSCF1410_(2).jpg"
+    position: center
+  - image: "../../assets/breeds/staffordshire-bull-terrier-4.jpg"
+    alt: "A black Staffordshire Bull Terrier standing in snow, wearing a beige coat."
+    author: "Andrew Branch"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Andrew_Branch_2017-01-01_(Unsplash).jpg"
+    position: center
 featured: false
 ---
 

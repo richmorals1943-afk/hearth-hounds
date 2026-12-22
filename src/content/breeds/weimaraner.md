@@ -31,6 +31,28 @@ imageAuthor: "Ron Armstrong from Helena, MT, USA"
 imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Weimaraner_agility_jump.jpg"
+gallery:
+  - image: "../../assets/breeds/weimaraner-2.jpg"
+    alt: "A silver-gray Weimaraner standing in profile on grass in front of ivy."
+    author: "Gabriella Burioso"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Weimaraner_2009.jpg"
+    position: center
+  - image: "../../assets/breeds/weimaraner-3.jpg"
+    alt: "Close-up of a gray Weimaraner looking upward beside a lake."
+    author: "Atanas Teodosiev"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Dog_on_a_lake_(Unsplash).jpg"
+    position: center
+  - image: "../../assets/breeds/weimaraner-4.jpg"
+    alt: "A gray Weimaraner barking on a sandy beach, wearing a green collar."
+    author: "Mike Bostock"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Weimaraner_barking.jpg"
+    position: center
 featured: false
 ---
 

@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Fireworks_Whippets.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/whippet-2.jpg"
+    alt: "A fawn Whippet standing in profile on grass, wearing a show lead."
+    author: "Winky"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Anakin_Whippet.jpg"
+    position: center
+  - image: "../../assets/breeds/whippet-3.jpg"
+    alt: "Close-up profile of a blue-fawn Whippet with its mouth open, wearing a dark collar."
+    author: "andy carter"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Maverick_(23386512671).jpg"
+    position: center
+  - image: "../../assets/breeds/whippet-4.jpg"
+    alt: "A white Whippet with black ear markings lying in green grass."
+    author: "Berikande"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Resting_whippet.jpg"
+    position: center
 featured: false
 ---
 

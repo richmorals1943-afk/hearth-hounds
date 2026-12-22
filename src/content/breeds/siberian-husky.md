@@ -33,6 +33,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Lol_A_Domesticated_Siberian_Husky_Louisiana.jpg"
 imagePosition: "50% 30%"
+gallery:
+  - image: "../../assets/breeds/siberian-husky-2.jpg"
+    alt: "A red and white Siberian Husky standing on pavement, tongue out."
+    author: "Wilfredo Rodríguez"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Caminata_por_los_perros_y_animales_Maracaibo_2012_(16).jpg"
+    position: center
+  - image: "../../assets/breeds/siberian-husky-3.jpg"
+    alt: "A black and white Siberian Husky standing on grass, wearing a blue bandana."
+    author: "Johannes Jansson"
+    license: "CC BY 2.5 dk"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.5/dk/deed.en"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Hund,_Johannes_Jansson.jpg"
+    position: center
+  - image: "../../assets/breeds/siberian-husky-4.jpg"
+    alt: "Close-up portrait of a red and white Siberian Husky with pale eyes."
+    author: "Ariannatarchini99"
+    license: "CC BY 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:C.I.B.-J_SID_A_SLOTH_AS_FRIEND_aka_KENZO.jpg"
+    position: center
 featured: false
 ---
 

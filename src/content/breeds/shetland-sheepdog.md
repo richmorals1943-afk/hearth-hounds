@@ -31,6 +31,28 @@ imageAuthor: "Stamatisclan"
 imageLicense: "CC BY-SA 3.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_Shetland_Sheepdog.jpg"
+gallery:
+  - image: "../../assets/breeds/shetland-sheepdog-2.jpg"
+    alt: "A tricolor Shetland Sheepdog standing in profile on grass."
+    author: "ApiStart"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Berger_des_shetland.jpg"
+    position: center
+  - image: "../../assets/breeds/shetland-sheepdog-3.jpg"
+    alt: "A sable and white Shetland Sheepdog lying on a wooden floor, looking to the side."
+    author: "cogdogblog"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:2015-365-219_Bailey_Ponders_the_Meaning_of_Life_(20390048715).jpg"
+    position: center
+  - image: "../../assets/breeds/shetland-sheepdog-4.jpg"
+    alt: "Close-up of a blue merle Shetland Sheepdog sitting outdoors."
+    author: "Gregory Varnum"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Blue_merle_Shetland_Sheepdog_sitting_outdoors.jpg"
+    position: center
 featured: false
 ---
 
