@@ -31,6 +31,28 @@ imageAuthor: "PaterMcFly"
 imageLicense: "CC BY 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Bernhardiner_mit_Fässchen.jpg"
+gallery:
+  - image: "../../assets/breeds/saint-bernard-2.jpg"
+    alt: "Close-up of a brown and white Saint Bernard, a person's hand resting under its chin."
+    author: "Garry Knight"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Big_St_Bernard_(26958079134).jpg"
+    position: center
+  - image: "../../assets/breeds/saint-bernard-3.jpg"
+    alt: "A brown and white Saint Bernard trotting on grass at a dog show, tongue out."
+    author: "Wojciech Pędzich"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bernardyn,_2021.jpg"
+    position: center
+  - image: "../../assets/breeds/saint-bernard-4.jpg"
+    alt: "Profile of a brown and white Saint Bernard at a dog show, tongue out."
+    author: "Pets Adviser"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Dog_-_side_view_(8109924974).jpg"
+    position: center
 featured: false
 ---
 

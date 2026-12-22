@@ -31,6 +31,28 @@ imageAuthor: "Goldmull"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:A_Yorkshire_Terrier_DSC_5954.jpg"
+gallery:
+  - image: "../../assets/breeds/yorkshire-terrier-2.jpg"
+    alt: "A Yorkshire Terrier with a long gold and steel-blue coat lying on a red surface, a red bow in its topknot."
+    author: "Dmitry Kalinin"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Adult_Yorkie.jpg"
+    position: center
+  - image: "../../assets/breeds/yorkshire-terrier-3.jpg"
+    alt: "A Yorkshire Terrier sniffing dry grass outdoors, steel-blue and tan coat."
+    author: "Triple Tri"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_yorkie.jpg"
+    position: center
+  - image: "../../assets/breeds/yorkshire-terrier-4.jpg"
+    alt: "Close-up of a young Yorkshire Terrier resting its chin on a reflective surface."
+    author: "Lee Ann Ratledge"
+    license: "CC BY 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Yorkshire_Terrier_Face_-_Knoxville,_Tennessee_-_June_3,_2004.jpg"
+    position: center
 featured: false
 ---
 

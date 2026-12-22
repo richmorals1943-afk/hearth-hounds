@@ -33,6 +33,28 @@ imageAuthor: "Harpagornis"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:White_Toy_poodle.jpg"
+gallery:
+  - image: "../../assets/breeds/toy-poodle-2.jpg"
+    alt: "A gold Toy Poodle lying on a bed, facing the camera."
+    author: "Laliv g"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Gold_Poodle.jpg"
+    position: center
+  - image: "../../assets/breeds/toy-poodle-3.jpg"
+    alt: "A red Toy Poodle jumping off a yellow stool indoors."
+    author: "Yasuhiko Ito"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Toy_Poodle_Chocolat_(3128772945).jpg"
+    position: center
+  - image: "../../assets/breeds/toy-poodle-4.jpg"
+    alt: "A red Toy Poodle standing on pavement in a blue shirt, green checkered pants, and a cap."
+    author: "Basile Morin"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Toy_Poodle_wearing_clothes_in_Tokyo.jpg"
+    position: center
 featured: false
 ---
 

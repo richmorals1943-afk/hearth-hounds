@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:2011-04-02_a_Shiba_Inu_in_Japan.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/shiba-inu-2.jpg"
+    alt: "A cream Shiba Inu standing in profile on grass, tail curled."
+    author: "Dllu"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Cream_shiba_inu_dllu.jpg"
+    position: center
+  - image: "../../assets/breeds/shiba-inu-3.jpg"
+    alt: "A red Shiba Inu running on a dirt path, tongue out, wearing a red harness."
+    author: "whity"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:2020-09-22_Shiba_Inu_running.jpg"
+    position: center
+  - image: "../../assets/breeds/shiba-inu-4.jpg"
+    alt: "Close-up of a black and tan Shiba Inu looking up at the camera."
+    author: "Takashi Hososhima"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Cute_dog_in_Senkouji-temple,_Kyoto_(10914461563).jpg"
+    position: "50% 20%"
 featured: false
 ---
 

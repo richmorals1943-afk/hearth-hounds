@@ -31,6 +31,28 @@ imageAuthor: "Sciencia58"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Griffon_-_Vorstehhund_im_Garten.jpg"
+gallery:
+  - image: "../../assets/breeds/wirehaired-pointing-griffon-2.jpg"
+    alt: "A gray and brown Wirehaired Pointing Griffon standing in profile on a dirt path."
+    author: "Liv klesta"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Griffon_dog.jpg"
+    position: center
+  - image: "../../assets/breeds/wirehaired-pointing-griffon-3.jpg"
+    alt: "A brown and gray Wirehaired Pointing Griffon sitting on grass, facing the camera."
+    author: "Clem09082000"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Griffon_d%27arr%C3%AAt_%C3%A0_poils_dur_Korthals.jpg"
+    position: "50% 20%"
+  - image: "../../assets/breeds/wirehaired-pointing-griffon-4.jpg"
+    alt: "A liver-roan Wirehaired Pointing Griffon standing in profile at a dog show."
+    author: "Pleple2000"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Gryfon_Korthalsa_j66.jpg"
+    position: center
 featured: false
 ---
 

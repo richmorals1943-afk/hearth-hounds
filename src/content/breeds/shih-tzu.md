@@ -33,6 +33,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Shih_Tzu_at_Easton_Lodge_Gardens_open_day,_Little_Easton,_Essex,_England_02.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/shih-tzu-2.jpg"
+    alt: "A gold and white Shih Tzu standing on a dirt path, wearing a black leash."
+    author: "claralieu"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Shih_Tzu_Reference_-14.jpg"
+    position: center
+  - image: "../../assets/breeds/shih-tzu-3.jpg"
+    alt: "A white and tan Shih Tzu in a short pet clip on grass, looking up at the camera."
+    author: "Enoch Leung"
+    license: "CC BY-SA 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:I,_Dog,_Am_Adorable.jpg"
+    position: center
+  - image: "../../assets/breeds/shih-tzu-4.jpg"
+    alt: "A golden Shih Tzu standing on a gravel path, tongue out, coat blowing sideways."
+    author: "H.A.W.C 101"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Shih_Tzu_(Dog_Walk).jpg"
+    position: center
 featured: false
 ---
 

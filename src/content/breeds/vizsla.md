@@ -31,6 +31,28 @@ imageAuthor: "Markgraf1508"
 imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Magyar_Vizsla_male_1_year_old_dog_in_forest.jpg"
+gallery:
+  - image: "../../assets/breeds/vizsla-2.jpg"
+    alt: "Close-up of a rust-colored Vizsla looking at the camera, wearing a dark collar."
+    author: "State Farm"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:An_Hungarian_Vizsla.jpg"
+    position: center
+  - image: "../../assets/breeds/vizsla-3.jpg"
+    alt: "A young rust Vizsla standing on sand, wearing a green collar."
+    author: "Darrel Birkett"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Hungarian_Vizsla.jpg"
+    position: center
+  - image: "../../assets/breeds/vizsla-4.jpg"
+    alt: "A rust Vizsla standing in profile on a red show carpet."
+    author: "Svenska Mässan"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:BIR_Grupp_7-_UNGERSK_VIZSLA,_KORTH%C3%85RIG,_Malomk%C3%B6zi_Kakao_(23643690974).jpg"
+    position: center
 featured: false
 ---
 
