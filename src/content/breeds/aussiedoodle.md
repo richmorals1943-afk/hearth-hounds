@@ -35,12 +35,12 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Thor,_2021_(51256377380
 imagePosition: top
 gallery:
   - image: "../../assets/breeds/aussiedoodle-2.jpg"
-    alt: "A brown and white Aussiedoodle puppy lying on a wooden deck, looking up."
+    alt: "A brown and white Aussiedoodle puppy sitting on a wooden deck in front of a slat fence."
     author: "Nsartor"
     license: "CC BY-SA 4.0"
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:CannoliAtGate.jpg"
-    position: "center"
+    position: "50% 22%"
 featured: false
 kind: mix
 parents:
