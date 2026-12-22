@@ -56,17 +56,17 @@ parents:
     slug: poodle
 ---
 
-A Sheepadoodle is an [Old English Sheepdog](/breeds/old-english-sheepdog/) crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. People picture a shaggy, friendly dog that sheds less than a Bobtail. The coat still needs a plan.
+A Sheepadoodle is an [Old English Sheepdog](/breeds/old-english-sheepdog/) crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. People picture a shaggy, friendly dog that sheds less than a Bobtail. The coat still needs a real plan.
 
 Sellers use size words that are not a standard. A mini, from a [Miniature Poodle](/breeds/miniature-poodle/), is often much smaller. The numbers on this page are the larger dog, usually from a [Standard Poodle](/breeds/poodle/): about 50 to 80 pounds and about 18 to 24 inches. Ask which Poodle was used.
 
 ## At home
 
-Many are friendly and want to be in the room. They can be bouncy as youngsters. Older children who do not climb a large dog do well. A harsh tone lands harder than it needs to.
+Many are friendly and want to stay in the room with you. Youngsters can be bouncy, and some will try to herd the kids. Older children who do not climb on a large dog do well. A calm lesson works better than a sharp voice.
 
 ## Exercise
 
-A daily walk and some play fit most adults. They are not a Border Collie, and they are not a stuffed toy. A bored young one will invent a job. Heat is worth respecting under a heavy coat.
+A daily walk and some play fit most adults. Young dogs still have herding bounce, so a bored one will find its own entertainment. Heat is hard under a heavy coat. Walk early in summer.
 
 ## Coat
 

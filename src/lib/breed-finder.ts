@@ -121,7 +121,7 @@ function explain(breed: QuizBreed, answers: Answers): { why: string; caveat: str
   }
 
   const why = fits.length
-    ? `Lines up on ${joinAnd(fits)}.`
+    ? `Matches ${joinAnd(fits)}.`
     : "Closer than the rest of the list, even where a preference doesn't match.";
 
   const notes: string[] = [];

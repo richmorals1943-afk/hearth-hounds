@@ -1,6 +1,6 @@
 ---
 name: "Chorkie"
-summary: "A Chihuahua and Yorkshire Terrier mix, usually a tiny companion. Alert and bold, and easy to injure. The coat may be smooth or silky, and it is not a stuffed toy."
+summary: "A Chihuahua and Yorkshire Terrier mix, usually a tiny companion. Alert and bold, and easy to injure. The coat may be smooth or silky."
 group: "mixed"
 size: "small"
 weightLbs:
@@ -69,11 +69,11 @@ Adults are often about 4 to 10 pounds and about 6 to 9 inches. Those are commonl
 
 ## At home
 
-They are often alert and devoted to their people. Many bark at the hallway. They are a poor match for a house of toddlers. A dog this small is easy to drop, step on, or hug too hard. Older children who can be gentle do fine.
+They are often alert and devoted to their people. Many bark at the hallway. They are a poor fit for toddlers. A dropped Chorkie is a veterinary visit. Older children who sit down to say hello do better.
 
 ## Exercise
 
-A short walk and play on the floor are a full day. They still need to get out of the house. Watch the weather. A tiny dog gets cold.
+Two short walks and some play on the floor cover a normal day. They still need to get outside. In cold weather a coat helps, especially on a smooth-coated dog. Hot pavement can burn a chest that sits close to the ground.
 
 ## Coat
 

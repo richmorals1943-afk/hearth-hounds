@@ -64,18 +64,18 @@ parents:
     slug: poodle
 ---
 
-A Bordoodle is a [Border Collie](/breeds/border-collie/) crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. The herding part does not wash out because the coat is curly.
+A Bordoodle is a [Border Collie](/breeds/border-collie/) crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. A curly coat does not cancel the Border Collie mind.
 
 Sellers use size words that are not a standard. A mini, from a [Miniature Poodle](/breeds/miniature-poodle/), is often smaller. The numbers on this page are a common adult range, often from a [Standard Poodle](/breeds/poodle/) or a larger Miniature: about 25 to 55 pounds and about 16 to 22 inches. Ask which Poodle was used.
 
 ## At home
 
-They bond hard and notice everything. Herding shows up as nipping heels and staring at movement. Older kids, and someone who has already lived with a dog, do better. They are a lot for a first home that pictured a fluffy doodle.
+They are smart, and that is not the same as easy. A Bordoodle with nothing to do may nip heels, stare at movement, or chase the children. They are usually sensitive, so hard corrections go badly. Older kids, and someone who has already lived with a dog, do better. They are a lot for a first home that pictured a fluffy doodle.
 
 ## Exercise
 
-Plan on a long outing and a job, most days. A walk is the minimum. Training, fetch, or a sport keeps the peace in the house. A yard is not exercise unless you go out with them.
+A walk around the block does not finish the day. Plan a long outing plus something to solve, such as fetch with rules, scent work, or a sport. A fenced yard is not a substitute.
 
 ## Coat
 
-The coat may be curly, wavy, or closer to a Border Collie's jacket. Brushing and clips matter more when the coat is curly. Some curly dogs drop less hair. Some do not. No generation is hypoallergenic or non-shedding.
+The coat may be curly, wavy, or closer to a Border Collie's. Brushing and clips matter more when the hair is curly. Some curly dogs drop less hair, and some do not. No coat here is hypoallergenic.
