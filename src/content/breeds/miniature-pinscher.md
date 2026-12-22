@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Adult_female_miniature_pinscher_01.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/miniature-pinscher-2.jpg"
+    alt: "A black and tan Miniature Pinscher standing on a path covered in dry leaves."
+    author: "Matthew T Rader"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Adult_Male_Miniature_Pinscher.jpg"
+    position: "50% 22%"
+  - image: "../../assets/breeds/miniature-pinscher-3.jpg"
+    alt: "Close-up of a red Miniature Pinscher looking to the side outdoors."
+    author: "Wikirulespro"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Pinscher_miniatura_hembra.jpg"
+    position: "center"
+  - image: "../../assets/breeds/miniature-pinscher-4.jpg"
+    alt: "A black and tan Miniature Pinscher standing on a large rock outdoors."
+    author: "Annieiscool84"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Miniature_Pinscher_Murphy.jpg"
+    position: "50% 20%"
 featured: false
 ---
 

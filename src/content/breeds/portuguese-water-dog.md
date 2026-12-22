@@ -33,6 +33,28 @@ imageLicense: "CC BY-SA 3.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:PepperPWD.JPG"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/portuguese-water-dog-2.jpg"
+    alt: "A white Portuguese Water Dog standing on a leaf-covered woodland path."
+    author: "Schorle"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Portugiesischer_Wasserhund_wei%C3%9F.JPG"
+    position: "center"
+  - image: "../../assets/breeds/portuguese-water-dog-3.jpg"
+    alt: "A black Portuguese Water Dog jumping over an agility hurdle."
+    author: "Ron Armstrong"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Portuguese_Water_Dog_agility.jpg"
+    position: "center"
+  - image: "../../assets/breeds/portuguese-water-dog-4.jpg"
+    alt: "Close-up of a dark brown Portuguese Water Dog looking upward."
+    author: "JoeRoss1993"
+    license: "Public domain"
+    licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-self"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Benson_3.JPG"
+    position: "center"
 featured: false
 ---
 

@@ -32,6 +32,28 @@ imageLicense: "CC BY-SA 4.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Elkhound2020.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/norwegian-elkhound-2.jpg"
+    alt: "Close-up of a gray Norwegian Elkhound standing in a grassy yard."
+    author: "Jon-Eric Melsæter"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Norwegian_Elkhound2.jpg"
+    position: "50% 28%"
+  - image: "../../assets/breeds/norwegian-elkhound-3.jpg"
+    alt: "A gray Norwegian Elkhound standing on a rocky riverbank."
+    author: "Dmitry Guskov"
+    license: "Public domain"
+    licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-self"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Norwegian_Elkhound_1.jpg"
+    position: "center"
+  - image: "../../assets/breeds/norwegian-elkhound-4.jpg"
+    alt: "A gray Norwegian Elkhound with a curled tail standing on grass."
+    author: "Canarian"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:NorwegianElkGrey1.jpg"
+    position: "50% 35%"
 featured: false
 ---
 
