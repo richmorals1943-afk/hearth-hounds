@@ -64,18 +64,18 @@ parents:
     slug: beagle
 ---
 
-A Puggle is a [Pug](/breeds/pug/) crossed with a [Beagle](/breeds/beagle/). It is a mixed breed. The AKC does not recognize it. People picture a smaller, easier hound with a Pug's comic face. The nose and the appetite often stay.
+A Puggle is a [Pug](/breeds/pug/) crossed with a [Beagle](/breeds/beagle/). It is a mixed breed. The AKC does not recognize it. People picture a compact companion with a Pug's comic face. The Beagle nose and the appetite often stay.
 
-Adults are often about 15 to 30 pounds and about 10 to 15 inches. Those are commonly reported ranges, not a standard. Ask what both parents weigh. A Beagle-heavy dog can be closer to a Beagle in size and voice.
+Adults are often about 15 to 30 pounds and about 10 to 15 inches. Those are commonly reported ranges, not a standard. Ask what both parents weigh. A dog that takes after the Beagle can be closer to a Beagle in size and voice.
 
 ## At home
 
-Many are friendly and playful with people. Children who are gentle do well. A Beagle bay or a Pug snore can both show up. Left alone with a scent, a lot of them stop listening.
+Many are friendly and playful. Children who are gentle do well. You may get a Beagle bay, a Pug snore, or both. Leave one alone with a smell to follow, and recall often goes out the window.
 
 ## Exercise
 
-A daily walk and some play cover most days. Heat is a limit when the muzzle is short. Keep the dog lean. A bored one will follow its nose or raid the kitchen.
+A daily walk and some play cover most days. Heat is a limit when the muzzle is short. Keep the dog lean. A bored Puggle will follow its nose or raid the kitchen.
 
 ## Coat
 
-The coat is short and sheds more than people expect. A weekly brush is usually enough. Wipe the face folds if the Pug side left any. This is not a low-shed dog.
+The coat is short and sheds more than people expect. A weekly brush is usually enough. Wipe the face folds if the Pug side left any. Shedding is heavy.

@@ -69,11 +69,11 @@ A [Toy](/breeds/toy-poodle/) or [Miniature Poodle](/breeds/miniature-poodle/) pa
 
 ## At home
 
-They tend to be bright and attached to their people. Many do well with children who are not rough. The Schnauzer side can mean barking at the hallway. Short, cheerful lessons work better than a loud correction.
+They tend to be bright and attached to their people. Many do well with children who are not rough. A lot of them bark at the hallway, the way a Schnauzer does. Short, cheerful lessons work better than a loud correction.
 
 ## Exercise
 
-A daily walk and some play cover most days. They have more terrier in them than a lap doodle does. A bored one will invent a job, and that job is often noise.
+A daily walk and some play cover most days. This is still a terrier mix, busier than a lap dog. Skip the outing and the barking gets louder.
 
 ## Coat
 

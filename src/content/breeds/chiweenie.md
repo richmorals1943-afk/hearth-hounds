@@ -64,13 +64,13 @@ parents:
     slug: dachshund
 ---
 
-A Chiweenie is a [Chihuahua](/breeds/chihuahua/) crossed with a [Dachshund](/breeds/dachshund/). It is a mixed breed. The AKC does not recognize it. The body can be closer to either parent: a tiny Chihuahua outline, or a longer Dachshund back on short legs.
+A Chiweenie is a [Chihuahua](/breeds/chihuahua/) crossed with a [Dachshund](/breeds/dachshund/). It is a mixed breed. The AKC does not recognize it. The body can look more like a tiny Chihuahua, or like a Dachshund with a longer back on short legs.
 
 Adults are often about 5 to 15 pounds and about 6 to 10 inches. Those are commonly reported ranges, not a standard. A Miniature Dachshund parent keeps the dog smaller. A Standard Dachshund parent can make a heavier dog. Ask what both parents weigh. The coat may be smooth, long, or wiry.
 
 ## At home
 
-They are often bold and devoted to one or two people. They are a poor match for a house of toddlers. A dog this small is easy to drop or step on. Older children who can be gentle do fine. Many bark at the hallway.
+They are often bold and devoted to one or two people. Many bark at the hallway. Toddlers and a long back are a poor mix. Being picked up wrong, or racing off a couch, is how a small dog gets hurt. Older children who can be gentle do fine.
 
 ## Exercise
 
@@ -78,4 +78,4 @@ A short walk and some play cover most days. Skip the jumps off furniture. A ramp
 
 ## Coat
 
-Grooming depends on the coat. A smooth coat is a weekly brush. A long coat needs more. Either way, this is not a doodle, and it is not hypoallergenic.
+Grooming depends on the coat. A smooth coat is a weekly brush. A long or wiry coat needs more. None of those coats is hypoallergenic.

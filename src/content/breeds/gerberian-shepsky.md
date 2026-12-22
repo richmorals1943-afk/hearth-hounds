@@ -24,7 +24,7 @@ goodWithKids: true
 shedding: "heavy"
 healthNotes: >
   There is no kennel-club standard. Ask about hips, elbows, and degenerative myelopathy from the German Shepherd side, and about eyes from the Husky side.
-  Everyday trouble is boredom, heat, and a fence the dog has already studied. This is general background, not a diagnosis.
+  Boredom, heat, and a weak fence cause most of the everyday trouble. This is general background, not a diagnosis.
 image: "../../assets/breeds/gerberian-shepsky.jpg"
 imageAlt: "A cream Gerberian Shepsky with blue eyes standing in front of an FBI building, wearing a black vest."
 imageAuthor: "FBI"
@@ -69,11 +69,11 @@ Adults are often about 45 to 80 pounds and about 21 to 26 inches. Those are comm
 
 ## At home
 
-They are often loyal and also independent. Coming when called can be a Husky problem in a larger body. Many do well with children who are not rough. They need training on purpose. A bored one will invent a job, and that job may be the fence.
+They are often loyal to their people and still independent. Coming when called can fail once something more interesting shows up. Many do well with children who are not rough. They need daily training. A bored dog will dig, patrol, or test the fence.
 
 ## Exercise
 
-Plan on a long outing most days, plus something to do with their brains. A yard is not exercise unless you go out with them. Secure fencing matters. Heat is a limit. This is a northern coat.
+Plan on a long outing most days, plus something to do with their brains. A yard only counts if you go out with them. Secure fencing matters. Heat is a limit, because this is a northern coat.
 
 ## Coat
 

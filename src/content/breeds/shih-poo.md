@@ -70,12 +70,12 @@ A [Toy Poodle](/breeds/toy-poodle/) parent tends toward the smaller end, often a
 
 ## At home
 
-They are generally affectionate and many follow a person from room to room. Children who are soft with a small dog do well. A toddler who grabs is a different story. Left alone all day, a lot of them fret.
+They want to be in the room with someone. Children who are soft with a small dog do well. Rough play can hurt them, so a toddler who grabs is a problem. House training can take longer than people expect. Left alone all day, a lot of them fret.
 
 ## Exercise
 
-A daily walk and some play in the house cover an ordinary day. Heat is a limit when the muzzle is short. Short training games suit them.
+A daily walk and some play in the house cover an ordinary day. Heat is a limit when the muzzle is short, so skip the midday sidewalk in summer. Short training games suit them.
 
 ## Coat
 
-Wavy, curly, or closer to a Shih Tzu's longer jacket. It mats if you skip it. Brush several times a week and keep a groomer on a schedule. Hair over the eyes needs a trim or a tie. A coat that holds hair often sheds less. That is not hypoallergenic.
+The coat may be wavy, curly, or closer to a Shih Tzu's longer jacket. It mats if you skip it. Brush several times a week and keep a groomer on a schedule. Hair over the eyes needs a trim or a tie. A coat that holds hair often sheds less. That is not hypoallergenic.

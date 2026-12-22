@@ -56,10 +56,10 @@ const crumbs = [
     <p class="eyebrow">Quiz</p>
     <h1>Breed Finder</h1>
     <p class="lede">
-      Five questions, then up to five of the closest dogs in this guide, including
-      mixed breeds. A mix is labeled, and a curly coat is not a promise about
-      shedding or allergies. The answers stay in your browser. Nothing is sent
-      to us. You can change a choice without reloading the page.
+      Five questions, then up to five of the closest dogs in this guide,
+      including mixed breeds. A mix is labeled. A curly coat is not a promise
+      about shedding or allergies. Your answers stay in the browser. Nothing is
+      sent to us, and you can change a choice without reloading the page.
     </p>
   </header>
 
@@ -108,9 +108,9 @@ const crumbs = [
         key: "energy",
         prompt: "How much exercise can you give most days?",
         options: [
-          { value: "low", label: "Low. Chill walks." },
+          { value: "low", label: "Low. Easy walks." },
           { value: "moderate", label: "Moderate. Daily play." },
-          { value: "high", label: "High. Active adventures." },
+          { value: "high", label: "High. Long outings most days." },
           { value: "any", label: "No preference" },
         ],
       },
@@ -128,7 +128,7 @@ const crumbs = [
         key: "shedding",
         prompt: "How do you feel about shedding and grooming?",
         options: [
-          { value: "low", label: "Low-shedding preferred" },
+          { value: "low", label: "I'd rather have less shedding" },
           { value: "moderate", label: "Moderate is fine" },
           { value: "heavy", label: "Heavy shedding doesn't bother me" },
           { value: "any", label: "No preference" },
@@ -139,7 +139,7 @@ const crumbs = [
         prompt: "Who is this dog for?",
         options: [
           { value: "first", label: "First-time owner, or a family that wants an easygoing dog" },
-          { value: "experienced", label: "Experienced owner, fine with working or guarding breeds" },
+          { value: "experienced", label: "Experienced owner, fine with a working or guarding breed" },
           { value: "any", label: "No preference" },
         ],
       },
@@ -189,7 +189,7 @@ const crumbs = [
           : showingEveryDogOfThatSize && count < 5
             ? count === 1
               ? "Only one breed in this guide is that size, so this is the match. It is not a promise about a particular puppy."
-              : `Only ${count} ${sizeWord} breeds are in this guide, so these are all of them. They're ordered by the rest of your answers, not padded with other sizes.`
+              : `Only ${count} ${sizeWord} breeds are in this guide, so these are all of them. They're ordered by the rest of your answers. Other sizes are left off.`
             : "These are the closest dogs in this guide, not a promise about a particular puppy.";
 
       resultsEl.append(el("h2", undefined, heading), el("p", "lede", lede));
