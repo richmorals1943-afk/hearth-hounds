@@ -38,7 +38,7 @@ gallery:
     license: "CC BY 2.0"
     licenseUrl: "https://creativecommons.org/licenses/by/2.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Crufts_2019-_NEC,_Birmingham-_08-March_2019_-_46416360625.jpg"
-    position: "top"
+    position: "50% 12%"
   - image: "../../assets/breeds/old-english-sheepdog-3.jpg"
     alt: "Close-up of a white Old English Sheepdog with a black nose outdoors."
     author: "Meredith Bannan"
