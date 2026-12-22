@@ -47,11 +47,11 @@ gallery:
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Bernardyn,_2021.jpg"
     position: center
   - image: "../../assets/breeds/saint-bernard-4.jpg"
-    alt: "Profile close-up of a brown and white Saint Bernard outdoors."
-    author: "Cristian Bortes"
+    alt: "Profile of a brown and white Saint Bernard at a dog show, tongue out."
+    author: "Pets Adviser"
     license: "CC BY 2.0"
     licenseUrl: "https://creativecommons.org/licenses/by/2.0"
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:HiperParada_animalelor_la_CORA_(4549100180).jpg"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Dog_-_side_view_(8109924974).jpg"
     position: center
 featured: false
 ---

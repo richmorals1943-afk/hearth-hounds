@@ -54,7 +54,7 @@ gallery:
     license: "CC BY 4.0"
     licenseUrl: "https://creativecommons.org/licenses/by/4.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:C.I.B.-J_SID_A_SLOTH_AS_FRIEND_aka_KENZO.jpg"
-    position: center
+    position: "50% 20%"
 featured: false
 ---
 

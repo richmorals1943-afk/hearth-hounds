@@ -35,12 +35,12 @@ imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Black_%26_Tan_Tibetan_M
 imagePosition: top
 gallery:
   - image: "../../assets/breeds/tibetan-mastiff-2.jpg"
-    alt: "Close-up profile of a black and tan Tibetan Mastiff, tongue out."
+    alt: "Close-up profile of a black and tan Tibetan Mastiff."
     author: "adam w"
     license: "CC BY 2.0"
     licenseUrl: "https://creativecommons.org/licenses/by/2.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Crufts_2019-_NEC,_Birmingham-_08-March_2019_-_33455462898.jpg"
-    position: center
+    position: "50% 10%"
   - image: "../../assets/breeds/tibetan-mastiff-3.jpg"
     alt: "A black and tan Tibetan Mastiff standing in profile indoors, tail curled over its back."
     author: "Knuut Nissinen"

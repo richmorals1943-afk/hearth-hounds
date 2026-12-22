@@ -53,7 +53,7 @@ gallery:
     license: "CC BY-SA 2.0"
     licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Cute_dog_in_Senkouji-temple,_Kyoto_(10914461563).jpg"
-    position: center
+    position: "50% 20%"
 featured: false
 ---
 

@@ -39,7 +39,7 @@ gallery:
     license: "CC BY-SA 4.0"
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Scottish_Terrier_160501.png"
-    position: "50% 20%"
+    position: top
   - image: "../../assets/breeds/scottish-terrier-3.jpg"
     alt: "A wheaten Scottish Terrier standing in profile on a show table."
     author: "Pleple2000"

@@ -52,7 +52,7 @@ gallery:
     license: "CC BY-SA 4.0"
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:11.10.2015_Samoyed_(cropped).jpg"
-    position: center
+    position: top
 featured: false
 ---
 

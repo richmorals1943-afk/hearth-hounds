@@ -39,7 +39,7 @@ gallery:
     license: "CC BY-SA 4.0"
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Wheaten_Terrier_in_snow.jpg"
-    position: center
+    position: top
   - image: "../../assets/breeds/soft-coated-wheaten-terrier-3.jpg"
     alt: "A pale Soft Coated Wheaten Terrier standing on a porch step in front of a glass door."
     author: "ACBest"

@@ -46,14 +46,14 @@ gallery:
     license: "CC BY 2.0"
     licenseUrl: "https://creativecommons.org/licenses/by/2.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:1A_Westie_in_the_Golden_California_Sun.jpg"
-    position: center
+    position: top
   - image: "../../assets/breeds/west-highland-white-terrier-4.jpg"
     alt: "Close-up of a white West Highland White Terrier sitting indoors, ears upright."
     author: "Cvmontuy"
     license: "CC BY-SA 4.0"
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Laysha_20160824.jpg"
-    position: center
+    position: top
 featured: false
 ---
 

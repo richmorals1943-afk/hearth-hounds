@@ -45,7 +45,7 @@ gallery:
     license: "CC BY-SA 4.0"
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Griffon_d%27arr%C3%AAt_%C3%A0_poils_dur_Korthals.jpg"
-    position: center
+    position: "50% 20%"
   - image: "../../assets/breeds/wirehaired-pointing-griffon-4.jpg"
     alt: "A liver-roan Wirehaired Pointing Griffon standing in profile at a dog show."
     author: "Pleple2000"
