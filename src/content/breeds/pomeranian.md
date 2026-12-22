@@ -33,6 +33,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Pomeranian_orange-sable_Coco.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/pomeranian-2.jpg"
+    alt: "A white Pomeranian running across grass with a ball in its mouth."
+    author: "Joselodos"
+    license: "CC0"
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Happy_white_pomeranian.jpg"
+    position: "center"
+  - image: "../../assets/breeds/pomeranian-3.jpg"
+    alt: "Close-up of an orange Pomeranian looking at the camera indoors."
+    author: "LaLlamaStore"
+    license: "CC BY 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:La_Llama_Fest_Day2_1_(55216637866).jpg"
+    position: "center"
+  - image: "../../assets/breeds/pomeranian-4.jpg"
+    alt: "An orange Pomeranian lying in a gray chair indoors."
+    author: "Natalia King from Austin, Texas, United States"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Dog_watching_Obama_farewell_(32090524052).jpg"
+    position: "center"
 featured: false
 ---
 
