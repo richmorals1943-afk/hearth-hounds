@@ -68,6 +68,8 @@ const BRACHY = new Set([
   "french-bulldog",
   "pekingese",
   "pug",
+  "puggle",
+  "shih-poo",
   "shih-tzu",
 ]);
 
@@ -84,6 +86,7 @@ const WRINKLY = new Set([
   "mastiff",
   "pekingese",
   "pug",
+  "puggle",
 ]);
 
 const SIGHTHOUND = new Set([
@@ -106,6 +109,8 @@ const WATER_DOG = new Set([
 
 const COLD_SENSITIVE = new Set([
   "chihuahua",
+  "chiweenie",
+  "chorkie",
   "greyhound",
   "italian-greyhound",
   "weimaraner",
@@ -115,6 +120,7 @@ const COLD_SENSITIVE = new Set([
 const LONG_BACK = new Set([
   "basset-hound",
   "cardigan-welsh-corgi",
+  "chiweenie",
   "dachshund",
   "pembroke-welsh-corgi",
 ]);
@@ -127,6 +133,7 @@ const FOOD_MOTIVATED = new Set([
   "golden-retriever",
   "labrador-retriever",
   "pug",
+  "puggle",
 ]);
 
 const EAR_CARE = new Set([
@@ -134,6 +141,7 @@ const EAR_CARE = new Set([
   "beagle",
   "bloodhound",
   "cavalier-king-charles-spaniel",
+  "chiweenie",
   "cavapoo",
   "cockapoo",
   "cocker-spaniel",
