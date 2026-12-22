@@ -52,15 +52,15 @@ parents:
 
 A Yorkipoo is a [Yorkshire Terrier](/breeds/yorkshire-terrier/) crossed with a Poodle, almost always a [Toy](/breeds/toy-poodle/) and sometimes a [Miniature](/breeds/miniature-poodle/). It is a mixed breed. The AKC does not recognize it. Some people spell the same dog Yorkiepoo.
 
-A [Toy Poodle](/breeds/toy-poodle/) parent is the usual dog: often about 4 to 10 pounds and about 7 to 10 inches. A [Miniature Poodle](/breeds/miniature-poodle/) parent can push toward 14 pounds and about 12 inches. Those are commonly reported ranges, not a club rule. Ask what both parents weigh.
+A [Toy Poodle](/breeds/toy-poodle/) parent is the usual match: often about 4 to 10 pounds and about 7 to 10 inches. A [Miniature Poodle](/breeds/miniature-poodle/) parent can push toward 14 pounds and about 12 inches. Those are commonly reported ranges, not a club rule. Ask what both parents weigh.
 
 ## At home
 
-They want to be with someone, and many have a Yorkshire Terrier's opinion. They are a poor match for a house of toddlers. A dog this small is easy to drop, step on, or hug too hard. Older children who can be gentle do fine.
+They want to be with someone, and many keep a Yorkshire Terrier's opinions. A lot of them bark as lookout. Toddlers are a poor fit. A dog this small gets hurt when it is dropped or grabbed. Older children who sit down to say hello do better.
 
 ## Exercise
 
-A short walk and play on the floor are a full day. They still need to get out of the house. Watch the weather. A tiny dog gets cold.
+A couple of short walks and some play on the floor cover a normal day. They still need to get outside. Cold weather is hard on a dog this small, so keep the outing short when it is freezing.
 
 ## Coat
 

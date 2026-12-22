@@ -1,6 +1,6 @@
 ---
 name: "Morkie"
-summary: "A Maltese and Yorkshire Terrier mix, usually under 12 pounds. Affectionate and small, with a coat that sheds little and tangles if you treat it like a stuffed animal."
+summary: "A Maltese and Yorkshire Terrier mix, usually under 12 pounds. Affectionate and small, with a coat that sheds little and tangles if you skip the brush."
 group: "mixed"
 size: "small"
 weightLbs:
@@ -70,12 +70,12 @@ Adults are often about 4 to 12 pounds and about 7 to 10 inches. Those are common
 
 ## At home
 
-They want to be with someone. Many are bright and a little bossy about the doorbell. They are a poor match for a house of toddlers. A dog this small is easy to drop, step on, or hug too hard. Older children who can be gentle do fine.
+They usually want to be with someone. Many are bright and bark at the doorbell. They are too small for a house of toddlers. A lot of them nip when they are picked up roughly. Older children who can be gentle do fine. House training takes patience, because the bladder is small.
 
 ## Exercise
 
-A short walk and play on the floor are a full day. They still need to get out of the house. Watch the weather. A tiny dog gets cold.
+Two short walks and some indoor play are a full day for many of them. Watch the weather. A tiny dog gets cold, and a gap in a fence is an easy exit.
 
 ## Coat
 
-Soft, and often long enough to mat if you skip it. Plan on frequent brushing and a clip. Light faces can show tear stains. The coat often sheds less than a double coat. That is not hypoallergenic.
+The coat is soft, and often long enough to mat if you skip it. Plan on frequent brushing and a clip. Light faces can show tear stains. The coat often sheds less than a double coat. That is not hypoallergenic.
