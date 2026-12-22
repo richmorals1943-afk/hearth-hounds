@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:1AKC_Pekingese_Dog_Show_2011.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/pekingese-2.jpg"
+    alt: "A young red Pekingese lying on a blue patterned couch."
+    author: "Hugo.arg"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Pekingese001.JPG"
+    position: "center"
+  - image: "../../assets/breeds/pekingese-3.jpg"
+    alt: "A sable Pekingese lying beside a green ceramic elephant, tongue out."
+    author: "Pets Adviser from Brooklyn, USA"
+    license: "CC BY 2.0"
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Pekingnese_(8109951516).jpg"
+    position: "center"
+  - image: "../../assets/breeds/pekingese-4.jpg"
+    alt: "A red Pekingese lying on a striped armchair indoors."
+    author: "Anees Jillani"
+    license: "CC BY-SA 3.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Pekingese_ve_a_Tendency_to_Dominate.jpg"
+    position: "center"
 featured: false
 ---
 

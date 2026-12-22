@@ -32,6 +32,28 @@ imageLicense: "CC BY 2.0"
 imageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:AKC_Miniature_Schnauzer_Dog_Show_2013.jpg"
 imagePosition: top
+gallery:
+  - image: "../../assets/breeds/miniature-schnauzer-2.jpg"
+    alt: "Close-up of a salt and pepper Miniature Schnauzer holding a coconut in its beard."
+    author: "Ahunter12388"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_(2).jpg"
+    position: "center"
+  - image: "../../assets/breeds/miniature-schnauzer-3.jpg"
+    alt: "A black and silver Miniature Schnauzer sitting on paving stones in a city square."
+    author: "لا روسا"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_00.jpg"
+    position: "50% 48%"
+  - image: "../../assets/breeds/miniature-schnauzer-4.jpg"
+    alt: "A black and white photograph of a Miniature Schnauzer in a coat standing on a cobblestone street."
+    author: "David Adam Kess"
+    license: "CC BY-SA 4.0"
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Author,_david_adam_kess_photography._a_little_dog_walking_on_the_street.jpg"
+    position: "50% 32%"
 featured: false
 ---
 
