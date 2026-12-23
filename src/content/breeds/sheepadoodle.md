@@ -1,6 +1,6 @@
 ---
 name: "Sheepadoodle"
-summary: "An Old English Sheepdog and Poodle mix. Shaggy, people-focused, and a real grooming job. Size follows the Poodle, and a curly coat is not a low-shed promise."
+summary: "An Old English Sheepdog and Poodle mix that is shaggy, people-focused, and demanding to groom. Adult size follows the Poodle parent, and a curly coat is not a promise of low shedding."
 group: "mixed"
 size: "large"
 weightLbs:
@@ -56,18 +56,18 @@ parents:
     slug: poodle
 ---
 
-A Sheepadoodle is an [Old English Sheepdog](/breeds/old-english-sheepdog/) crossed with a Poodle. It is a mixed breed. The AKC does not recognize it. People picture a shaggy, friendly dog that sheds less than a Bobtail. The coat still needs a real plan.
+A Sheepadoodle is an [Old English Sheepdog](/breeds/old-english-sheepdog/) crossed with a Poodle. It is a mixed breed, and the AKC does not recognize it. Many people picture a shaggy, friendly dog that sheds less than a Bobtail. The coat still requires a consistent grooming plan.
 
-Sellers use size words that are not a standard. A mini, from a [Miniature Poodle](/breeds/miniature-poodle/), is often much smaller. The numbers on this page are the larger dog, usually from a [Standard Poodle](/breeds/poodle/): about 50 to 80 pounds and about 18 to 24 inches. Ask which Poodle was used.
+Sellers use size labels that are not a standard. A mini, from a [Miniature Poodle](/breeds/miniature-poodle/), is often much smaller. The figures on this page describe the larger dog, usually from a [Standard Poodle](/breeds/poodle/): about 50 to 80 pounds and about 18 to 24 inches. Ask which Poodle was used.
 
 ## At home
 
-Many are friendly and want to stay in the room with you. Youngsters can be bouncy, and some will try to herd the kids. Older children who do not climb on a large dog do well. A calm lesson works better than a sharp voice.
+Many Sheepadoodles are friendly and prefer to stay in the room with their people. Young dogs can be bouncy, and some will try to herd children. Older children who do not climb on a large dog usually do well. Calm, consistent lessons work better than a sharp voice.
 
 ## Exercise
 
-A daily walk and some play fit most adults. Young dogs still have herding bounce, so a bored one will find its own entertainment. Heat is hard under a heavy coat. Walk early in summer.
+A daily walk and some play suit most adults. Young dogs still carry herding energy, so a bored Sheepadoodle will look for its own activity. Heat is difficult under a heavy coat, and summer walks are easier earlier in the day.
 
 ## Coat
 
-The coat may be wavy, curly, or closer to the Sheepdog. Brushing is a real chore, and a groomer is part of the budget. Hair over the eyes needs a trim or a tie. An F1 often still sheds. No generation is hypoallergenic.
+The coat may be wavy, curly, or closer to the Sheepdog. Brushing takes regular time, and professional grooming belongs in the budget. Hair over the eyes needs a trim or a tie. An F1 often still sheds. No generation is hypoallergenic.

@@ -1,6 +1,6 @@
 ---
 name: "Gerberian Shepsky"
-summary: "A German Shepherd and Siberian Husky mix. Watchful, athletic, and heavy-shedding, with a Husky's independence and a Shepherd's need for a job."
+summary: "A German Shepherd and Siberian Husky mix that is watchful, athletic, and heavy-shedding, with a Husky's independence and a Shepherd's need for work."
 group: "mixed"
 size: "large"
 weightLbs:
@@ -24,7 +24,7 @@ goodWithKids: true
 shedding: "heavy"
 healthNotes: >
   There is no kennel-club standard. Ask about hips, elbows, and degenerative myelopathy from the German Shepherd side, and about eyes from the Husky side.
-  Boredom, heat, and a weak fence cause most of the everyday trouble. This is general background, not a diagnosis.
+  Boredom, heat, and insecure fencing account for much of the everyday trouble. This is general background, not a diagnosis.
 image: "../../assets/breeds/gerberian-shepsky.jpg"
 imageAlt: "A cream Gerberian Shepsky with blue eyes standing in front of an FBI building, wearing a black vest."
 imageAuthor: "FBI"
@@ -63,18 +63,18 @@ parents:
     slug: siberian-husky
 ---
 
-A Gerberian Shepsky is a [German Shepherd](/breeds/german-shepherd/) crossed with a [Siberian Husky](/breeds/siberian-husky/). It is a mixed breed. The AKC does not recognize it. People sometimes shorten the name to Shepsky. Both parents shed, and the mix sheds too.
+A Gerberian Shepsky is a [German Shepherd](/breeds/german-shepherd/) crossed with a [Siberian Husky](/breeds/siberian-husky/). It is a mixed breed, and the AKC does not recognize it. People sometimes shorten the name to Shepsky. Both parents shed, and the mix sheds as well.
 
-Adults are often about 45 to 80 pounds and about 21 to 26 inches. Those are commonly reported ranges, not a standard. Ask what both parents weigh. The look can lean Shepherd or Husky, including erect ears, a mask, and a thick double coat.
+Adults are often about 45 to 80 pounds and about 21 to 26 inches. Those figures are commonly reported ranges, not a standard. Ask what both parents weigh. The appearance can lean Shepherd or Husky, including erect ears, a mask, and a thick double coat.
 
 ## At home
 
-They are often loyal to their people and still independent. Coming when called can fail once something more interesting shows up. Many do well with children who are not rough. They need daily training. A bored dog will dig, patrol, or test the fence.
+Gerberian Shepskies are often loyal to their people and still independent. Recall can fail when something more interesting appears. Many do well with children who are not rough. They need daily training. A bored dog may dig, patrol, or test the fence.
 
 ## Exercise
 
-Plan on a long outing most days, plus something to do with their brains. A yard only counts if you go out with them. Secure fencing matters. Heat is a limit, because this is a northern coat.
+Plan on a long outing most days, plus mental work. A yard is useful only if someone goes out with the dog. Secure fencing matters. Heat is a limit, because this is a northern coat.
 
 ## Coat
 
-The double coat blows seasonally. Brush through the year, and more when the coat dumps. Coat and shedding vary from dog to dog. This mix is not hypoallergenic.
+The double coat sheds seasonally. Brush throughout the year, and more often when the undercoat is released. Coat and shedding vary from dog to dog. This mix is not hypoallergenic.

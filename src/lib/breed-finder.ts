@@ -102,13 +102,13 @@ function isPoorFirstDog(breed: QuizBreed): boolean {
 function explain(breed: QuizBreed, answers: Answers): { why: string; caveat: string } {
   const fits: string[] = [];
 
-  if (answers.size !== "any") fits.push("the size you picked");
+  if (answers.size !== "any") fits.push("the size you selected");
 
   const energy = energyScore(breed.energy, answers.energy);
   if (energy === 3) fits.push("the exercise you can offer");
 
   const shed = shedScore(breed.shedding, answers.shedding);
-  if (shed === 3) fits.push("a shedding level you can live with");
+  if (shed === 3) fits.push("a shedding level that matches your preference");
 
   const space = spaceScore(breed, answers.space);
   if (space === 3) fits.push("the space you described");
@@ -117,12 +117,12 @@ function explain(breed: QuizBreed, answers: Answers): { why: string; caveat: str
   if (answers.experience === "first" && experience !== null && experience >= 2) {
     fits.push("a first home or an easygoing one");
   } else if (answers.experience === "experienced" && experience === 3) {
-    fits.push("an owner who's fine with a more demanding dog");
+    fits.push("an owner comfortable with a more demanding dog");
   }
 
   const why = fits.length
-    ? `Matches ${joinAnd(fits)}.`
-    : "Closer than the rest of the list, even where a preference doesn't match.";
+    ? `This breed matches ${joinAnd(fits)}.`
+    : "This is one of the closer matches, even where a preference does not fully align.";
 
   const notes: string[] = [];
   if (answers.experience === "first" && isPoorFirstDog(breed)) {
@@ -137,12 +137,12 @@ function explain(breed: QuizBreed, answers: Answers): { why: string; caveat: str
   if (answers.space === "apartment" && (breed.size === "large" || breed.energy >= 5)) {
     notes.push("A large or high-drive dog is a tight fit in an apartment.");
   } else if (answers.energy === "low" && breed.energy >= 4) {
-    notes.push("Wants a longer outing than a short daily walk.");
+    notes.push("This breed wants a longer outing than a short daily walk.");
   }
   if (answers.experience === "first" && !breed.goodWithKids && !isPoorFirstDog(breed)) {
-    notes.push("Often better with older kids, and with someone who has already had a dog.");
+    notes.push("Often a better fit with older children, and with someone who has already lived with a dog.");
   } else if (!breed.goodWithKids && answers.experience === "any") {
-    notes.push("Better with older kids than with toddlers.");
+    notes.push("Usually a better match for older children than for toddlers.");
   }
   if (answers.shedding === "low" && breed.shedding === "low" && breed.grooming >= 4) {
     notes.push("Sheds less than most, and the coat still needs regular grooming.");

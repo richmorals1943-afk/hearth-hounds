@@ -1,6 +1,6 @@
 ---
 name: "Chorkie"
-summary: "A Chihuahua and Yorkshire Terrier mix, usually a tiny companion. Alert and bold, and easy to injure. The coat may be smooth or silky."
+summary: "A Chihuahua and Yorkshire Terrier mix, usually a tiny companion that is alert and bold. The dog is easy to injure, and the coat may be smooth or silky."
 group: "mixed"
 size: "small"
 weightLbs:
@@ -63,18 +63,18 @@ parents:
     slug: yorkshire-terrier
 ---
 
-A Chorkie is a [Chihuahua](/breeds/chihuahua/) crossed with a [Yorkshire Terrier](/breeds/yorkshire-terrier/). It is a mixed breed. The AKC does not recognize it. Both parents are toy dogs, so the mix stays small.
+A Chorkie is a [Chihuahua](/breeds/chihuahua/) crossed with a [Yorkshire Terrier](/breeds/yorkshire-terrier/). It is a mixed breed, and the AKC does not recognize it. Both parents are toy dogs, so the mix stays small.
 
-Adults are often about 4 to 10 pounds and about 6 to 9 inches. Those are commonly reported ranges, not a standard. Ask what both parents weigh. The coat may be smooth, like many Chihuahuas, or longer and silkier, like a Yorkshire Terrier.
+Adults are often about 4 to 10 pounds and about 6 to 9 inches. Those figures are commonly reported ranges, not a standard. Ask what both parents weigh. The coat may be smooth, like many Chihuahuas, or longer and silkier, like a Yorkshire Terrier.
 
 ## At home
 
-They are often alert and devoted to their people. Many bark at the hallway. They are a poor fit for toddlers. A dropped Chorkie is a veterinary visit. Older children who sit down to say hello do better.
+Chorkies are often alert and devoted to their people. Many bark at the hallway. They are a poor match for toddlers. A dropped Chorkie often needs veterinary care. Older children who greet the dog calmly, rather than lifting it suddenly, usually do better.
 
 ## Exercise
 
-Two short walks and some play on the floor cover a normal day. They still need to get outside. In cold weather a coat helps, especially on a smooth-coated dog. Hot pavement can burn a chest that sits close to the ground.
+Two short walks and some play on the floor cover a typical day. They still need time outdoors. In cold weather a coat helps, especially on a smooth-coated dog. Hot pavement can burn a chest that sits close to the ground.
 
 ## Coat
 
-A smooth coat is a weekly brush. A longer coat mats if you skip it and may need a clip. Shedding is often light. That is not hypoallergenic.
+A smooth coat needs a weekly brush. A longer coat mats without regular care and may need a clip. Shedding is often light, which is not the same as being hypoallergenic.

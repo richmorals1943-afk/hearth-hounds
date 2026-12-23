@@ -56,10 +56,10 @@ const crumbs = [
     <p class="eyebrow">Quiz</p>
     <h1>Breed Finder</h1>
     <p class="lede">
-      Five questions, then up to five of the closest dogs in this guide,
-      including mixed breeds. A mix is labeled. A curly coat is not a promise
-      about shedding or allergies. Your answers stay in the browser. Nothing is
-      sent to us, and you can change a choice without reloading the page.
+      Answer five questions to see up to five of the closest dogs in this
+      guide, including mixed breeds. Mixed breeds are labeled. A curly coat is
+      not a promise about shedding or allergies. Answers stay in the browser,
+      nothing is sent to us, and a choice can be changed without reloading the page.
     </p>
   </header>
 
@@ -108,9 +108,9 @@ const crumbs = [
         key: "energy",
         prompt: "How much exercise can you give most days?",
         options: [
-          { value: "low", label: "Low. Easy walks." },
-          { value: "moderate", label: "Moderate. Daily play." },
-          { value: "high", label: "High. Long outings most days." },
+          { value: "low", label: "Low. Short, easy walks." },
+          { value: "moderate", label: "Moderate. A daily walk and play." },
+          { value: "high", label: "High. Longer outings most days." },
           { value: "any", label: "No preference" },
         ],
       },
@@ -126,11 +126,11 @@ const crumbs = [
       },
       {
         key: "shedding",
-        prompt: "How do you feel about shedding and grooming?",
+        prompt: "What is your preference for shedding and grooming?",
         options: [
-          { value: "low", label: "I'd rather have less shedding" },
-          { value: "moderate", label: "Moderate is fine" },
-          { value: "heavy", label: "Heavy shedding doesn't bother me" },
+          { value: "low", label: "Low-shedding preferred" },
+          { value: "moderate", label: "Moderate shedding is acceptable" },
+          { value: "heavy", label: "Heavy shedding is acceptable" },
           { value: "any", label: "No preference" },
         ],
       },
@@ -139,7 +139,7 @@ const crumbs = [
         prompt: "Who is this dog for?",
         options: [
           { value: "first", label: "First-time owner, or a family that wants an easygoing dog" },
-          { value: "experienced", label: "Experienced owner, fine with a working or guarding breed" },
+          { value: "experienced", label: "Experienced owner, comfortable with a working or guarding breed" },
           { value: "any", label: "No preference" },
         ],
       },
@@ -189,7 +189,7 @@ const crumbs = [
           : showingEveryDogOfThatSize && count < 5
             ? count === 1
               ? "Only one breed in this guide is that size, so this is the match. It is not a promise about a particular puppy."
-              : `Only ${count} ${sizeWord} breeds are in this guide, so these are all of them. They're ordered by the rest of your answers. Other sizes are left off.`
+              : `Only ${count} ${sizeWord} breeds are in this guide, so these are all of them. They are ordered by the rest of your answers. Other sizes are left off.`
             : "These are the closest dogs in this guide, not a promise about a particular puppy.";
 
       resultsEl.append(el("h2", undefined, heading), el("p", "lede", lede));
@@ -290,7 +290,7 @@ const crumbs = [
       quizEl.replaceChildren();
       mode = "edit";
       quizEl.append(el("h2", undefined, "Adjust your answers"));
-      quizEl.append(el("p", undefined, "Change any line, then update the matches."));
+      quizEl.append(el("p", undefined, "Change any answer, then update the matches."));
 
       questions.forEach((question) => {
         const field = el("fieldset", "finder-field");
