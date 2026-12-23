@@ -79,7 +79,7 @@ An `.astro` file has two parts:
 1. The top, between the two `---` fences, is code that runs when the site is built. It prepares data. It does not run in the visitor's browser.
 2. The rest is HTML. `{someValue}` drops that value into the page, the same idea as concatenating a variable into a string.
 
-A `<script>` tag, like the one at the bottom of `src/components/BreedBrowser.astro`, is the exception. That code is sent to the browser. The size, group, and type filters hide cards on the page. They do not query a server. Type is All, Purebred, or Mixed.
+A `<script>` tag, like the one at the bottom of `src/components/BreedBrowser.astro`, is the exception. That code is sent to the browser. The search box and the size, group, and type filters hide cards on the page. They do not query a server. Type is All, Purebred, or Mixed. Search matches the breed name, parent breeds on a mix, the group, and alternate names written in the article.
 
 ## Project structure
 

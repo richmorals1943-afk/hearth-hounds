@@ -1,5 +1,5 @@
 ---
-// The full breed list, plus Size and Group filters that run in the browser.
+// The full breed list, plus Size, Group, Type, and search filters that run in the browser.
 //
 // The HTML for every card is already in the page when it loads. The script
 // at the bottom only shows and hides cards. It does not call a server.
@@ -22,50 +22,67 @@ const groupsPresent = GROUPS.filter((group) => breeds.some((breed) => breed.data
 const countLabel = breeds.length === 1 ? "Showing 1 breed" : `Showing ${breeds.length} breeds`;
 ---
 
-<div class="filter-bar">
-  <div class="filter-field">
-    <label for="size-filter">Size</label>
-    <select id="size-filter">
-      <option value="all">All sizes</option>
-      {sizesPresent.map((size) => <option value={size}>{SIZE_LABELS[size]}</option>)}
-    </select>
+<div class="breed-browser">
+  <div class="filter-bar">
+    <div class="filter-field filter-search">
+      <label for="breed-search">Find a breed</label>
+      <input
+        id="breed-search"
+        type="search"
+        name="q"
+        placeholder="Breed name, e.g. Poodle or Husky"
+        autocomplete="off"
+        spellcheck="false"
+      />
+    </div>
+    <div class="filter-field">
+      <label for="size-filter">Size</label>
+      <select id="size-filter">
+        <option value="all">All sizes</option>
+        {sizesPresent.map((size) => <option value={size}>{SIZE_LABELS[size]}</option>)}
+      </select>
+    </div>
+    <div class="filter-field">
+      <label for="group-filter">Group</label>
+      <select id="group-filter">
+        <option value="all">All groups</option>
+        {groupsPresent.map((group) => <option value={group}>{GROUP_LABELS[group]}</option>)}
+      </select>
+    </div>
+    <div class="filter-field">
+      <label for="kind-filter">Type</label>
+      <select id="kind-filter">
+        <option value="all">All</option>
+        <option value="purebred">Purebred</option>
+        <option value="mix">Mixed</option>
+      </select>
+    </div>
+    <button type="button" id="reset-filters" class="text-button">Clear filters</button>
   </div>
-  <div class="filter-field">
-    <label for="group-filter">Group</label>
-    <select id="group-filter">
-      <option value="all">All groups</option>
-      {groupsPresent.map((group) => <option value={group}>{GROUP_LABELS[group]}</option>)}
-    </select>
-  </div>
-  <div class="filter-field">
-    <label for="kind-filter">Type</label>
-    <select id="kind-filter">
-      <option value="all">All</option>
-      <option value="purebred">Purebred</option>
-      <option value="mix">Mixed</option>
-    </select>
-  </div>
-  <button type="button" id="reset-filters" class="text-button">Clear filters</button>
+
+  <p id="breed-count" class="result-count" aria-live="polite">{countLabel}</p>
+  <p id="filter-empty" class="filter-empty" hidden>
+    No breeds match those filters. Clear the filters to see the full list.
+  </p>
+
+  <ul class="breed-grid">
+    {breeds.map((breed) => <BreedCard breed={breed} heading="h2" />)}
+  </ul>
+
+  <noscript>
+    <p class="noscript-note">Filters and search use JavaScript. Without it, every breed stays on the page.</p>
+  </noscript>
 </div>
-
-<p id="breed-count" class="result-count" aria-live="polite">{countLabel}</p>
-<p id="filter-empty" class="filter-empty" hidden>
-  No breeds match those filters. Clear the filters to see the full list.
-</p>
-
-<ul class="breed-grid">
-  {breeds.map((breed) => <BreedCard breed={breed} heading="h2" />)}
-</ul>
-
-<noscript>
-  <p class="noscript-note">Filters use JavaScript. Without it, every breed stays on the page.</p>
-</noscript>
 
 <script>
   // This block runs in the browser, after the HTML exists.
   // It cannot see the `breeds` variable from the frontmatter above.
-  // Each card already has data-size, data-group, and data-kind printed into the HTML.
+  // Each card already has data-size, data-group, data-kind, and data-search
+  // printed into the HTML.
 
+  import { matchesSearch } from "../lib/breed-search";
+
+  const searchInput = document.querySelector<HTMLInputElement>("#breed-search");
   const sizeSelect = document.querySelector<HTMLSelectElement>("#size-filter");
   const groupSelect = document.querySelector<HTMLSelectElement>("#group-filter");
   const kindSelect = document.querySelector<HTMLSelectElement>("#kind-filter");
@@ -74,36 +91,53 @@ const countLabel = breeds.length === 1 ? "Showing 1 breed" : `Showing ${breeds.l
   const empty = document.querySelector<HTMLElement>("#filter-empty");
   const cards = document.querySelectorAll<HTMLElement>("[data-breed-card]");
 
-  function applyFilters(): void {
-    if (!sizeSelect || !groupSelect || !kindSelect || !count || !empty) return;
+  function emptyMessage(query: string, filtersActive: boolean): string {
+    if (query && filtersActive) {
+      return "No breeds match that search and those filters. Clear the filters to see the full list.";
+    }
+    if (query) {
+      return "No breeds match that search. Clear the filters to see the full list.";
+    }
+    return "No breeds match those filters. Clear the filters to see the full list.";
+  }
 
+  function applyFilters(): void {
+    if (!searchInput || !sizeSelect || !groupSelect || !kindSelect || !count || !empty) return;
+
+    const query = searchInput.value;
     const size = sizeSelect.value;
     const group = groupSelect.value;
     const kind = kindSelect.value;
+    const filtersActive = size !== "all" || group !== "all" || kind !== "all";
     let shown = 0;
 
     cards.forEach((card) => {
       const sizeMatches = size === "all" || card.dataset.size === size;
       const groupMatches = group === "all" || card.dataset.group === group;
       const kindMatches = kind === "all" || card.dataset.kind === kind;
-      const visible = sizeMatches && groupMatches && kindMatches;
+      const searchMatches = matchesSearch(card.dataset.search ?? "", query);
+      const visible = sizeMatches && groupMatches && kindMatches && searchMatches;
       card.hidden = !visible;
       if (visible) shown += 1;
     });
 
     count.textContent = shown === 1 ? "Showing 1 breed" : `Showing ${shown} breeds`;
     empty.hidden = shown !== 0;
+    empty.textContent = emptyMessage(query.trim(), filtersActive);
   }
 
+  searchInput?.addEventListener("input", applyFilters);
   sizeSelect?.addEventListener("change", applyFilters);
   groupSelect?.addEventListener("change", applyFilters);
   kindSelect?.addEventListener("change", applyFilters);
   resetButton?.addEventListener("click", () => {
-    if (!sizeSelect || !groupSelect || !kindSelect) return;
+    if (!searchInput || !sizeSelect || !groupSelect || !kindSelect) return;
+    searchInput.value = "";
     sizeSelect.value = "all";
     groupSelect.value = "all";
     kindSelect.value = "all";
     applyFilters();
+    searchInput.focus();
   });
 
   applyFilters();
