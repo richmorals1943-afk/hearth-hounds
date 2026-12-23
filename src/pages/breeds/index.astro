@@ -17,7 +17,7 @@ const breeds = sortByName(
 
 <BaseLayout
   title="All breeds"
-  description="Browse the Dogbreed Facts field guide. Filter by size, by group, or by purebred versus mixed."
+  description="Browse the Dogbreed Facts field guide. Search by breed name, or filter by size, by group, or by purebred versus mixed."
   crumbs={crumbs}
 >
   <header class="page-intro">
@@ -28,8 +28,8 @@ const breeds = sortByName(
       Every breed uses the same set of facts, so the cards can be compared
       side by side. Size on this page is a sorting category: small, medium, or
       large. The weight range on each breed page is the more precise figure.
-      Mixed breeds carry a badge because they are not AKC-recognized. Use the
-      type filter to show only purebreds, or only mixes.
+      Mixed breeds carry a badge because they are not AKC-recognized. Search
+      by name, or use the type filter to show only purebreds, or only mixes.
     </p>
   </header>
   <BreedBrowser breeds={breeds} />
