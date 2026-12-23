@@ -1,6 +1,6 @@
 ---
 name: "Morkie"
-summary: "A Maltese and Yorkshire Terrier mix, usually under 12 pounds. Affectionate and small, with a coat that sheds little and tangles if you skip the brush."
+summary: "A Maltese and Yorkshire Terrier mix, usually under 12 pounds. Affectionate and small, with a coat that sheds little and tangles without regular brushing."
 group: "mixed"
 size: "small"
 weightLbs:
@@ -64,18 +64,18 @@ parents:
     slug: yorkshire-terrier
 ---
 
-A Morkie is a [Maltese](/breeds/maltese/) crossed with a [Yorkshire Terrier](/breeds/yorkshire-terrier/). It is a mixed breed. The AKC does not recognize it. Both parents are toy dogs, so the mix stays small.
+A Morkie is a [Maltese](/breeds/maltese/) crossed with a [Yorkshire Terrier](/breeds/yorkshire-terrier/). It is a mixed breed, and the AKC does not recognize it. Both parents are toy dogs, so the mix stays small.
 
-Adults are often about 4 to 12 pounds and about 7 to 10 inches. Those are commonly reported ranges, not a standard. Ask what both parents weigh. Color and coat vary, including white, black and tan, and mixed patterns.
+Adults are often about 4 to 12 pounds and about 7 to 10 inches. Those figures are commonly reported ranges, not a standard. Ask what both parents weigh. Color and coat vary, including white, black and tan, and mixed patterns.
 
 ## At home
 
-They usually want to be with someone. Many are bright and bark at the doorbell. They are too small for a house of toddlers. A lot of them nip when they are picked up roughly. Older children who can be gentle do fine. House training takes patience, because the bladder is small.
+Morkies usually want to be with someone. Many are bright and bark at the doorbell. They are too small for a household with toddlers. Some nip when they are picked up roughly. Older children who can be gentle usually do well. House training takes patience, because the bladder is small.
 
 ## Exercise
 
-Two short walks and some indoor play are a full day for many of them. Watch the weather. A tiny dog gets cold, and a gap in a fence is an easy exit.
+Two short walks and some indoor play are a full day for many Morkies. Weather needs attention, because a tiny dog gets cold, and a gap in a fence is easy for a small dog to slip through.
 
 ## Coat
 
-The coat is soft, and often long enough to mat if you skip it. Plan on frequent brushing and a clip. Light faces can show tear stains. The coat often sheds less than a double coat. That is not hypoallergenic.
+The coat is soft and often long enough to mat without regular brushing. Plan on frequent brushing and a clip. Light faces can show tear stains. The coat often sheds less than a double coat, which is not the same as being hypoallergenic.

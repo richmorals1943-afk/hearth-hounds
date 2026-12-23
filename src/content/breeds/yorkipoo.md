@@ -1,6 +1,6 @@
 ---
 name: "Yorkipoo"
-summary: "A Yorkshire Terrier and Poodle mix, usually a tiny companion. Bold for its size, and a coat that sheds less still mats if you skip the brush."
+summary: "A Yorkshire Terrier and Poodle mix, usually a tiny companion that is bold for its size. A coat that sheds less still mats without regular brushing."
 group: "mixed"
 size: "small"
 weightLbs:
@@ -50,18 +50,18 @@ parents:
     slug: poodle
 ---
 
-A Yorkipoo is a [Yorkshire Terrier](/breeds/yorkshire-terrier/) crossed with a Poodle, almost always a [Toy](/breeds/toy-poodle/) and sometimes a [Miniature](/breeds/miniature-poodle/). It is a mixed breed. The AKC does not recognize it. Some people spell the same dog Yorkiepoo.
+A Yorkipoo is a [Yorkshire Terrier](/breeds/yorkshire-terrier/) crossed with a Poodle, almost always a [Toy](/breeds/toy-poodle/) and sometimes a [Miniature](/breeds/miniature-poodle/). It is a mixed breed, and the AKC does not recognize it. Some people spell the same dog Yorkiepoo.
 
-A [Toy Poodle](/breeds/toy-poodle/) parent is the usual match: often about 4 to 10 pounds and about 7 to 10 inches. A [Miniature Poodle](/breeds/miniature-poodle/) parent can push toward 14 pounds and about 12 inches. Those are commonly reported ranges, not a club rule. Ask what both parents weigh.
+A [Toy Poodle](/breeds/toy-poodle/) parent is the usual match: often about 4 to 10 pounds and about 7 to 10 inches. A [Miniature Poodle](/breeds/miniature-poodle/) parent can reach toward 14 pounds and about 12 inches. Those figures are commonly reported ranges, not a club rule. Ask what both parents weigh.
 
 ## At home
 
-They want to be with someone, and many keep a Yorkshire Terrier's opinions. A lot of them bark as lookout. Toddlers are a poor fit. A dog this small gets hurt when it is dropped or grabbed. Older children who sit down to say hello do better.
+Yorkipoos want to be with someone, and many keep a Yorkshire Terrier's independence. Barking as a lookout is common. Toddlers are a poor match, because a dog this small can be injured if it is dropped or grabbed. Older children who can greet the dog calmly usually do better.
 
 ## Exercise
 
-A couple of short walks and some play on the floor cover a normal day. They still need to get outside. Cold weather is hard on a dog this small, so keep the outing short when it is freezing.
+A couple of short walks and some play on the floor cover a typical day. They still need time outdoors. Cold weather is hard on a dog this small, so outings should stay brief when it is freezing.
 
 ## Coat
 
-The coat may be silky, wavy, or curly. It mats if you skip it. Plan on frequent brushing and a clip. The coat often sheds less than a double coat. That is not hypoallergenic.
+The coat may be silky, wavy, or curly, and it mats without regular care. Plan on frequent brushing and a clip. The coat often sheds less than a double coat, which is not the same as being hypoallergenic.

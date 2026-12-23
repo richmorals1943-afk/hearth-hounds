@@ -1,6 +1,6 @@
 ---
 name: "Puggle"
-summary: "A Pug and Beagle mix. Compact, comic, and food-minded, with a short muzzle that still needs cool air and a nose that can outrank recall."
+summary: "A Pug and Beagle mix that is compact, playful, and food-minded. A short muzzle still needs cool air, and a strong nose can override recall."
 group: "mixed"
 size: "small"
 weightLbs:
@@ -23,8 +23,8 @@ groomingNeeds: 2
 goodWithKids: true
 shedding: "heavy"
 healthNotes: >
-  There is no kennel-club standard. Breathing trouble and overheating can come from the Pug side, and extra weight makes both worse.
-  Ear infections, epilepsy, and a big appetite are the Beagle questions. Noisy breathing at rest is a reason to call a vet.
+  There is no kennel-club standard. Breathing difficulty and overheating can come from the Pug side, and extra weight makes both worse.
+  Ear infections, epilepsy, and a strong appetite are the Beagle concerns to ask about. Noisy breathing at rest is a reason to call a veterinarian.
   This is general background, not a diagnosis.
 image: "../../assets/breeds/puggle.jpg"
 imageAlt: "A tan Puggle with a dark mask and floppy ears lying on a purple cushion, wearing a patterned collar."
@@ -64,18 +64,18 @@ parents:
     slug: beagle
 ---
 
-A Puggle is a [Pug](/breeds/pug/) crossed with a [Beagle](/breeds/beagle/). It is a mixed breed. The AKC does not recognize it. People picture a compact companion with a Pug's comic face. The Beagle nose and the appetite often stay.
+A Puggle is a [Pug](/breeds/pug/) crossed with a [Beagle](/breeds/beagle/). It is a mixed breed, and the AKC does not recognize it. Many people picture a compact companion with a Pug's expressive face. The Beagle's nose and appetite often remain.
 
-Adults are often about 15 to 30 pounds and about 10 to 15 inches. Those are commonly reported ranges, not a standard. Ask what both parents weigh. A dog that takes after the Beagle can be closer to a Beagle in size and voice.
+Adults are often about 15 to 30 pounds and about 10 to 15 inches. Those figures are commonly reported ranges, not a breed standard. Ask what both parents weigh. A dog that takes after the Beagle can be closer to a Beagle in size and voice.
 
 ## At home
 
-Many are friendly and playful. Children who are gentle do well. You may get a Beagle bay, a Pug snore, or both. Leave one alone with a smell to follow, and recall often goes out the window.
+Many Puggles are friendly and playful, and children who are gentle often do well with them. A Beagle bay, a Pug snore, or both may appear in the household. When a Puggle is left to follow a scent, recall is often unreliable.
 
 ## Exercise
 
-A daily walk and some play cover most days. Heat is a limit when the muzzle is short. Keep the dog lean. A bored Puggle will follow its nose or raid the kitchen.
+A daily walk and some play are enough for most days. Heat is a limit when the muzzle is short, so it helps to keep the dog lean. A bored Puggle will follow its nose or look for food in the kitchen.
 
 ## Coat
 
-The coat is short and sheds more than people expect. A weekly brush is usually enough. Wipe the face folds if the Pug side left any. Shedding is heavy.
+The coat is short and sheds more than many people expect. A weekly brush is usually enough. Wipe the facial folds if the Pug side left any. Shedding is heavy.
