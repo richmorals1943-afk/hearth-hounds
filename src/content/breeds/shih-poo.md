@@ -1,6 +1,6 @@
 ---
 name: "Shih-Poo"
-summary: "A Shih Tzu and Poodle mix, usually a small companion. Affectionate, with a coat that sheds less than a double coat and mats if you skip it. A short face still needs cool air."
+summary: "A Shih Tzu and Poodle mix, usually a small companion. Affectionate, with a coat that sheds less than a double coat and mats without regular care. A short face still needs cool air."
 group: "mixed"
 size: "small"
 weightLbs:
@@ -64,18 +64,18 @@ parents:
     slug: poodle
 ---
 
-A Shih-Poo is a [Shih Tzu](/breeds/shih-tzu/) crossed with a Poodle, usually a [Toy](/breeds/toy-poodle/) or a [Miniature](/breeds/miniature-poodle/). It is a mixed breed. The AKC does not recognize it. Some people spell the same dog Shihpoo.
+A Shih-Poo is a [Shih Tzu](/breeds/shih-tzu/) crossed with a Poodle, usually a [Toy](/breeds/toy-poodle/) or a [Miniature](/breeds/miniature-poodle/). It is a mixed breed, and the AKC does not recognize it. Some people spell the same dog Shihpoo.
 
-A [Toy Poodle](/breeds/toy-poodle/) parent tends toward the smaller end, often about 8 to 12 pounds. A [Miniature Poodle](/breeds/miniature-poodle/) parent can land nearer 15 to 18 pounds and about 13 inches. Those are commonly reported ranges, not a standard. Ask what both parents weigh.
+A [Toy Poodle](/breeds/toy-poodle/) parent tends toward the smaller end, often about 8 to 12 pounds. A [Miniature Poodle](/breeds/miniature-poodle/) parent can land nearer 15 to 18 pounds and about 13 inches. Those figures are commonly reported ranges, not a standard. Ask what both parents weigh.
 
 ## At home
 
-They want to be in the room with someone. Children who are soft with a small dog do well. Rough play can hurt them, so a toddler who grabs is a problem. House training can take longer than people expect. Left alone all day, a lot of them fret.
+Shih-Poos want to be in the room with someone. Children who are gentle with a small dog do well. Rough handling can injure them, so a toddler who grabs the dog needs close supervision. House training can take longer than many people expect. Left alone all day, many Shih-Poos become anxious.
 
 ## Exercise
 
-A daily walk and some play in the house cover an ordinary day. Heat is a limit when the muzzle is short, so skip the midday sidewalk in summer. Short training games suit them.
+A daily walk and some play in the house cover an ordinary day. Heat is a limit when the muzzle is short, so the midday sidewalk is best avoided in summer. Short training games suit them.
 
 ## Coat
 
-The coat may be wavy, curly, or closer to a Shih Tzu's longer jacket. It mats if you skip it. Brush several times a week and keep a groomer on a schedule. Hair over the eyes needs a trim or a tie. A coat that holds hair often sheds less. That is not hypoallergenic.
+The coat may be wavy, curly, or closer to a Shih Tzu's longer jacket, and it mats without regular care. Brush several times a week and keep a groomer on a schedule. Hair over the eyes needs a trim or a tie. A coat that holds hair often sheds less, which is not the same as being hypoallergenic.
