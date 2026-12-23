@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import type { CollectionEntry } from "astro:content";
+import { breedSearchHaystack } from "../lib/breed-search";
 import { pageHref } from "../lib/page-href";
 import { GROUP_LABELS, SIZE_LABELS } from "../lib/options";
 
@@ -21,6 +22,7 @@ const Title = heading;
   data-size={data.size}
   data-group={data.group}
   data-kind={data.kind}
+  data-search={breedSearchHaystack(breed)}
 >
   <a href={pageHref(`/breeds/${breed.id}`)}>
     <span class="card-photo" style={`--photo-position: ${data.imagePosition}`}>

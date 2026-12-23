@@ -286,7 +286,8 @@ main {
 
 a:focus-visible,
 button:focus-visible,
-select:focus-visible {
+select:focus-visible,
+input:focus-visible {
   outline: 3px solid var(--clay);
   outline-offset: 2px;
 }
@@ -533,6 +534,11 @@ select:focus-visible {
   gap: 0.5rem;
 }
 
+.breed-browser {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 1.1rem auto 0;
+}
+
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -553,13 +559,32 @@ select:focus-visible {
   min-width: min(100%, 12rem);
 }
 
-select {
+.filter-search {
+  flex: 1 1 16rem;
+  min-width: min(100%, 16rem);
+}
+
+select,
+.filter-search input {
   font: inherit;
   color: inherit;
   background: white;
   border: 1px solid var(--line);
   border-radius: 10px;
   padding: 0.5rem 0.7rem;
+}
+
+.filter-search input {
+  width: 100%;
+}
+
+.filter-search input::placeholder {
+  color: var(--ink-soft);
+  opacity: 0.85;
+}
+
+.filter-bar .text-button {
+  margin-bottom: 0.35rem;
 }
 
 .result-count {
@@ -1391,7 +1416,24 @@ select {
   }
 }
 
+@media (max-width: 1099px) {
+  .filter-search {
+    flex: 1 1 100%;
+    min-width: 100%;
+  }
+}
+
 @media (max-width: 699px) {
+  .filter-search,
+  .filter-field {
+    flex: 1 1 100%;
+    min-width: 100%;
+  }
+
+  .filter-bar .text-button {
+    margin-bottom: 0;
+  }
+
   .compare-table {
     min-width: 0;
   }
