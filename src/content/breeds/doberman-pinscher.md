@@ -1,6 +1,6 @@
 ---
 name: "Doberman Pinscher"
-summary: "A sleek, high-drive working dog that bonds hard and needs a person who will train and socialize on purpose. Not a first dog."
+summary: "A sleek, devoted working dog that bonds closely with its people, learns quickly, and thrives with daily exercise, kind training, and early socialization."
 group: "working"
 size: "large"
 weightLbs:
@@ -56,16 +56,20 @@ gallery:
 featured: false
 ---
 
-A Doberman Pinscher is a square, muscular working dog from Germany, built to be an alert partner. The coat is short and smooth, usually black or red with rust marks. Males are 26 to 28 inches. Females are 24 to 26 inches. About 60 to 100 pounds is the usual adult range. The dog in the photograph has natural ears. Cropping is optional.
+A Doberman Pinscher is a square, muscular working dog from Germany, built as an alert partner and a close companion. The coat is short and smooth, usually black or red with rust marks. Males are 26 to 28 inches. Females are 24 to 26 inches. About 60 to 100 pounds is the usual adult range. The dog in the photograph has natural ears. Cropping is optional.
+
+They bond closely with their people, learn quickly, and like to stay nearby. The outline is athletic and elegant. With the household, many are openly affectionate.
 
 ## At home
 
-They attach hard to their people and they notice strangers. Socializing early and often is the work. They are the wrong experiment for a first-time owner or a busy house of visiting children. Many are fine with the kids they were raised with. That is not the same as fine with every child who runs up.
+A Doberman wants to live with its person. Many follow from room to room and settle best when they have a place in the day. They notice visitors, and that watchfulness is the breed's confident, protective poise. Early, kind socialization teaches the dog to meet new people, other dogs, sidewalks, and ordinary household noise with the same steadiness they show at home.
+
+Many are gentle with the children they were raised with, and older children are often the easier fit. Visiting children go more smoothly when greetings stay calm and the dog has been taught that kids belong in the household. They learn quickly. Short, consistent sessions with a kind tone bring out how responsive this breed can be.
 
 ## Exercise
 
-They need a real daily outing: a long run, a hard training session, or both. A lap of the block leaves a young Doberman unfinished. Obedience, tracking, and sports fit better than a yard.
+They need a real daily outing: a long run, a focused training session, or both. That work keeps a Doberman settled and ready for an active life with its people. Obedience, tracking, and sports suit the breed well, and they give the mind a job a yard cannot. A lap of the block is a start. A young Doberman still wants more to do, and meeting that energy is part of the partnership.
 
 ## Coat
 
-The coat is short and smooth. A weekly brush covers it. Shedding is moderate. The grooming is the easy part. The heart screening, the training, and the exercise are the cost of the sleek outline.
+The coat is short and smooth. A weekly brush covers it. Shedding is moderate. Grooming is the easy part of the breed. Heart screening, thoughtful training, and daily exercise are how you keep that sleek dog healthy, well-mannered, and ready for an active life together.
