@@ -58,7 +58,7 @@ featured: false
 
 A Doberman Pinscher is a square, muscular working dog from Germany, built as an alert partner and a close companion. The coat is short and smooth, usually black or red with rust marks. Males are 26 to 28 inches. Females are 24 to 26 inches. About 60 to 100 pounds is the usual adult range. The dog in the photograph has natural ears. Cropping is optional.
 
-They bond closely with their people, learn quickly, and like to stay nearby. The outline is athletic and elegant. With the household, many are openly affectionate.
+They bond closely with their people, learn quickly, and like to stay nearby. The outline is athletic and elegant. With their own people, many are openly affectionate.
 
 ## At home
 
