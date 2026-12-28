@@ -929,7 +929,7 @@ select,
 .overview {
   max-width: 68ch;
   font-size: 1.08rem;
-  margin-top: 0.5rem;
+  margin-top: 1.2rem;
 }
 
 .overview h2 {
