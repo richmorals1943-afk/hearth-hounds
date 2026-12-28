@@ -15,6 +15,7 @@ import HelpfulGear from "../../components/HelpfulGear.astro";
 import type { CollectionEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ScaleMeter from "../../components/ScaleMeter.astro";
+import { hideBreedNarrativeSections } from "../../lib/breed-narrative";
 import { pageHref } from "../../lib/page-href";
 import { breedPageTitle } from "../../lib/titles";
 import { mixesOf, parentLinks, sortByName } from "../../lib/breeds";
@@ -48,7 +49,20 @@ interface Props {
 }
 
 const { breed, similarBreeds = [] } = Astro.props;
-const { Content } = await render(breed);
+// Flip to true to show At home, Exercise, and Coat on every breed page again.
+// The Markdown files keep that text either way.
+const SHOW_NARRATIVE_SECTIONS = false;
+const { Content } = SHOW_NARRATIVE_SECTIONS
+  ? await render(breed)
+  : { Content: null };
+if (!SHOW_NARRATIVE_SECTIONS && !breed.rendered?.html) {
+  throw new Error(
+    `${breed.id} is missing rendered Markdown, so the breed page cannot hide At home, Exercise, and Coat.`,
+  );
+}
+const overviewHtml = SHOW_NARRATIVE_SECTIONS
+  ? ""
+  : hideBreedNarrativeSections(breed.rendered?.html ?? "");
 const data = breed.data;
 const allBreeds = sortByName(
   await getCollection("breeds", ({ id }) => !id.startsWith("_")),
@@ -209,9 +223,18 @@ const crumbs = [
       <p>{data.healthNotes}</p>
     </section>
 
-    <div class="overview">
-      <Content />
-    </div>
+    {
+      SHOW_NARRATIVE_SECTIONS && Content && (
+        <div class="overview">
+          <Content />
+        </div>
+      )
+    }
+    {
+      !SHOW_NARRATIVE_SECTIONS && overviewHtml && (
+        <div class="overview" set:html={overviewHtml} />
+      )
+    }
 
     <HelpfulGear breed={breed} />
 
